@@ -1,0 +1,1329 @@
+"siteDesc","locName","5PitTagNumber","fullPitTagNumber","startDate","animalID","sex","age","ageClass","ageStatus","collarAction","collarComments","isSentinel"
+"San Miguel Island","CARDWELL POINT GRID","80129","985113002180129",2025-09-12,"F463","Female",NA,"2","Adult","Add",NA,0
+"San Miguel Island","CARDWELL POINT GRID","24050","989001000124050",2025-09-13,"F395","Female",NA,"4","Adult","Switch",NA,1
+"San Miguel Island","CARDWELL POINT GRID","43128","985113004543128",2025-09-13,"M546","Male",NA,NA,NA,"Add",NA,0
+"San Miguel Island","CARDWELL POINT GRID","84396","985113002184396",2025-09-13,"F445","Female",NA,"2","Adult","Remove",NA,1
+"San Miguel Island","CARDWELL POINT GRID","79800","985113002179800",2025-09-13,"F421",NA,NA,"3","Adult","Remove",NA,0
+"Santa Rosa Island","Telephone Road Grid","42436","985113005742436",2024-07-27,"M600","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Windmill Canyon","33131","1F2C533131",2004-06-14,"F106","Female",NA,NA,"Adult","Add",NA,0
+"Santa Rosa Island","Housing/East End Road","34614","432B334614",2004-11-01,"F108","Female",NA,NA,"Adult","Switch",NA,0
+"Santa Rosa Island","Smith Highway - Dry to Tecolote Canyon","A266D","43603A266D",2004-11-30,"F104","Female",NA,NA,"Adult","Switch",NA,0
+"Santa Rosa Island","Johnsons Lee, La Jolla","2571A","432D22571A",2004-12-03,"F113","Female",NA,NA,"Adult","Switch",NA,0
+"Santa Rosa Island","Carrington Point","D0F75","44582D0F75",2004-12-11,"F118","Female",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","CHINA CAMP","01460","432C001460",2004-12-14,"F109","Female",NA,NA,"Adult","Switch","ATS",0
+"San Miguel Island","BC pen site area","06E4A","4457306E4A",2005-06-24,"F304","Female",NA,"1","Adult","Switch","old Holohil not working; put new Holohil on",0
+"San Miguel Island","BC pen site","06E4A","4457306E4A",2005-07-15,"F304","Female",NA,"1","Adult","Switch","gave new Holohil collar",0
+"San Miguel Island","BC pens","25A63","4458225A63",2005-11-05,"F310","Female",NA,"0","Pup","Add","Holohil put on",0
+"San Miguel Island","Brooks Canyon pens / Willow Canyon mouse grid trail","06E4A","4457306E4A",2005-11-12,"F304","Female",NA,"1","Adult","Switch","Holohil put on",0
+"San Miguel Island","Brooks Canyon pens / Willow Canyon mouse grid trail","D1531","44577D1531",2005-11-12,"M205","Male",NA,"1","Adult","Switch","ATS collar dead; replaced with new ATS",0
+"San Miguel Island","San Miguel Hill","23B15","453B423B15",2005-11-28,"F303","Female",NA,"1","Adult","Switch","Holohil put on",0
+"San Miguel Island","San Miguel Hill","C0934","44581C0934",2005-11-26,"F312","Female",NA,"0","Pup","Add",NA,0
+"San Miguel Island","San Miguel Hill","84E33","4313484E33",2005-11-27,"M206","Male",NA,"1","Adult","Switch","Holohil put on",0
+"San Miguel Island","Dry Lake Bed #1","D7074","453B0D7074",2005-12-04,"F302","Female",NA,"1","Adult","Switch","Holohil put on",0
+"San Miguel Island","Dry Lake Bed #1","B4E60","424E1B4E60",2005-12-04,"M203","Male",NA,NA,"Adult","Switch","Holohil put on",0
+"San Miguel Island","Dry Lake Bed #1","22A35","4457022A35",2005-12-04,"M219","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","Jackass Flats #1","87067","4457287067",2005-12-04,"M217","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","Jackass Flats #1","46629","4458246629",2005-12-04,"M218","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","Jackass Flats #1","06125","451F106125",2005-12-04,"F315","Female",NA,"0","Pup","Add","Holohil put on",0
+"San Miguel Island","Jackass Flats #1","83C24","83C24",2005-12-04,"M201","Male",NA,NA,"Adult","Switch","Holohil",0
+"San Miguel Island","Jackass Flats #1","B3252","453B0B3252",2005-12-04,"F316","Female",NA,"0","Pup","Add","Holohil put on",0
+"San Miguel Island","Jackass Flats #2","E770A","453B0E770A",2005-12-23,"F301","Female",NA,"1","Adult","Switch","Holohil put on",0
+"San Miguel Island","San Miguel Hill","0192F","445720192F",2005-12-23,"M222","Male",NA,"0","Pup","Add","Holohil put on",0
+"Santa Rosa Island","Lobo Canyon","51E3E","432B351E3E",2005-02-15,"M005","Male",NA,NA,"Adult","Remove",NA,0
+"Santa Rosa Island","Torrey Pines / East End Road","7792E","432B37792E",2005-09-24,"M006","Male",NA,"1","Adult","Switch",NA,0
+"Santa Rosa Island","Torrey Pines / East End Road","14125","4310114125",2005-09-24,"F107","Female",NA,NA,"Adult","Switch",NA,0
+"Santa Rosa Island","Windmill Canyon / Ranch","03332","4457303332",2005-10-06,"M009","Male",NA,"1","Adult","Switch","Holohil put on",0
+"Santa Rosa Island","Twin Pks / Smith Highway","53A3F","453B253A3F",2005-10-14,"F122","Female",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Twin Pks / Smith Highway","A266D","43603A266D",2005-10-14,"F104","Female",NA,NA,"Adult","Switch",NA,0
+"Santa Rosa Island","Twin Pks / Smith Highway","D4C78","430F6D4C78",2005-10-14,"M008","Male",NA,"1","Adult","Switch",NA,0
+"Santa Rosa Island","South side","7145F","453B37145F",2005-10-30,"M014","Male",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Carrington Point","52E0D","430F752E0D",2005-11-03,"F119","Female",NA,NA,"Adult","Switch",NA,0
+"Santa Rosa Island","CHINA CAMP","01460","432C001460",2005-11-05,"F109","Female",NA,NA,"Adult","Switch","Holohil",0
+"San Miguel Island","JACKASS FLATS GRID","83C24","83C24",2006-10-12,"M201","Male",NA,"2","Adult","Remove","broken collar removed",0
+"San Miguel Island","JACKASS FLATS GRID","61518","4457261518",2006-10-13,"M224","Male",NA,"0","Pup","Add","AVM",0
+"San Miguel Island","GREEN MOUNTAIN GRID","20F04","453B220F04",2006-10-19,"F319","Female",NA,"0","Pup","Add","Holohil put on",0
+"San Miguel Island","GREEN MOUNTAIN GRID","06125","451F106125",2006-10-19,"F315","Female",NA,"1","Adult","Remove","malfunctioning",0
+"Santa Rosa Island","Main Road - Signal to Burma","C7B1B","43427C7B1B",2006-11-03,"F125","Female",NA,"1","Adult","Switch",NA,0
+"Santa Rosa Island","Main Road - Signal to Burma","14125","4310114125",2006-11-05,"F107","Female",NA,NA,"Adult","Switch",NA,0
+"Santa Rosa Island","Burma Road","75125","75125",2006-11-10,"M002","Male",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","Burma Road","23450","4725423450",2006-11-11,"F138","Female",NA,"0","Pup","Add",NA,0
+"San Miguel Island","GREEN MOUNTAIN GRID","23B15","453B423B15",2006-10-19,"F303","Female",NA,"1","Adult","Switch","now AVM",0
+"San Miguel Island","GREEN MOUNTAIN GRID","84E33","4313484E33",2006-10-20,"M206","Male",NA,"1","Adult","Switch","no canister; removed Holohil, put on AVM",0
+"San Miguel Island","GREEN MOUNTAIN GRID","0192F","445720192F",2006-10-21,"M222","Male",NA,"1","Adult","Remove",NA,0
+"San Miguel Island","GREEN MOUNTAIN GRID","C7303","C7303",2006-10-22,"M220","Male",NA,"2","Adult","Remove",NA,0
+"San Miguel Island","JACKASS FLATS GRID","63E0F","4458263E0F",2006-10-11,"M211","Male",NA,"1","Adult","Remove",NA,0
+"San Miguel Island","JACKASS FLATS GRID","E770A","453B0E770A",2006-10-11,"F301","Female",NA,"2","Adult","Switch","now AVM",0
+"San Miguel Island","JACKASS FLATS GRID","46629","4458246629",2006-10-11,"M218","Male",NA,"1","Adult","Remove",NA,0
+"San Miguel Island","SAN MIGUEL HILL GRID","E270B","424E0E270B",2006-10-26,"M202","Male",NA,"1","Adult","Switch","removed Holohil, put on AVM",0
+"San Miguel Island","SAN MIGUEL HILL GRID","F3164","430F6F3164",2006-10-27,"F313","Female",NA,"1","Adult","Switch","refurbished Holohil",0
+"San Miguel Island","SAN MIGUEL HILL GRID","03A13","4360203A13",2006-10-27,"F305","Female",NA,"2","Adult","Remove",NA,0
+"San Miguel Island","SAN MIGUEL HILL GRID","D2966","44571D2966",2006-10-29,"F320","Female",NA,"0","Pup","Add","AVM",0
+"San Miguel Island","CARDWELL POINT GRID","53A78","4313353A78",2006-11-02,"F306","Female",NA,"1","Adult","Remove","no canister",0
+"San Miguel Island","CARDWELL POINT GRID","B112A","453B1B112A",2006-11-04,"M223","Male",NA,"0","Pup","Remove",NA,0
+"San Miguel Island","CARDWELL POINT GRID","25A63","4458225A63",2006-11-05,"F310","Female",NA,"1","Adult","Switch","no canister, new Holohil",0
+"Santa Rosa Island","Main - Signal to Black","E7E64","44572E7E64",2006-01-12,"F129","Female",NA,"0","Pup","Add",NA,0
+"San Miguel Island","East End Dunes","50572","453B150572",2006-01-27,"M208","Male",NA,"0","Pup","Switch","Holohil put on",0
+"San Miguel Island","Cardwell Point Trail","B112A","453B1B112A",2006-02-05,"M223","Male",NA,"0","Pup","Add","Holohil put on",0
+"Santa Rosa Island","Soledad Canyon","72139","4458072139",2006-09-30,"M022","Male",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Soledad Canyon","D4C78","430F6D4C78",2006-09-30,"M008","Male",NA,"1","Adult","Switch",NA,0
+"Santa Rosa Island","Ranch/Water","83149","4538183149",2006-10-04,"M019","Male",NA,"1","Adult","Switch",NA,0
+"Santa Rosa Island","CHINA CAMP","2543F","472C72543F",2006-10-13,"M028","Male",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Main - Signal to Black","B7F1A","44582B7F1A",2006-01-13,"M020","Male",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Soledad Canyon","A266D","43603A266D",2006-10-01,"F104","Female",NA,NA,"Adult","Switch",NA,0
+"Santa Rosa Island","Ranch/Water","B0D62","44577B0D62",2006-10-05,"F134","Female",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Ranch/Water","03332","4457303332",2006-10-05,"M009","Male",NA,"2","Adult","Switch","AVM put on",0
+"Santa Rosa Island","La Jolla","B7F1A","44582B7F1A",2006-10-21,"M020","Male",NA,"0","Pup","Switch",NA,0
+"Santa Rosa Island","La Jolla","7145F","453B37145F",2006-10-21,"M014","Male",NA,"1","Adult","Switch",NA,0
+"Santa Rosa Island","La Jolla","F4A18","1F304F4A18",2006-10-21,"F137","Female",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Soledad Canyon","50E01","4458250E01",2006-10-02,"F132","Female",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Ranch/Water","12270","453B112270",2006-10-06,"M023","Male",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Ranch/Water","D0F75","44582D0F75",2006-10-06,"F118","Female",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","Windmill Canyon","3581A","453B23581A",2006-05-06,"F130","Female",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Soledad Canyon","72139","4458072139",2006-10-03,"M022","Male",NA,"0","Pup","Switch",NA,0
+"Santa Rosa Island","Soledad Canyon","D4C78","430F6D4C78",2006-10-03,"M008","Male",NA,"1","Adult","Switch",NA,0
+"Santa Rosa Island","Ranch/Water","7792E","432B37792E",2006-10-07,"M006","Male",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","Main Road - Signal to Burma","13737","453B113737",2006-11-02,"F121","Female",NA,"1","Adult","Switch",NA,0
+"Santa Rosa Island","Carrington","E6D1E","432B1E6D1E",2006-11-24,"F124","Female",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","Smith Highway - Signal Road to Pocket Field","B2D61","44577B2D61",2007-01-14,"M031","Male",NA,"0","Pup","Switch","Replaced collar (kept going into mort mode)",0
+"Santa Rosa Island","Water-Quemada","F3950","432P0F3950",2006-12-14,"F111","Female",NA,NA,"Adult","Switch",NA,0
+"Santa Rosa Island","Windmill-Ranch","B1311","47100B1311",2006-12-29,"M036","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","East End Dunes #2","70C1D","70C1D",2006-02-03,"M204","Male",NA,NA,"Adult","Switch","Holohil put on",0
+"Santa Rosa Island","Verde / Cow","33131","1F2C533131",2005-08-15,"F106","Female",NA,NA,"Adult","Add",NA,0
+"Santa Rosa Island","Torrey Pines / East End Road","F3950","432P0F3950",2005-09-25,"F111","Female",NA,NA,"Adult","Switch",NA,0
+"Santa Rosa Island","Windmill Canyon / Ranch","13737","453B113737",2005-10-07,"F121","Female",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Windmill Canyon / Ranch","D0F75","44582D0F75",2005-10-07,"F118","Female",NA,"1","Adult","Switch",NA,0
+"Santa Rosa Island","Carrington","D516D","48436D516D",2006-11-25,"M033","Male",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Signal","A1242","484C5A1242",2006-11-30,"M034","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","Lester Point / Nidever","B282A","433D5B282A",2006-12-06,"F307","Female",NA,"1","Adult","Remove",NA,0
+"San Miguel Island","Lester Point / Nidever","B0E36","424B3B0E36",2006-12-06,"M212","Male",NA,"2","Adult","Remove",NA,0
+"San Miguel Island","Lester Point / Nidever","F4C46","433D5F4C46",2006-12-06,"M210","Male",NA,"1","Adult","Remove",NA,0
+"San Miguel Island","Lester Point / Nidever","15A49","453B215A49",2006-12-07,"F309","Female",NA,"1","Adult","Remove",NA,0
+"Santa Rosa Island","West end - Signal twds Pocket Field","D353A","484F2D353A",2006-12-09,"M035","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","Point Bennett Trail","52F0C","4333D752F0C",2006-11-23,"M213","Male",NA,"1","Adult","Switch","Holohil",0
+"San Miguel Island","Point Bennett Trail","D7074","453B0D7074",2006-11-24,"F302","Female",NA,"2","Adult","Switch","Holohil put on in place of old Holohil",0
+"San Miguel Island","Wind Tunnel","5797C","430F45797C",2006-11-29,"M207","Male",NA,"1","Adult","Remove",NA,0
+"San Miguel Island","Wind Tunnel","50572","453B150572",2006-11-30,"M208","Male",NA,"1","Adult","Remove",NA,0
+"Santa Rosa Island","Carrington Point","26210","4457726210",2005-11-04,"M015","Male",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Verde","E1F30","44577E1F30",2005-11-23,"F127","Female",NA,"0","Pup","Add",NA,0
+"San Miguel Island","Willow Canyon and exclosure","06E4A","4457306E4A",2004-12-19,"F304","Female",NA,"0","Pup","Add",NA,0
+"San Miguel Island","S Green Mountain Canyon","23B15","453B423B15",2005-01-24,"F303","Female",NA,"0","Pup","Add",NA,0
+"San Miguel Island","Brooks Pens","53E39","4457253E39",2005-11-19,"F311","Female",NA,"0","Pup","Add","Holohil put on",0
+"Santa Rosa Island","Housing/Lobo Canyon","A045A","220E4A045A",2004-11-16,"M003","Male",NA,NA,"Adult","Add",NA,0
+"Santa Rosa Island","Ranch/Carrington","A045A","220E4A045A",2004-12-19,"M003","Male",NA,NA,"Adult","Switch",NA,0
+"San Miguel Island","WC pen site","66C6E","424E766C6E",2006-12-01,"M214","Male",NA,"2","Adult","Remove","no canister; retrieved beforehand",0
+"Santa Rosa Island","Smith Highway - Gate to Verde","26210","4457726210",2006-12-21,"M015","Male",NA,"1","Adult","Switch","Replaced malfunctioning holohil",0
+"Santa Rosa Island","Smith Highway - Gate to Verde","C5B32","453B0C5B32",2006-12-21,"F139","Female",NA,"1","Adult","Add",NA,0
+"San Miguel Island","Brooks","C111F","43135C111F",2006-12-22,"M209","Male",NA,"1","Adult","Remove","holohil",0
+"San Miguel Island","Brooks","B7E0A","424E3B7E0A",2006-12-22,"F308","Female",NA,"1","Adult","Switch","now AVM",0
+"Santa Rosa Island","Wreck Road","E0472","4711E0472",2007-12-13,"F152","Female",NA,"1","Adult","Add",NA,0
+"San Miguel Island","JACKASS FLATS GRID","20F04","453B220F04",2007-10-23,"F319","Female",NA,"1","Adult","Switch","Old Holohil collar dead and replaced",0
+"San Miguel Island","JACKASS FLATS GRID","83630","4457283630",2007-10-23,"M231","Male",NA,"1","Adult","Switch","Old AVM replaced due to broken antenna",0
+"San Miguel Island","JACKASS FLATS GRID","E770A","453B0E770A",2007-10-22,"F301","Female",NA,"2","Adult","Switch","removed old AVM with broken antenna",0
+"San Miguel Island","JACKASS FLATS GRID","C2E6D","44567C2E6D",2007-10-24,"M229","Male",NA,"1","Adult","Switch","Old AVM replaced due to broken antenna",0
+"San Miguel Island","JACKASS FLATS GRID","0074A","484F40074A",2007-10-22,"F337","Female",NA,"0","Pup","Add","New AVM collar",0
+"San Miguel Island","CARDWELL POINT GRID","F6C14","48492F6C14",2007-10-09,"F336","Female",NA,"0","Pup","Add","AVM",0
+"San Miguel Island","CARDWELL POINT GRID","F4B39","44577F4B39",2007-10-08,"F322","Female",NA,"1","Adult","Switch","broken AVM antenna",0
+"San Miguel Island","CHARCOAL CANYON GRID","E381B","43602E381B",2007-10-04,"M234","Male",NA,"1","Adult","Switch","broken AVM antenna",0
+"San Miguel Island","CHARCOAL CANYON GRID","B0E36","424B3B0E36",2007-10-06,"M212","Male",NA,"3","Adult","Add",NA,0
+"San Miguel Island","CHARCOAL CANYON GRID","67A18","485E467A18",2007-10-06,"M243","Male",NA,"0","Pup","Add","AVM",0
+"San Miguel Island","CHARCOAL CANYON GRID","03A13","4360203A13",2007-10-04,"F305","Female",NA,"2","Adult","Add","AVM",0
+"San Miguel Island","SANDBLAST PASS GRID","93901","4538693901",2007-10-18,"M221","Male",NA,"2","Adult","Switch","added AVM, removed old Holohil that lost canister",0
+"San Miguel Island","SANDBLAST PASS GRID","23B15","453B423B15",2007-10-21,"F303","Female",NA,"2","Adult","Switch","added new AVM, old AVM lost antenna",0
+"San Miguel Island","SANDBLAST PASS GRID","C7A0A","484D6C7A0A",2007-10-18,"M244","Male",NA,"0","Pup","Add","AVM",0
+"San Miguel Island","SANDBLAST PASS GRID","94714","4457094714",2007-10-19,"M225","Male",NA,"2","Adult","Switch","added new AVM, old AVM lost antenna",0
+"San Miguel Island","SANDBLAST PASS GRID","D2966","44571D2966",2007-10-21,"F320","Female",NA,"1","Adult","Remove","removed old AVM with broken antenna",0
+"Santa Rosa Island","Wreck Road","A180A","220D0A180A",2007-12-14,"F141","Female",NA,"3","Adult","Add","COLLAR IN GOOD CONDITION",0
+"Santa Rosa Island","FOXPITAL","B0D62","44577B0D62",2007-12-16,"F134","Female",NA,"1","Adult","Switch","COLLAR MALFUNCTION, COLLAR WAS REPLACED",0
+"Santa Rosa Island","EAST POINT","83149","4538183149",2007-12-08,"M019","Male",NA,"2","Adult","Switch","BROKEN ANTENNA",0
+"Santa Rosa Island","EAST POINT","00D05","4949200D05",2007-12-09,"F151","Female",NA,"0","Pup","Add","NO COLLAR ISSUES",0
+"Santa Rosa Island","Wreck Road","E7E64","44572E7E64",2007-12-13,"F129","Female",NA,"2","Adult","Switch","Collar was replaced due to frequency conflict.",0
+"Santa Rosa Island","SMITH","E6D1E","432B1E6D1E",2007-11-29,"F124","Female",NA,"3","Adult","Switch","MORT MODE, FRAYED ANTENNA",0
+"Santa Rosa Island","SMITH","26210","4457726210",2007-11-29,"M015","Male",NA,"1","Adult","Switch","ANTENNA EXPOSED",0
+"Santa Rosa Island","SMITH","C5B32","453B0C5B32",2007-11-29,"F139","Female",NA,"1","Adult","Switch","NO ANTENNA",0
+"Santa Rosa Island","SMITH","E261C","485F5E261C",2007-11-30,"F150","Female",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","SMITH","26210","4457726210",2007-11-30,"M015","Male",NA,"1","Adult","Switch","RE-ATTACHED PREVIOUS COLLAR",0
+"Santa Rosa Island","SMITH","F1555","49476F1555",2007-12-02,"M048","Male",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","EAST POINT","E7E64","44572E7E64",2007-12-08,"F129","Female",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","Quemada","3512D","1F3033512D",2007-07-26,"F131","Female",NA,"3","Adult","Add",NA,0
+"Santa Rosa Island","Quemada","21022","472D021022",2007-07-26,"M037","Male",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Wreck to Johnsons Lee","B7F1A","44582B7F1A",2007-11-02,"M020","Male",NA,"1","Adult","Switch",NA,0
+"Santa Rosa Island","Wreck to Johnsons Lee","14125","4310114125",2007-11-02,"F107","Female",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","Wreck to Johnsons Lee","7145F","453B37145F",2007-11-04,"M014","Male",NA,"1","Adult","Switch","HAD REPLACEMENT COLLAR AVAILABLE",0
+"Santa Rosa Island","Wreck to Johnsons Lee","96B79","4843496B79",2007-11-05,"F145","Female",NA,"0","Pup","Add",NA,0
+"San Miguel Island","Bay Point","46234","4849346234",2008-01-01,"M247","Male",NA,"0","Pup","Add","COMMUNICATIONS SPEC. COLLAR",0
+"San Miguel Island","Bay Point","53E39","4457253E39",2007-12-29,"F311","Female",NA,"2","Adult","Remove","no canister, Holohil",0
+"San Miguel Island","304/328/235","2361A","484E12361A",2007-11-24,"M246","Male",NA,"1","Adult","Add","Communication Specialists collar",0
+"San Miguel Island","RANGER STATION TO San Miguel Hill","3061E","484C63061E",2007-11-19,"M245","Male",NA,"0","Pup","Add","COMMUNICATIONS SPECIALIST",0
+"San Miguel Island","RANGER STATION TO San Miguel Hill","D1531","44577D1531",2007-11-18,"M205","Male",NA,"2","Adult","Switch","COMMUNICATIONS SPECIALIST",0
+"San Miguel Island","RANGER STATION TO San Miguel Hill","94714","4457094714",2007-11-18,"M225","Male",NA,"2","Adult","Switch","REPLACED W/ AVM 167.3100",0
+"San Miguel Island","Gangplank","06E4A","4457306E4A",2008-01-29,"F304","Female",NA,"2","Adult","Switch","Communication Specialists collar; Collar lost cannister",0
+"Santa Rosa Island","Soledad Peak Area, Down Signal Road","13737","453B113737",2008-02-11,"F121","Female",NA,"2","Adult","Switch","SWITCHED TO TELONICS",0
+"Santa Rosa Island","Soledad Peak Area, Down Signal Road","42D3B","4959042D3B",2008-02-11,"M050","Male",NA,"0","Pup","Switch","SWITCHED TO TELONICS",0
+"San Miguel Island","DEVINE-ADOBE","F6558","20041F6558",2008-01-01,"F323","Female",NA,"3","Adult","Switch",NA,0
+"San Miguel Island","Caliche-Central Dunes","72850","4843772850",2007-12-13,"F339","Female",NA,"0","Pup","Add","COMM SPEC",0
+"San Miguel Island","Caliche-Central Dunes","B3252","453B0B3252",2007-12-14,"F316","Female",NA,"2","Adult","Switch","REPLACED OLD COLLAR",0
+"San Miguel Island","Caliche-Central Dunes","0192F","445720192F",2007-12-15,"M222","Male",NA,"2","Adult","Add","Communication Specialists collar",0
+"San Miguel Island","Harris Trail TO SIMONTON","15A49","453B215A49",2007-11-30,"F309","Female",NA,"2","Adult","Add","COMM SPEC",0
+"San Miguel Island","Harris Trail TO SIMONTON","C6768","453B3C6768",2007-11-30,"F338","Female",NA,"1","Adult","Add","COMM SPEC",0
+"Santa Rosa Island","GARANON","56141","4723756141",2007-01-22,"F140","Female",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Arlington/Tecolate Canyons","E1D7D","45381E1D7D",2007-11-08,"M046","Male",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Arlington/Tecolate Canyons","47B58","4949147B58",2007-11-08,"F147","Female",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Arlington/Tecolate Canyons","B2D61","44577B2D61",2007-11-08,"M031","Male",NA,"1","Adult","Switch",NA,0
+"Santa Rosa Island","Arlington/Tecolate Canyons","A266D","43603A266D",2007-11-08,"F104","Female",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","Arlington/Tecolate Canyons","C0102","484B0C0102",2007-11-08,"F146","Female",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","CHINA CAMP","75125","75125",2007-11-17,"M002","Male",NA,"3","Adult","Switch",NA,0
+"Santa Rosa Island","CHINA CAMP","47E09","430F547E09",2007-11-16,"M040","Male",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","CHINA CAMP","C7B1B","43427C7B1B",2007-11-15,"F125","Female",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","CHINA CAMP","2543F","472C72543F",2007-11-15,"M028","Male",NA,"0","Pup","Switch",NA,0
+"Santa Rosa Island","Black Mountain/TELEPHONE Road","77001","4920477001",2008-02-01,"M052","Male",NA,"1","Adult","Add","NEW TELONICS COLLAR",0
+"Santa Rosa Island","Black Mountain/TELEPHONE Road","8422B","492968422B",2008-02-02,"M051","Male",NA,"0","Pup","Switch","SWITCHED TO TELONICS",0
+"Santa Rosa Island","Black Mountain/TELEPHONE Road","D0701","492A2D0701",2008-02-02,"F153","Female",NA,"0","Pup","Add","NEW TELONICS COLLAR",0
+"Santa Rosa Island","Pocket Field","34F10","4959734F10",2007-11-22,"F149","Female",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Pocket Field","7634C","453B47634C/495A094D1D",2007-11-22,"M047","Male",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Pocket Field","1434A","495931434A",2007-11-21,"F148","Female",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Burma to Black Mountain","13737","453B113737",2008-01-11,"F121","Female",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","Burma to Black Mountain","42D3B","4959042D3B",2008-01-13,"M050","Male",NA,"0","Pup","Switch",NA,0
+"Santa Rosa Island","Burma to Black Mountain","42D3B","4959042D3B",2008-01-11,"M050","Male",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Burma to Black Mountain","8422B","492968422B",2008-01-14,"M051","Male",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Burma to Black Mountain","6717B","494736717B",2008-01-11,"M049","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","Harris Point Trail","11929","11929",2007-12-03,"F327","Female",NA,"3","Adult","Switch",NA,0
+"San Miguel Island","Dry Lake Bed TO WEST END","63E0F","4458263E0F",2008-01-31,"M211","Male",NA,"2","Adult","Add","Communication Specialist collar",0
+"San Miguel Island","Dry Lake Bed TO WEST END","50665","453B150665",2008-02-01,"F341","Female",NA,"0","Pup","Add","Communication Specialists collar",0
+"San Miguel Island","Dry Lake Bed TO WEST END","25A56","453B325A56",2008-01-31,"M232","Male",NA,"1","Adult","Switch","Communication Specialists collar",0
+"San Miguel Island","Dry Lake Bed TO WEST END","45A3D","453B345A3D",2008-02-01,"M249","Male",NA,"0","Pup","Add","Communication Specialists collar",0
+"San Miguel Island","Dry Lake Bed TO WEST END","A4743","48602A4743",2008-02-02,"F342","Female",NA,"0","Pup","Add","Communication Specialists collar",0
+"San Miguel Island","Dry Lake Bed TO WEST END","D4845","484C0D4845",2008-01-31,"F340","Female",NA,"1","Adult","Add","Communication specialist collar",0
+"San Miguel Island","Dry Lake Bed TO WEST END","27F67","484E527F67",2008-01-31,"M248","Male",NA,"1","Adult","Add","Communication Specialists collar",0
+"Santa Rosa Island","CHINA CAMP","C7B1B","43427C7B1B",2008-08-04,"F125","Female",NA,"3","Adult","Switch","AVM SWITCHED FOR HOLOHIL",0
+"San Miguel Island","CHARCOAL CANYON GRID","E381B","43602E381B",2008-07-31,"M234","Male",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","Burma Road","1612C","220451612C",2008-07-27,"F135","Female",NA,"3","Adult","Switch","AVM replaced with Holohil",0
+"Santa Rosa Island","Burma Road","75125","75125",2008-07-24,"M002","Male",NA,"3","Adult","Switch","AVM replaced with Holohil",0
+"Santa Rosa Island","Burma Road","23450","4725423450",2008-07-27,"F138","Female",NA,"1","Adult","Remove",NA,0
+"Santa Rosa Island","Burma Road","3784A","485F33784A",2008-07-27,"M039","Male",NA,"1","Adult","Switch",NA,0
+"Santa Rosa Island","Johnsons Lee, La Jolla, Wreck","A4A78","4A594A4A78",2008-08-21,"F054","Female",NA,"0","Pup","Add","168.257(.2552); ATS",0
+"Santa Rosa Island","Johnsons Lee, La Jolla, Wreck","96B79","4843496B79",2008-08-22,"F145","Female",NA,"1","Adult","Switch","168.0400(.0372)",0
+"Santa Rosa Island","Johnsons Lee, La Jolla, Wreck","7145F","453B37145F",2008-08-22,"M014","Male",NA,"2","Adult","Switch","168.7610(.7591)",0
+"San Miguel Island","CHARCOAL CANYON GRID","B0E36","424B3B0E36",2008-08-03,"M212","Male",NA,"3","Adult","Remove",NA,0
+"San Miguel Island","CHARCOAL CANYON GRID","03A13","4360203A13",2008-08-03,"F305","Female",NA,"3","Adult","Switch","REPLACED COLLAR",0
+"San Miguel Island","CARDWELL POINT GRID","73B52","484B373B52",2008-08-14,"M251","Male",NA,"1","Adult","Add",NA,0
+"San Miguel Island","CARDWELL POINT GRID","A3E53","48493A3E53",2008-08-14,"F344","Female",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Arlington Canyon, Garanon Cyn","7634C","453B47634C/495A094D1D",2008-08-28,"M047","Male",NA,"2","Adult","Remove",NA,0
+"Santa Rosa Island","Arlington Canyon, Garanon Cyn","34F10","4959734F10",2008-08-29,"F149","Female",NA,"1","Adult","Switch","recollar w ATS 168.440(.4385)",0
+"Santa Rosa Island","Arlington Canyon, Garanon Cyn","B2D61","44577B2D61",2008-08-29,"M031","Male",NA,"1","Adult","Remove","COLLAR REMOVED",0
+"Santa Rosa Island","Arlington Canyon, Garanon Cyn","47B58","4949147B58",2008-08-28,"F147","Female",NA,"2","Adult","Remove","COLLAR REMOVED",0
+"Santa Rosa Island","Arlington Canyon, Garanon Cyn","E1D7D","45381E1D7D",2008-08-29,"M046","Male",NA,"1","Adult","Switch","NEW HOLOHIL 168.4880 (Y,B,Y)",0
+"Santa Rosa Island","Johnsons Lee, La Jolla, Wreck","E1154","492A4E1154",2008-08-21,"M053","Male",NA,"0","Pup","Add","168.892(.8917); Holohil",0
+"San Miguel Island","CHARCOAL CANYON GRID","86871","485F786871",2008-08-01,"F343","Female",NA,"1","Adult","Add",NA,0
+"San Miguel Island","CHARCOAL CANYON GRID","60C0C","4847260C0C",2008-08-02,"M250","Male",NA,"1","Adult","Add",NA,0
+"San Miguel Island","CARDWELL POINT GRID","F4B39","44577F4B39",2008-08-16,"F322","Female",NA,"2","Adult","Switch","REPLACED COLLAR",0
+"San Miguel Island","CARDWELL POINT GRID","E666D","430F4E666D",2008-08-14,"M240","Male",NA,"2","Adult","Switch","REPLACED COLLAR",0
+"San Miguel Island","JACKASS FLATS GRID","E770A","453B0E770A",2008-08-27,"F301","Female",NA,"3","Adult","Remove","REMOVED COLLAR",0
+"San Miguel Island","JACKASS FLATS GRID","20F04","453B220F04",2008-08-29,"F319","Female",NA,"2","Adult","Remove","REMOVED COLLAR",0
+"San Miguel Island","JACKASS FLATS GRID","E677F","44572E677F",2008-08-28,"M252","Male",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Arlington Canyon, Garanon Cyn","B2D61","44577B2D61",2008-08-30,"M031","Male",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Soledad Canyon, Dry Canyon","B1256","484C5B1256",2008-09-05,"M041","Male",NA,"1","Adult","Remove","COLLAR REMOVED",0
+"Santa Rosa Island","Soledad Canyon, Dry Canyon","36417","492C336417",2008-09-06,"F154","Female",NA,"0","Pup","Add","installed holohil #13754",0
+"Santa Rosa Island","Soledad Canyon, Dry Canyon","12270","453B112270",2008-09-07,"M023","Male",NA,"2","Adult","Remove","Removed Collar",0
+"Santa Rosa Island","Trancion Canyon, Lighthouse Road","47E09","430F547E09",2008-09-11,"M040","Male",NA,"2","Adult","Remove","Removed Collar",0
+"Santa Rosa Island","Trancion Canyon, Lighthouse Road","47E09","430F547E09",2008-09-12,"M040","Male",NA,"2","Adult","Add","Gave collar Holohil # 137523",0
+"San Miguel Island","SANDBLAST PASS GRID","16449","4A1D516449",2008-09-26,"M253","Male",NA,"1","Adult","Add",NA,0
+"San Miguel Island","SANDBLAST PASS GRID","93901","4538693901",2008-09-26,"M221","Male",NA,"2","Adult","Switch","Changed out faulty collar",0
+"San Miguel Island","SANDBLAST PASS GRID","E2D02","4A4D7E2D02",2008-09-27,"M254","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","SANDBLAST PASS GRID","C6B0E","494A0C6B0E",2008-09-29,"F345","Female",NA,"0","Pup","Add",NA,0
+"San Miguel Island","SANDBLAST PASS GRID","94714","4457094714",2008-09-29,"M225","Male",NA,"3","Adult","Switch","CHANGED OUT FAULTY COLLAR",0
+"Santa Rosa Island","Soledad Canyon, Dry Canyon","72139","4458072139",2008-09-05,"M022","Male",NA,"1","Adult","Remove","Collar Removed",0
+"Santa Rosa Island","Soledad Canyon, Dry Canyon","C0102","484B0C0102",2008-09-07,"F146","Female",NA,"1","Adult","Remove","Removed collar",0
+"Santa Rosa Island","Soledad Canyon, Dry Canyon","50E01","4458250E01",2008-09-05,"F132","Female",NA,"1","Adult","Switch","Replaced collar new holohil # 137521",0
+"Santa Rosa Island","Brockway Road","3581A","453B23581A",2008-09-25,"F130","Female",NA,"2","Adult","Remove",NA,0
+"Santa Rosa Island","Brockway Road","01262","453B201262",2008-09-26,"M056","Male",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Brockway Road","83712","4A59283712",2008-09-26,"M058","Male",NA,"0","Pup","Add","168.7400 (.7404)",0
+"Santa Rosa Island","Quemada and Old Ranch","3512D","1F3033512D",2008-10-11,"F131","Female",NA,"4","Adult","Remove",NA,0
+"Santa Rosa Island","Quemada and Old Ranch","C6F06","4A4A3C6F06",2008-10-10,"F167","Female",NA,"0","Pup","Add","168.842 (.8418) Holohil",0
+"Santa Rosa Island","Lobo Canyon, Smith, Ranch","D516D","48436D516D",2008-10-18,"M033","Male",NA,"1","Adult","Remove","Holohil not transmitting; removed",0
+"Santa Rosa Island","Lobo Canyon, Smith, Ranch","F1555","49476F1555",2008-10-16,"M048","Male",NA,"1","Adult","Remove","AVM (#69068) missing antenna; removed",0
+"Santa Rosa Island","Lobo Canyon, Smith, Ranch","E6D1E","432B1E6D1E",2008-10-18,"F124","Female",NA,"4","Adult","Switch","AVM (#69074) removed; new Holohil (168.7778)",0
+"Santa Rosa Island","Lobo Canyon, Smith, Ranch","26210","4457726210",2008-10-16,"M015","Male",NA,"2","Adult","Switch","Replaced collar with new holohil 168.9330",0
+"Santa Rosa Island","Lobo Canyon, Smith, Ranch","C5B32","453B0C5B32",2008-10-17,"F139","Female",NA,"2","Adult","Remove","removed AVM",0
+"Santa Rosa Island","East Point  Road, Torrey Pines","E7E64","44572E7E64",2008-10-03,"F129","Female",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","Wreck Road / San Augustin Canyon","B1311","47100B1311",2008-09-26,"M036","Male",NA,"1","Adult","Remove",NA,0
+"Santa Rosa Island","East Point  Road, Torrey Pines","83149","4538183149",2008-10-02,"M019","Male",NA,"2","Adult","Remove",NA,0
+"Santa Rosa Island","East Point  Road, Torrey Pines","F3950","432P0F3950",2008-10-02,"F111","Female",NA,"3","Adult","Remove",NA,0
+"Santa Rosa Island","East Point  Road, Torrey Pines","7792E","432B37792E",2008-10-02,"M006","Male",NA,"3","Adult","Switch",NA,0
+"Santa Rosa Island","Wreck Road / San Augustin Canyon","A1F4B","492A7A1F4B",2008-09-25,"F160","Female",NA,"0","Pup","Add","168.586 (.5845)",0
+"Santa Rosa Island","Wreck Road / San Augustin Canyon","B7F1A","44582B7F1A",2008-09-25,"M020","Male",NA,"2","Adult","Remove",NA,0
+"Santa Rosa Island","Main Road, Black Mountain to Ranch","00D05","4949200D05",2008-10-25,"F151","Female",NA,"1","Adult","Switch",NA,0
+"Santa Rosa Island","Carrington","80556","484C580556",2008-10-30,"M042","Male",NA,"1","Adult","Remove","removed collar",0
+"Santa Rosa Island","Trancion Canyon Grid","E261C","485F5E261C",2009-08-02,"F150","Female",NA,"2","Adult","Remove","Removed collar, not transmitting, no antenna; recollar w ATS 168.440(.4385)",0
+"Santa Rosa Island","Johnsons Lee Grid","A180A","220D0A180A",2009-08-06,"F141","Female",NA,"3","Adult","Remove",NA,0
+"San Miguel Island","CARDWELL POINT GRID","53A78","4313353A78",2009-08-08,"F306","Female",NA,"3","Adult","Add",NA,0
+"San Miguel Island","CARDWELL POINT GRID","A3E53","48493A3E53",2009-08-09,"F344","Female",NA,"1","Adult","Switch",NA,0
+"San Miguel Island","CARDWELL POINT GRID","71071","1F79671071",2009-08-06,"F334","Female",NA,"4","Adult","Switch","SWITCHED COLLAR",0
+"San Miguel Island","CARDWELL POINT GRID","8331E","445708331E",2009-08-06,"M235","Male",NA,"2","Adult","Remove","REMOVED COLLAR",0
+"Santa Rosa Island","Pocket Field Grid","34F10","4959734F10",2009-07-08,"F149","Female",NA,"1","Adult","Remove",NA,0
+"Santa Rosa Island","Bee Canyon Grid","56141","4723756141",2009-07-08,"F140","Female",NA,"2","Adult","Remove",NA,0
+"Santa Rosa Island","Bee Canyon Grid","D353A","484F2D353A",2009-07-08,"M035","Male",NA,"1","Adult","Remove",NA,0
+"Santa Rosa Island","China Camp Grid","E6A16","4A590E6A16",2009-07-25,"M068","Male",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Burma Road Grid","C6553","49590C6553",2009-07-22,"F164","Female",NA,"1","Adult","Switch",NA,0
+"Santa Rosa Island","Arlington Springs Grid","A266D","43603A266D",2009-07-23,"F104","Female",NA,"2","Adult","Remove",NA,0
+"San Miguel Island","GM Canyon","23B15","453B423B15",2008-10-10,"F303","Female",NA,"2","Adult","Remove","REMOVED FAULTY AVM",0
+"San Miguel Island","CROOK","C4E21","48603C4E21",2008-11-20,"F346","Female",NA,"0","Pup","Add",NA,0
+"San Miguel Island","CROOK","4052B","484A04052B",2008-11-22,"M255","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","CROOK","90C7D","4313690C7D",2008-11-22,"F321","Female",NA,"2","Adult","Remove","REMOVED FAULTY AVM",0
+"San Miguel Island","CARD TR","D0D17","4A1D0D0D17",2008-11-23,"M256","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","CARD TR","E473E","485F6E473E",2008-11-23,"F347","Female",NA,"0","Pup","Add",NA,0
+"San Miguel Island","RANGER","94714","4457094714",2008-12-01,"M225","Male",NA,"3","Adult","Remove",NA,0
+"San Miguel Island","W END","C4C41","453B0CC4C41",2008-12-05,"F324","Female",NA,"2","Adult","Remove","REMOVED FAULTY AVM COLLAR",0
+"San Miguel Island","W END","83630","4457283630",2008-12-04,"M231","Male",NA,"2","Adult","Remove","REMOVED FAULTY AVM COLLAR",0
+"San Miguel Island","W END","C2E6D","44567C2E6D",2008-12-04,"M229","Male",NA,"2","Adult","Remove","REMOVED FAULTY AVM COLLAR",0
+"San Miguel Island","GM Canyon 2","55C2F","492F055C2F",2008-12-19,"M257","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","GM Canyon 2","C7602","496B7C7602",2008-12-18,"F348","Female",NA,"0","Pup","Add",NA,0
+"San Miguel Island","CARDWELL POINT GRID","81142","4539081142",2009-08-08,"M227","Male",NA,"2","Adult","Remove","REMOVED COLLAR",0
+"San Miguel Island","SANDBLAST PASS GRID","B3252","453B0B3252",2009-08-21,"F316","Female",NA,"2","Adult","Remove",NA,0
+"San Miguel Island","CHARCOAL CANYON GRID","F4C6C","485F4F4C6C",2009-09-17,"M259","Male",NA,"1","Adult","Add",NA,0
+"San Miguel Island","CHARCOAL CANYON GRID","E4D11","484F5E4D11",2009-09-19,"F349","Female",NA,"1","Adult","Add",NA,0
+"San Miguel Island","CHARCOAL CANYON GRID","B282A","433D5B282A",2009-09-18,"F307","Female",NA,"2","Adult","Add",NA,0
+"San Miguel Island","SANDBLAST PASS GRID","84E33","4313484E33",2009-08-23,"M206","Male",NA,"2","Adult","Switch",NA,0
+"San Miguel Island","SANDBLAST PASS GRID","C7A0A","484D6C7A0A",2009-08-20,"M244","Male",NA,"1","Adult","Remove","REMOVED COLLAR",0
+"San Miguel Island","SANDBLAST PASS GRID","03A13","4360203A13",2009-08-20,"F305","Female",NA,"3","Adult","Switch",NA,0
+"Santa Rosa Island","Northwest Anchorage","D0F75","44582D0F75",2009-09-20,"F118","Female",NA,"3","Adult","Add",NA,0
+"Santa Rosa Island","Old Ranch Canyon Grid","7792E","432B37792E",2009-09-09,"M006","Male",NA,"4","Adult","Switch","Switched ATS for GPS collar",0
+"Santa Rosa Island","Old Ranch Canyon Grid","55860","4B1C755860",2009-09-12,"F174","Female",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","East Point  Road","C597A","4A594C597A",2009-09-13,"M070","Male",NA,"1","Adult","Add","GPS collar",0
+"Santa Rosa Island","Brockway Road","0227D","4A5A30227D",2009-09-04,"F173","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Carrington Point Grid","F1555","49476F1555",2009-09-06,"M048","Male",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Sierra Pablo Grid","22354","4A1D022354",2009-09-06,"M069","Male",NA,"1","Adult","Add",NA,0
+"San Miguel Island","JACKASS FLATS GRID","71C60","4A1D771C60",2009-09-04,"M258","Male",NA,"1","Adult","Add",NA,0
+"San Miguel Island","JACKASS FLATS GRID","50665","453B150665",2009-09-06,"F341","Female",NA,"3","Adult","Switch",NA,0
+"San Miguel Island","JACKASS FLATS GRID","E770A","453B0E770A",2009-09-02,"F301","Female",NA,"3","Adult","Add",NA,0
+"San Miguel Island","JACKASS FLATS GRID","63E0F","4458263E0F",2009-09-04,"M211","Male",NA,"4","Adult","Switch",NA,0
+"San Miguel Island","JACKASS FLATS GRID","27F67","484E527F67",2009-09-02,"M248","Male",NA,"1","Adult","Remove","CS",0
+"San Miguel Island","Ranger Station","94714","4457094714",2009-08-05,"M225","Male",NA,"2","Adult","Add","Replaced malfunctioning collar during Target Trap",0
+"Santa Rosa Island","Cherry Canyon Grid","80C3F","4457280C3F",2009-09-09,"M064","Male",NA,"3","Adult","Switch","GPS COLLAR.",0
+"Santa Rosa Island","Northwest Anchorage","D516D","48436D516D",2009-09-16,"M033","Male",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Northwest Anchorage","D0F75","44582D0F75",2009-09-16,"F118","Female",NA,"3","Adult","Remove",NA,0
+"Santa Rosa Island","Wreck Road: San Augustin to Johnsons Lee","73856","4A0E073856",2009-11-12,"M077","Male",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Wreck Road: San Augustin to Johnsons Lee","A6234","4B1D5A6234",2009-11-13,"F178","Female",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Twin Peaks Road End","64968","485E364968",2009-12-18,"M043","Male",NA,"1","Adult","Remove","Removed old AVM collar (transmitter missing)",0
+"Santa Rosa Island","Twin Peaks Road End","64968","485E364968",2009-12-20,"M043","Male",NA,"1","Adult","Add","just added collar Holohil S",0
+"Santa Rosa Island","Black Mountain","D2B53","492A7D2B53",2009-09-18,"M071","Male",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Pocket Field Grid","A3039","4B043A3039",2010-07-12,"M080","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Main/Lighthouse Targ.","96B79","4843496B79",2010-07-19,"F145","Female",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","Quemada Canyon Grid","E0472","4711E0472",2010-07-21,"F152","Female",NA,"2","Adult","Remove",NA,0
+"Santa Rosa Island","Main, Burma and Signal Roads","E261C","485F5E261C",2010-08-18,"F150","Female",NA,"3","Adult","Add",NA,0
+"Santa Rosa Island","Main, Burma and Signal Roads","42D3B","4959042D3B",2010-08-18,"M050","Male",NA,"3","Adult","Switch",NA,0
+"Santa Rosa Island","Black Mountain","8422B","492968422B",2009-09-18,"M051","Male",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","Wreck Road at upper Quemada","5755F","4A5E25755F",2009-09-20,"M073","Male",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Reservoir","26210","4457726210",2009-09-19,"M015","Male",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","Verde Canyon on Smith","42558","4930442558",2009-09-18,"M072","Male",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Smith Highway above Windmill","B6255","453B0B6255",2009-09-21,"M066","Male",NA,"1","Adult","Switch",NA,0
+"Santa Rosa Island","Navy Bunker Road","34475","4948134475",2009-10-02,"F175","Female",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Pocket Field Target","80010","4B1D080010",2009-10-16,"F177","Female",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Orrs Camp/Arlington","12750","985121008412750",2009-10-16,"F176","Female",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Orrs Camp/Arlington","72507","985121012572507",2009-10-17,"M074","Male",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Quemada Rd/ Wreck Rd Junction / Upper Torrey Pines","80E66","492A580E66",2009-10-18,"M075","Male",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Burma and Upper Main","2543F","472C72543F",2009-10-29,"M028","Male",NA,"2","Adult","Remove",NA,0
+"Santa Rosa Island","Burma and Upper Main","C7B1B","43427C7B1B",2009-10-29,"F125","Female",NA,"3","Adult","Remove",NA,0
+"Santa Rosa Island","Burma and Upper Main","D4C63","4A0C1D4C63",2009-10-29,"M076","Male",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Signal/Mid Main Roads","B0D62","44577B0D62",2009-11-02,"F134","Female",NA,"2","Adult","Remove",NA,0
+"Santa Rosa Island","Lobo Canyon/Cow","77001","4920477001",2009-11-06,"M052","Male",NA,"1","Adult","Switch","Removed telonics collar, installed GPS",0
+"Santa Rosa Island","China Camp Grid","E6A16","4A590E6A16",2010-07-03,"M068","Male",NA,"1","Adult","Switch",NA,0
+"Santa Rosa Island","Lighthouse Road Grid","B0712","4A732B0712",2010-07-08,"M079","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Sierra Pablo Grid","22354","4A1D022354",2010-07-22,"M069","Male",NA,"1","Adult","Switch",NA,0
+"Santa Rosa Island","Telephone Road Grid","00D05","4949200D05",2010-08-04,"F151","Female",NA,"3","Adult","Remove","Signal Interference",0
+"Santa Rosa Island","Telephone Road Grid","80C3F","4457280C3F",2010-08-05,"M064","Male",NA,"4","Adult","Switch","Removed GPS, replaced holohil (VHF)",0
+"Santa Rosa Island","Smith Highway at Windmill Canyon","D0701","492A2D0701",2010-08-07,"F153","Female",NA,"2","Adult","Remove",NA,0
+"Santa Rosa Island","Smith Highway at Windmill Canyon","77001","4920477001",2010-08-07,"M052","Male",NA,"1","Adult","Switch",NA,0
+"Santa Rosa Island","Reservoir","F1555","49476F1555",2010-08-07,"M048","Male",NA,"2","Adult","Remove",NA,0
+"Santa Rosa Island","Signal Road","D6642","4A1C7D6642",2010-08-02,"F180","Female",NA,"1","Adult","Add",NA,0
+"San Miguel Island","CHARCOAL CANYON GRID","B7104","4A750B7104",2010-08-26,"M277","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","00C50","4A0D500C50",2010-08-26,"F355","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","15255","4A0C215255",2010-09-09,"F356","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","CARDWELL POINT GRID","57D6C","4B04057D6C",2010-09-22,"F357","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","CARDWELL POINT GRID","D0522","4A0A7D0522",2010-09-22,"M279","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","CARDWELL POINT GRID","73B52","484B373B52",2010-09-26,"M251","Male",NA,"2","Adult","Remove","malfunctioning",0
+"San Miguel Island","JACKASS FLATS GRID","01E1A","4A0D501E1A",2010-10-08,"F359","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","JACKASS FLATS GRID","56C06","4A0A656C06",2010-10-08,"F358","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","JACKASS FLATS GRID","0074A","484F40074A",2010-10-08,"F337","Female",NA,"2","Adult","Remove",NA,0
+"San Miguel Island","SANDBLAST PASS GRID","F5200","4A0D7F5200",2010-09-10,"M278","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Lower Acapulco Canyon","71E45","4A73071E45",2010-08-18,"M081","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Main, Burma and Signal Roads","F4F4E","4A0A7F4F4E",2010-08-18,"F181","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Main, Burma and Signal Roads","60411","484B760411",2010-08-18,"F170","Female",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","Main, Burma and Signal Roads","C7B1B","43427C7B1B",2010-08-18,"F125","Female",NA,"3","Adult","Add",NA,0
+"Santa Rosa Island","Main, Burma and Signal Roads","2543F","472C72543F",2010-08-18,"M028","Male",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Main, Burma and Signal Roads","D2B53","492A7D2B53",2010-08-23,"M071","Male",NA,"2","Adult","Remove","Removed GPS collar",0
+"Santa Rosa Island","Wreck Road/Quemada Road","F0B62","4A0D7F0B62",2010-08-18,"F182","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Wreck Road/Quemada Road","14125","4310114125",2010-08-21,"F107","Female",NA,"4","Adult","Remove",NA,0
+"Santa Rosa Island","Wreck Road/Quemada Road","95C6F","4A0D695C6F",2010-08-23,"M082","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","China Camp 1","0433A","4A4F30433A",2011-02-03,"M089","Male",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Lopez Road","B2560","4B1A6B2560",2010-08-21,"F183","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Smith, Reservoir, Lobo","42558","4930442558",2010-09-01,"M072","Male",NA,"2","Adult","Remove","Remove GPS collar",0
+"Santa Rosa Island","CHINA CAMP","36401","4A0E036401",2010-12-12,"M087","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Northwest Anchorage","D516D","48436D516D",2010-09-01,"M033","Male",NA,"3","Adult","Remove","Removed GPS collar",0
+"Santa Rosa Island","Wreck Road: San Augustin to Johnsons Lee","A5825","4A0A7A5825",2010-09-30,"M083","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Wreck Road: San Augustin to Johnsons Lee","12843","4A0E012843",2010-09-30,"F184","Female",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Main and Signal Roads II","21E0F","4A0E121E0F",2010-10-02,"M084","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Main and Signal Roads II","05678","4A0B305678",2010-10-02,"F185","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Main and Signal Roads II","C6561","4B046C6561",2010-10-03,"M085","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Main and Signal Roads II","25401","4B1B225401",2010-10-04,"M086","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","East Point  Road/Torrey Pines Road","83149","4538183149",2010-10-13,"M019","Male",NA,"3","Adult","Add",NA,0
+"Santa Rosa Island","East Point  Road/Torrey Pines Road","83149","4538183149",2010-10-15,"M019","Male",NA,"3","Adult","Switch",NA,0
+"Santa Rosa Island","Lobo Canyon and side clusters","F1155","4A713F1155",2010-11-15,"F186","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Army Camp","5755F","4A5E25755F",2010-11-26,"M073","Male",NA,"2","Adult","Switch","Replaced GPS with Holohil",0
+"Santa Rosa Island","Quinn Knob Road","53460","4A6A353460",2011-01-23,"M088","Male",NA,"2","Adult","Add","added collar (155127, 168.819)",0
+"San Miguel Island","Ranger Station to Campground","E537D","4A4E7E537D",2010-07-14,"M264","Male",NA,"1","Adult","Remove",NA,0
+"San Miguel Island","Ranger Station to Campground","3061E","484C63061E",2010-07-15,"M245","Male",NA,"3","Adult","Remove",NA,0
+"San Miguel Island","Ranger Station to Campground","07C0B","453B107C0B",2010-07-16,"F351","Female",NA,"2","Adult","Remove",NA,0
+"San Miguel Island","Ranger Station to Campground","54E46","4A6C054E46",2010-07-17,"M265","Male",NA,"1","Adult","Remove",NA,0
+"San Miguel Island","Ranger Station to Campground","B3966","4A441B3966",2010-07-15,"M267","Male",NA,"1","Adult","Remove","Sirtrack",0
+"San Miguel Island","Willow Canyon pensite","C6125","4A1D0C6125",2010-07-28,"M269","Male",NA,"1","Adult","Remove",NA,0
+"San Miguel Island","Willow Canyon pensite","66C6E","424E766C6E",2010-07-29,"M214","Male",NA,"3","Adult","Remove",NA,0
+"San Miguel Island","Willow Canyon pensite","F3164","430F6F3164",2010-07-29,"F313","Female",NA,"3","Adult","Remove",NA,0
+"San Miguel Island","Willow Canyon pensite","86128","985121012486128",2010-07-29,"M271","Male",NA,"1","Adult","Remove",NA,0
+"San Miguel Island","Willow Canyon pensite","95869","4860395869",2010-08-01,"F353","Female",NA,"1","Adult","Remove",NA,0
+"San Miguel Island","Nidever Mouse Grid area","87160","451F087160",2010-07-30,"F352","Female",NA,"1","Adult","Remove","removed Sirtrack #7,",0
+"San Miguel Island","Nidever Mouse Grid area","81E3B","4A5E281E3B",2010-08-01,"F354","Female",NA,"1","Adult","Remove","Removed Sirtrack",0
+"San Miguel Island","Cuyler Bluffs","85C2F","484E485C2F",2010-08-11,"M273","Male",NA,"1","Adult","Remove","Removed Sirtrack Collar",0
+"San Miguel Island","Cuyler Bluffs","07B05","4B0B707B05",2010-08-12,"M276","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","Cuyler Bluffs","86871","485F786871",2010-08-14,"F343","Female",NA,"1","Adult","Remove","remove malfunctioning collar",0
+"San Miguel Island","East End Dunes","B614D","4A0B7B614D",2010-11-11,"F360","Female",NA,"2","Adult","Add",NA,1
+"San Miguel Island","East End Dunes","93132","985121011293132",2010-11-13,"M270","Male",NA,"2","Adult","Remove","removed sirtrack #13",0
+"San Miguel Island","East End Dunes","52B7A","4A0B752B7A",2010-11-13,"M280","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Cardwell Point","C2036","4B044C2036",2010-11-25,"F361","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Cardwell Point","75104","4B02375104",2010-11-27,"F362","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Cardwell Point","25A63","4458225A63",2010-11-27,"F310","Female",NA,"3","Adult","Remove","REMOVED BROKEN HOLOHIL",0
+"San Miguel Island","Cardwell Point","73E78","4A0E073E78",2010-12-08,"F363","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","China Camp 1","36401","4A0E036401",2011-02-07,"M087","Male",NA,"0","Pup","Remove","removed unknown Holohil collar;",0
+"Santa Rosa Island","China Camp 1","A744B","4B187A744B",2011-02-07,"M090","Male",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Old Ranch Canyon Grid","87821","900118001187821",2011-08-06,"M095","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Old Ranch Canyon Grid","55860","4B1C755860",2011-08-07,"F174","Female",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","Quemada Canyon Grid","B1311","47100B1311",2011-08-03,"M036","Male",NA,"3","Adult","Add",NA,0
+"Santa Rosa Island","Quemada Canyon Grid","E0472","4711E0472",2011-08-04,"F152","Female",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Quemada Canyon Grid","F0B62","4A0D7F0B62",2011-08-04,"F182","Female",NA,"1","Adult","Switch",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","C3F63","4A602C3F63",2011-09-26,"M266","Male",NA,"2","Adult","Remove",NA,0
+"San Miguel Island","SANDBLAST PASS GRID","08117","900118001208117",2011-09-26,"M285","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","55C2F","492F055C2F",2011-09-27,"M257","Male",NA,"3","Adult","Switch",NA,0
+"Santa Rosa Island","Bee Canyon Grid","D353A","484F2D353A",2011-07-04,"M035","Male",NA,"3","Adult","Add","Added collar (162443, 168.122)",0
+"Santa Rosa Island","Pocket Field Grid","4466C","4A7114466C",2011-06-29,"M091","Male",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Pocket Field Grid","A426D","4B053A426D",2011-06-30,"F187","Female",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Arlington Springs Grid","C0102","484B0C0102",2011-06-30,"F146","Female",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Arlington Springs Grid","1480C","4A1D01480C",2011-07-01,"F163","Female",NA,"2","Adult","Remove","ATS",0
+"Santa Rosa Island","Verde Canyon Grid","41B20","4923241B20",2011-07-25,"M093","Male",NA,"2","Adult","Add","Added Holohil collar",0
+"Santa Rosa Island","Verde Canyon Grid","84001","4A4F084001",2011-07-25,"F188","Female",NA,"2","Adult","Add","added/kept(?) Holohil collar: serial 138672, freq. 168.834",0
+"Santa Rosa Island","Dry Canyon Grid","65117","495A065117",2011-07-25,"M094","Male",NA,"2","Adult","Add","just added Holohil collar:  serial 107357, freq. 167.331",0
+"Santa Rosa Island","Arlington Canyon Grid","63653","4A75163653",2011-07-24,"M092","Male",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Wreck Canyon Grid","E1154","492A4E1154",2011-08-03,"M053","Male",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","Wreck Canyon Grid","A4A78","4A594A4A78",2011-08-08,"F054","Female",NA,"2","Adult","Remove",NA,0
+"Santa Rosa Island","Wreck Canyon Grid","C0D60","4A66C0D60",2011-08-08,"M096","Male",NA,"1","Adult","Add","collar frequency 167.842, serial #162439",0
+"Santa Rosa Island","Signal Road/Mid Smith Highway","12270","453B112270",2011-08-18,"M023","Male",NA,"3","Adult","Add","Holohil 106033 168.018 recorded, does not say if was added or already on",0
+"Santa Rosa Island","Signal Road/Mid Smith Highway","83712","4A59283712",2011-08-18,"M058","Male",NA,"1","Adult","Remove",NA,0
+"Santa Rosa Island","Signal Road/Mid Smith Highway","87440","900118001187440",2011-08-18,"M097","Male",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Signal Road/Mid Smith Highway","36417","492C336417",2011-08-19,"F154","Female",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","Signal Road/Mid Smith Highway","51511","4711651511",2011-08-20,"M032","Male",NA,"3","Adult","Switch",NA,0
+"Santa Rosa Island","Smith Highway near Lobo Canyon","25E35","4A0B225E35",2011-08-19,"M098","Male",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Burma Road Transect","C7B1B","43427C7B1B",2011-08-21,"F125","Female",NA,"4","Adult","Remove",NA,0
+"Santa Rosa Island","Burma Road Transect","E261C","485F5E261C",2011-08-22,"F150","Female",NA,"3","Adult","Remove",NA,0
+"Santa Rosa Island","Burma Road Transect","84774","900118001184774",2011-08-22,"F189","Female",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Mid Main Road","87479","900118001187479",2011-08-23,"M099","Male",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Mid Main Road","05735","900118001205735",2011-08-23,"F190","Female",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Trancion Canyon Grid","85072","900118001185072",2011-08-25,"F191","Female",NA,"0","Pup","Add",NA,0
+"San Miguel Island","Nidever Canyon","C4F60","4A0C1C4F60",2011-09-03,"M281","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","CARDWELL POINT GRID","B112A","453B1B112A",2011-09-07,"M223","Male",NA,"2","Adult","Switch",NA,0
+"San Miguel Island","CARDWELL POINT GRID","F2A69","4A0B7F2A69",2011-09-07,"F364","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","CARDWELL POINT GRID","D5156","4A0B2D5156",2011-09-09,"M282","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Ranger Station","94714","4457094714",2011-09-13,"M225","Male",NA,"3","Adult","Remove",NA,0
+"San Miguel Island","JACKASS FLATS GRID","13750","4457213750",2011-09-15,"M283","Male",NA,"2","Adult","Add",NA,0
+"San Miguel Island","JACKASS FLATS GRID","13F0F","4A71613F0F",2011-09-15,"F365","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","JACKASS FLATS GRID","A0432","4A743A0432",2011-09-16,"M284","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","JACKASS FLATS GRID","B7D4D","4A0E0B7D4D",2011-09-16,"F366","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","86024","900118001186024",2011-09-26,"F368","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","54D62","4B05254D62",2011-09-24,"F367","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","Green Mountain","04869","900118001204869",2011-09-30,"F369","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Green Mountain","A7B60","485E4A7B60",2011-09-30,"F370","Female",NA,"2","Adult","Add",NA,0
+"San Miguel Island","Green Mountain","C7602","496B7C7602",2011-10-01,"F348","Female",NA,"2","Adult","Switch",NA,0
+"San Miguel Island","West End","72803","4457772803",2011-11-02,"F372","Female",NA,"2","Adult","Add",NA,0
+"San Miguel Island","West End","D4845","484C0D4845",2011-11-03,"F340","Female",NA,"2","Adult","Remove",NA,0
+"San Miguel Island","Behind Campground","186128","900118001186128",2011-11-07,"M287","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Behind Campground","85823","900118001185823",2011-11-08,"M288","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Brooks Pen Sites","03547","900118001203547",2011-12-29,"M289","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Sierra Pablo","45013","4B04245013",2011-10-03,"M101","Male",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Orrs Camp Road","34F10","4959734F10",2011-11-09,"F149","Female",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Orrs Camp Road","87453","900118001187453",2011-11-09,"F192","Female",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Twin Peaks Road","04953","900118001204953",2011-11-10,"M102","Male",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Housing","86634","900118001186634",2011-11-14,"F193","Female",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Main Road Paved","87268","900118001187268",2011-12-11,"F194","Female",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Carrington Green Road","D0F75","44582D0F75",2011-12-14,"F118","Female",NA,"4","Adult","Switch",NA,0
+"Santa Rosa Island","Carrington Green Road","2184D","4A0E02184D",2011-12-14,"F195","Female",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Carrington Point Road","F1555","49476F1555",2011-12-15,"M048","Male",NA,"3","Adult","Add",NA,0
+"Santa Rosa Island","Quemada Canyon","C6F06","4A4A3C6F06",2011-12-16,"F167","Female",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","Airstrip","83149","4538183149",2011-12-17,"M019","Male",NA,"3","Adult","Switch",NA,0
+"Santa Rosa Island","Torrey Pines","40962","900118001340962",2011-12-31,"F196","Female",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Ozone Station","E7E64","44572E7E64",2012-01-01,"F129","Female",NA,"4","Adult","Remove",NA,0
+"Santa Rosa Island","Johnsons Lee Grid","86885","900118001186885",2012-07-19,"F197","Female",NA,"1","Adult","Add","168.552",1
+"Santa Rosa Island","Trancion Canyon Grid","86945","900118001186945",2012-07-21,"F198","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Burma Road Grid","60411","484B760411",2012-07-25,"F170","Female",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","Wreck Canyon Grid","A4A78","4A594A4A78",2012-09-28,"F054","Female",NA,"2","Adult","Add","166.760/173742",0
+"Santa Rosa Island","Wreck Canyon Grid","21325","982000190721325",2012-09-29,"F199","Female",NA,"1","Adult","Add","168.741/106073",1
+"Santa Rosa Island","Mud Tanks","73145","982000149973145",2012-09-29,"M103","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Brooks Pens and Overlook","D0D17","4A1D0D0D17",2012-07-13,"M256","Male",NA,"2","Adult","Switch","New 167.915/173752",0
+"San Miguel Island","Brooks Pens and Overlook","03547","900118001203547",2012-07-14,"M289","Male",NA,"1","Adult","Remove",NA,1
+"San Miguel Island","East Willow Canyon","81177","4A61081177",2012-07-15,"M262","Male",NA,"3","Adult","Switch","New 168.1060/162442",0
+"San Miguel Island","Hurricane Deck","07202","900118001207202",2012-08-08,"M290","Male",NA,"3","Adult","Add","New 168.807/173765",1
+"San Miguel Island","Hurricane Deck","44036","4B08744036",2012-08-09,"M291","Male",NA,"2","Adult","Add","New 167.372/162433",0
+"Santa Rosa Island","Pocket Field Grid","4466C","4A7114466C",2012-08-16,"M091","Male",NA,"2","Adult","Remove",NA,1
+"San Miguel Island","JACKASS FLATS GRID","E677F","44572E677F",2012-08-30,"M252","Male",NA,"3","Adult","Add","168.842/138673",0
+"San Miguel Island","JACKASS FLATS GRID","63C2F","497F663C2F",2012-08-30,"F374","Female",NA,"3","Adult","Add","168.870/173766",0
+"San Miguel Island","JACKASS FLATS GRID","50665","453B150665",2012-08-30,"F341","Female",NA,"4","Adult","Switch","NEW 168.531/173761",0
+"San Miguel Island","CHARCOAL CANYON GRID","75086","982000149975086",2012-08-30,"M292","Male",NA,"0","Pup","Add","166.902/173744",1
+"San Miguel Island","CHARCOAL CANYON GRID","24908","485E224908",2012-09-02,"M293","Male",NA,"4","Adult","Add","166.864/173743",0
+"San Miguel Island","CARDWELL POINT GRID","47343","4A4E247343",2012-09-05,"M294","Male",NA,"2","Adult","Add","168.184/106042",0
+"San Miguel Island","CARDWELL POINT GRID","07084","900118001207084",2012-09-05,"F375","Female",NA,"0","Pup","Add","168.492/173760",1
+"San Miguel Island","CARDWELL POINT GRID","4514E","445804514E",2012-09-05,"F373","Female",NA,"2","Adult","Add","167.283/147228",0
+"San Miguel Island","East End of Gangplank 2","91785","982000163691785",2012-09-29,"M295","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","87568","982000153687568",2012-10-11,"F376","Female",NA,"1","Adult","Add","166.952/173745",1
+"San Miguel Island","SANDBLAST PASS GRID","55C2F","492F055C2F",2012-10-12,"M257","Male",NA,"4","Adult","Switch","New 168.681/173763",0
+"San Miguel Island","SANDBLAST PASS GRID","C6B0E","494A0C6B0E",2012-10-12,"F345","Female",NA,"4","Adult","Switch","Collar removed, no antenna; New 168.352/173758",0
+"San Miguel Island","SANDBLAST PASS GRID","78010","982000153678010",2012-10-12,"F377","Female",NA,"0","Pup","Add","168.383/106053",1
+"San Miguel Island","SANDBLAST PASS GRID","53510","982000163653510",2012-10-13,"M296","Male",NA,"0","Pup","Add","167.082/173747",1
+"Santa Rosa Island","Mid Main Road","92256","982000167792256",2012-10-20,"F200","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Mid Main Road","42D3B","4959042D3B",2012-10-20,"M050","Male",NA,"3","Adult","Switch",NA,0
+"Santa Rosa Island","Lower Torrey Pines Road","26079","982000190726079",2012-11-08,"F202","Female",NA,"0","Pup","Add","166.453/162421",1
+"Santa Rosa Island","Lower Torrey Pines Road","40962","900118001340962",2012-11-09,"F196","Female",NA,"1","Adult","Switch","New 167.115/173748 - Removed malfunctioning collar",1
+"Santa Rosa Island","EAST POINT","90816","982000190690816",2012-11-08,"F201","Female",NA,"0","Pup","Add","168.433/138667",1
+"Santa Rosa Island","Black Mountain","43388","982000167843388",2012-11-12,"M105","Male",NA,"0","Pup","Add","168.850/106079",1
+"San Miguel Island","Otter Harbor","A2719","4A4E1A2719",2012-11-23,"M297","Male",NA,"2","Adult","Add","COLLAR FREQ DRIFTED TO 167.227",0
+"San Miguel Island","Otter Harbor","61796","982000163661796",2012-11-23,"F378","Female",NA,"0","Pup","Add","168.209/173755",1
+"San Miguel Island","Otter Harbor","68110","982000163668110",2012-11-25,"M298","Male",NA,"0","Pup","Add","166.415/173741",1
+"San Miguel Island","Simonton/Caliche","D2E53","4A0D6D2E53",2012-12-08,"M299","Male",NA,"1","Adult","Add","167.021/138653",0
+"San Miguel Island","Simonton/Caliche","61981","982000163661981",2012-12-08,"F379","Female",NA,"2","Adult","Add","168.985/106085",0
+"San Miguel Island","Simonton/Caliche","71837","982000153671837",2012-12-09,"F380","Female",NA,"0","Pup","Add","168.669/106069",1
+"San Miguel Island","West End Dunes to Research Station","92634","982000167792634",2012-12-28,"F381","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","West End Dunes to Research Station","26421","982000190726421",2012-12-28,"M300","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","West End Dunes to Research Station","49488","982000153649488",2012-12-29,"F382","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","West End Dunes to Research Station","D4845","484C0D4845",2012-12-29,"F340","Female",NA,"3","Adult","Add",NA,0
+"San Miguel Island","Ranger Station Campground","21153","982000190721153",2012-12-30,"M301","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Ranger Station Campground","3061E","484C63061E",2012-12-31,"M245","Male",NA,"2","Adult","Add",NA,0
+"San Miguel Island","Ranger Station Campground","52B7A","4A0B752B7A",2013-01-01,"M280","Male",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","Black Mountain North","99525","982000167799525",2012-12-20,"F203","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Bridges near Pumphouse","00D05","4949200D05",2013-01-05,"F151","Female",NA,"4","Adult","Add",NA,0
+"Santa Rosa Island","Pocket/Burma/Smith Junction","83564","982000163683564",2013-01-05,"F204","Female",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Pocket/Burma/Smith Junction","12750","985121008412750",2013-01-05,"F176","Female",NA,"2","Adult","Remove",NA,0
+"Santa Rosa Island","Black Mountain","5755F","4A5E25755F",2013-07-09,"M073","Male",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","CHINA CAMP","71353","982000163671353",2013-01-19,"F205","Female",NA,"0","Pup","Add","168.122/162443",0
+"Santa Rosa Island","Burma Road","17137","982000150017137",2013-01-19,"M106","Male",NA,"0","Pup","Add","168.595/106065",1
+"Santa Rosa Island","Burma Road","99842","982000167799842",2013-01-19,"F206","Female",NA,"0","Pup","Add","168.295/173757",1
+"Santa Rosa Island","Burma Road","93678","982000190693678",2013-01-19,"M107","Male",NA,"0","Pup","Add","168.018/106033-M23's collar",0
+"Santa Rosa Island","Burma Road Grid","C6553","49590C6553",2013-07-26,"F164","Female",NA,"3","Adult","Remove",NA,0
+"Santa Rosa Island","Smith Highway/CarringtonGreen Road","77001","4920477001",2013-07-14,"M052","Male",NA,"2","Adult","Remove",NA,0
+"Santa Rosa Island","Smith Highway/CarringtonGreen Road","D0F75","44582D0F75",2013-07-15,"F118","Female",NA,"3","Adult","Remove",NA,0
+"Santa Rosa Island","China Camp Grid","71353","982000163671353",2013-07-25,"F205","Female",NA,"1","Adult","Remove",NA,0
+"Santa Rosa Island","Signal Road Grid","87479","900118001187479",2013-08-01,"M099","Male",NA,"1","Adult","Remove",NA,1
+"Santa Rosa Island","Orrs Camp Road","A3039","4B043A3039",2013-07-06,"M080","Male",NA,"2","Adult","Switch",NA,1
+"Santa Rosa Island","Orrs Camp Road","87453","900118001187453",2013-07-07,"F192","Female",NA,"2","Adult","Switch",NA,1
+"Santa Rosa Island","Orrs Camp Road","34F10","4959734F10",2013-07-07,"F149","Female",NA,"3","Adult","Switch",NA,0
+"Santa Rosa Island","Signal Road","36417","492C336417",2013-07-10,"F154","Female",NA,"4","Adult","Remove",NA,0
+"Santa Rosa Island","Signal Road","05735","900118001205735",2013-07-11,"F190","Female",NA,"1","Adult","Remove",NA,1
+"Santa Rosa Island","Housing, Foxpital, Ranch","86634","900118001186634",2013-07-08,"F193","Female",NA,"3","Adult","Remove",NA,1
+"Santa Rosa Island","Housing, Foxpital, Ranch","00D05","4949200D05",2013-07-08,"F151","Female",NA,"4","Adult","Remove",NA,0
+"Santa Rosa Island","Black Mountain","C6561","4B046C6561",2013-07-10,"M085","Male",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","Smith Highway/CarringtonGreen Road","F1155","4A713F1155",2013-07-12,"F186","Female",NA,"3","Adult","Remove",NA,1
+"Santa Rosa Island","Lighthouse Road Grid","B0712","4A732B0712",2013-08-03,"M079","Male",NA,"3","Adult","Remove",NA,1
+"Santa Rosa Island","Lighthouse Road Grid","A6234","4B1D5A6234",2013-08-05,"F178","Female",NA,"2","Adult","Remove",NA,0
+"Santa Rosa Island","Sierra Pablo Grid","22354","4A1D022354",2013-08-09,"M069","Male",NA,"2","Adult","Remove",NA,0
+"Santa Rosa Island","Wreck Canyon Grid","C0D60","4A66C0D60",2013-08-09,"M096","Male",NA,"2","Adult","Remove",NA,0
+"Santa Rosa Island","Wreck Canyon Grid","21325","982000190721325",2013-08-12,"F199","Female",NA,"2","Adult","Remove",NA,0
+"Santa Rosa Island","Quemada Canyon Grid","E0472","4711E0472",2013-08-08,"F152","Female",NA,"3","Adult","Remove","Tool didn't work on collar, used letterman",0
+"Santa Rosa Island","Airstrip","23795","989001000123795",2014-01-04,"M115","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Airstrip","23775","989001000123775",2014-01-04,"F213","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Clapp Springs","03614","4B1D003614",2014-01-04,"M116","Male",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Old Ranch Canyon Grid","55860","4B1C755860",2013-08-08,"F174","Female",NA,"3","Adult","Remove",NA,0
+"Santa Rosa Island","Verde Canyon Grid","99525","982000167799525",2013-08-14,"F203","Female",NA,"1","Adult","Remove",NA,1
+"Santa Rosa Island","Dry Canyon Grid","65117","495A065117",2013-08-15,"M094","Male",NA,"2","Adult","Remove",NA,0
+"Santa Rosa Island","Dry Canyon Grid","04953","900118001204953",2013-08-18,"M102","Male",NA,"1","Adult","Remove",NA,1
+"Santa Rosa Island","Pocket Field Grid","80010","4B1D080010",2013-08-23,"F177","Female",NA,"3","Adult","Switch","New collar 173756, 168.2815",0
+"Santa Rosa Island","Pocket Field Grid","4466C","4A7114466C",2013-08-23,"M091","Male",NA,"2","Adult","Add",NA,1
+"Santa Rosa Island","Arlington Springs Grid","C0102","484B0C0102",2013-08-25,"F146","Female",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","East Point Lagoon","55860","4B1C755860",2013-09-06,"F174","Female",NA,"3","Adult","Add",NA,0
+"Santa Rosa Island","Southeast Anchorage","26079","982000190726079",2013-09-04,"F202","Female",NA,"1","Adult","Switch",NA,1
+"Santa Rosa Island","Skunk Point","87821","900118001187821",2013-09-06,"M095","Male",NA,"1","Adult","Switch",NA,1
+"Santa Rosa Island","Box Canyon","40962","900118001340962",2013-09-07,"F196","Female",NA,"2","Adult","Switch",NA,1
+"Santa Rosa Island","Lower Quemada Canyon","C6F06","4A4A3C6F06",2013-09-06,"F167","Female",NA,"3","Adult","Switch",NA,0
+"Santa Rosa Island","Sierra Pablo Junction Canyon","45013","4B04245013",2013-09-08,"M101","Male",NA,"2","Adult","Switch",NA,1
+"Santa Rosa Island","Quemada Road","39380","989001001239380",2013-09-08,"M108","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Verde Canyon Marine Terrace","41B20","4923241B20",2013-09-12,"M093","Male",NA,"3","Adult","Switch",NA,0
+"Santa Rosa Island","Signal Road","26070","982000190726070",2013-10-31,"F207","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Signal Road","36417","492C336417",2013-10-31,"F154","Female",NA,"4","Adult","Add",NA,0
+"Santa Rosa Island","Signal Road","21285","982000190721285",2013-11-01,"M109","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Smith Highway between Arlington and Burma","87268","900118001187268",2013-11-04,"F194","Female",NA,"3","Adult","Switch",NA,1
+"Santa Rosa Island","Smith Highway between Arlington and Burma","16043","989001000416043",2013-11-04,"M110","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Lopez Road","16102","989001000416102",2013-11-08,"F208","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Lopez Road","16094","989001000416094",2013-11-09,"M111","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Lopez Road","07180","900118001207180",2013-11-09,"M100","Male",NA,"2","Adult","Switch",NA,1
+"Santa Rosa Island","Navy Bunker Road","85072","900118001185072",2013-11-10,"F191","Female",NA,"1","Adult","Remove",NA,1
+"Santa Rosa Island","China Camp/Rita Road","16039","989001000416039",2013-11-15,"F209","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Twin Peaks/Brockway Roads","50E01","4458250E01",2013-11-16,"F132","Female",NA,"4","Adult","Switch",NA,0
+"Santa Rosa Island","Twin Peaks/Brockway Roads","26225","989001000126225",2013-11-18,"M112","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Twin Peaks/Brockway Roads","04953","900118001204953",2013-11-18,"M102","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Lobo Canyon Gate","77001","4920477001",2013-11-18,"M052","Male",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Lobo Canyon Gate","25E35","4A0B225E35",2013-11-19,"M098","Male",NA,"3","Adult","Switch",NA,1
+"Santa Rosa Island","Clapp Springs","39033","989001001239033",2013-11-23,"M113","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Windmill & Cow Canyons","26263","989001000126263",2013-11-24,"F210","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Main Road Paved","26169","989001000126169",2013-12-12,"F211","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Main Road Paved","96B79","4843496B79",2013-12-12,"F145","Female",NA,"4","Adult","Switch",NA,0
+"Santa Rosa Island","Main Road Paved","0433A","4A4F30433A",2013-12-12,"M089","Male",NA,"4","Adult","Remove",NA,0
+"Santa Rosa Island","Main Road Paved","26203","989001000126203",2013-12-13,"M114","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Carrington/Reservoir","42558","4930442558",2013-12-14,"M072","Male",NA,"3","Adult","Add",NA,0
+"Santa Rosa Island","Housing","86634","900118001186634",2013-12-14,"F193","Female",NA,"3","Adult","Add",NA,1
+"Santa Rosa Island","Wreck Road","C0D60","4A66C0D60",2013-12-16,"M096","Male",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Upper Reservoir","23850","989001000123850",2013-12-17,"F212","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Pocket Field, Tecolote","12750","985121008412750",2014-01-02,"F176","Female",NA,"2","Adult","Add",NA,0
+"San Miguel Island","CARDWELL POINT GRID","4514E","445804514E",2013-10-02,"F373","Female",NA,"3","Adult","Remove",NA,0
+"San Miguel Island","CARDWELL POINT GRID","F2A69","4A0B7F2A69",2013-10-02,"F364","Female",NA,"1","Adult","Remove",NA,1
+"San Miguel Island","CARDWELL POINT GRID","57D6C","4B04057D6C",2013-10-03,"F357","Female",NA,"2","Adult","Remove",NA,1
+"San Miguel Island","Brooks Overlook Trail","D0D17","4A1D0D0D17",2013-09-08,"M256","Male",NA,"2","Adult","Switch",NA,0
+"San Miguel Island","Brooks Overlook Trail","47343","4A4E247343",2013-09-08,"M294","Male",NA,"2","Adult","Switch",NA,0
+"San Miguel Island","SANDBLAST PASS GRID","C3B3E","4A663C3B3E",2013-09-18,"M274","Male",NA,"1","Adult","Switch",NA,0
+"San Miguel Island","SANDBLAST PASS GRID","85823","900118001185823",2013-09-19,"M288","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","53510","982000163653510",2013-09-20,"M296","Male",NA,"1","Adult","Remove",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","15255","4A0C215255",2013-09-20,"F356","Female",NA,"3","Adult","Remove",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","72850","4843772850",2013-09-20,"F339","Female",NA,"3","Adult","Remove","CS COLLAR MISSING",0
+"San Miguel Island","SANDBLAST PASS GRID","08117","900118001208117",2013-09-22,"M285","Male",NA,"2","Adult","Remove",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","E4D11","484F5E4D11",2013-09-19,"F349","Female",NA,"3","Adult","Switch",NA,0
+"San Miguel Island","CHARCOAL CANYON GRID","75086","982000149975086",2013-09-20,"M292","Male",NA,"1","Adult","Remove",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","44036","4B08744036",2013-09-20,"M291","Male",NA,"3","Adult","Switch",NA,0
+"San Miguel Island","CARDWELL POINT GRID","B112A","453B1B112A",2013-10-04,"M223","Male",NA,"3","Adult","Remove",NA,0
+"San Miguel Island","CARDWELL POINT GRID","E7059","485F4E7095",2013-10-04,"M260","Male",NA,"3","Adult","Switch",NA,0
+"San Miguel Island","CARDWELL POINT GRID","53A78","4313353A78",2013-10-06,"F306","Female",NA,"4","Adult","Remove",NA,0
+"San Miguel Island","JACKASS FLATS GRID","50665","453B150665",2013-10-09,"F341","Female",NA,"4","Adult","Remove",NA,0
+"San Miguel Island","East slope of Green Mountain","04869","900118001204869",2013-11-06,"F369","Female",NA,"2","Adult","Switch",NA,1
+"San Miguel Island","East slope of Green Mountain","C7602","496B7C7602",2013-11-06,"F348","Female",NA,"3","Adult","Switch",NA,0
+"San Miguel Island","Willow Canyon","E7059","485F4E7095",2013-11-08,"M260","Male",NA,"3","Adult","Add",NA,0
+"San Miguel Island","East slope of Green Mountain near trail","A7B60","485E4A7B60",2013-11-09,"F370","Female",NA,"4","Adult","Switch",NA,0
+"San Miguel Island","Gangplank","F2A69","4A0B7F2A69",2013-11-16,"F364","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","Gangplank","4514E","445804514E",2013-11-17,"F373","Female",NA,"3","Adult","Add",NA,0
+"San Miguel Island","Gangplank","A3E53","48493A3E53",2013-11-18,"F344","Female",NA,"3","Adult","Remove",NA,0
+"San Miguel Island","W end of Gangplank","B112A","453B1B112A",2013-11-27,"M223","Male",NA,"3","Adult","Add",NA,0
+"San Miguel Island","Dry Lake Area","58227","982000153658227",2013-11-28,"M303","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Hurricane Deck/Nidever Canyon","26234","989001000126234",2013-12-05,"M305","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Hurricane Deck/Nidever Canyon","07B05","4B0B707B05",2013-12-06,"M276","Male",NA,"3","Adult","Switch",NA,1
+"San Miguel Island","Hurricane Deck/Nidever Canyon","44227","4A63144227",2013-12-06,"F350","Female",NA,"3","Adult","Switch",NA,0
+"San Miguel Island","Hurricane Deck/Nidever Canyon","87160","451F087160",2013-12-09,"F352","Female",NA,"3","Adult","Add",NA,0
+"San Miguel Island","Terrace below Brooks Overlook","B281A","48496B281A",2013-12-15,"F384","Female",NA,"3","Adult","Add",NA,0
+"San Miguel Island","Terrace below Brooks Overlook","56367","4A0E056367",2013-12-16,"M306","Male",NA,"2","Adult","Add",NA,0
+"San Miguel Island","Ranger Station","3061E","484C63061E",2013-12-18,"M245","Male",NA,"3","Adult","Add",NA,0
+"San Miguel Island","South side San Miguel Hill","39002","989001001239002",2013-12-20,"M307","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","South side San Miguel Hill","38980","989001001238980",2013-12-20,"F385","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Jackass Flats/area north of Dry Lake","63C2F","497F663C2F",2013-12-27,"F374","Female",NA,"3","Adult","Switch",NA,0
+"San Miguel Island","N-NW Slope of San Miguel Hill","72850","4843772850",2014-01-12,"F339","Female",NA,"3","Adult","Add",NA,0
+"San Miguel Island","N-NW Slope of San Miguel Hill","78010","982000153678010",2014-01-13,"F377","Female",NA,"1","Adult","Switch",NA,1
+"San Miguel Island","Between Airstrip and Divine Hill","E537D","4A4E7E537D",2014-01-25,"M264","Male",NA,"2","Adult","Add",NA,0
+"San Miguel Island","Between Airstrip and Divine Hill","95869","4860395869",2014-01-26,"F353","Female",NA,"3","Adult","Add",NA,0
+"San Miguel Island","Above Otter Harbor","45A3D","453B345A3D",2013-07-05,"M249","Male",NA,"3","Adult","Switch",NA,0
+"San Miguel Island","NMML Research Station","59264","982000163659264",2013-07-04,"M302","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","NMML Research Station","49488","982000153649488",2013-07-05,"F382","Female",NA,"1","Adult","Switch",NA,1
+"San Miguel Island","Amphitheater through Lake Bed","56C06","4A0A656C06",2013-07-07,"F358","Female",NA,"2","Adult","Switch",NA,1
+"San Miguel Island","Amphitheater through Lake Bed","39016","989001001239016",2013-07-07,"F383","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","Amphitheater through Lake Bed","76810","982000163676810",2013-07-08,"M311","Male",NA,"2","Adult","Add",NA,1
+"San Miguel Island","Cardwell Point/Lower Cactus Canyon","C2036","4B044C2036",2013-07-15,"F361","Female",NA,"1","Adult","Switch",NA,1
+"San Miguel Island","East End Dunes/Willow Canyon","F5200","4A0D7F5200",2013-07-17,"M278","Male",NA,"2","Adult","Switch",NA,1
+"San Miguel Island","East End Dunes/Willow Canyon","79737","982000163679737",2013-07-17,"M304","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","East End Dunes/Willow Canyon","75104","4B02375104",2013-07-17,"F362","Female",NA,"1","Adult","Switch",NA,1
+"San Miguel Island","East End Dunes/Willow Canyon","F6C14","48492F6C14",2013-07-18,"F336","Female",NA,"3","Adult","Remove",NA,0
+"San Miguel Island","East End Dunes/Willow Canyon","D5156","4A0B2D5156",2013-07-18,"M282","Male",NA,"1","Adult","Remove",NA,1
+"San Miguel Island","East End Dunes/Willow Canyon","25A63","4458225A63",2013-07-18,"F310","Female",NA,"3","Adult","Add",NA,0
+"San Miguel Island","Nidever Canyon","52B7A","4A0B752B7A",2013-07-21,"M280","Male",NA,"2","Adult","Switch",NA,1
+"San Miguel Island","Nidever Canyon","3061E","484C63061E",2013-07-21,"M245","Male",NA,"3","Adult","Remove",NA,0
+"San Miguel Island","Nidever Canyon","85823","900118001185823",2013-07-22,"M288","Male",NA,"1","Adult","Remove",NA,1
+"San Miguel Island","NE section West End Dunes","27F67","484E527F67",2013-08-22,"M248","Male",NA,"3","Adult","Switch",NA,0
+"San Miguel Island","Brooks Overlook Trail","D0D17","4A1D0D0D17",2014-08-09,"M256","Male",NA,"2","Adult","Switch",NA,0
+"San Miguel Island","Dall Gully and valley east of Wind Tunnel","C4F60","4A0C1C4F60",2014-08-23,"M281","Male",NA,"2","Adult","Switch",NA,1
+"San Miguel Island","Dall Gully and valley east of Wind Tunnel","F6C14","48492F6C14",2014-08-23,"F336","Female",NA,"3","Adult","Add",NA,0
+"San Miguel Island","CARDWELL POINT GRID","73B52","484B373B52",2014-08-27,"M251","Male",NA,"3","Adult","Add",NA,0
+"San Miguel Island","CARDWELL POINT GRID","57D6C","4B04057D6C",2014-08-31,"F357","Female",NA,"2","Adult","Add",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","15255","4A0C215255",2014-09-03,"F356","Female",NA,"4","Adult","Add",NA,1
+"Santa Rosa Island","Burma/Main","26178","989001000126178",2014-07-10,"M117","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Burma/Main","99842","982000167799842",2014-07-10,"F206","Female",NA,"1","Adult","Remove",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","24908","485E224908",2014-09-17,"M293","Male",NA,"4","Adult","Remove","UNKNOWN COLLAR- NO DATA",0
+"San Miguel Island","CHARCOAL CANYON GRID","26191","989001000126191",2014-09-17,"M308","Male",NA,"1","Adult","Add",NA,0
+"San Miguel Island","CHARCOAL CANYON GRID","26205","989001000126205",2014-09-17,"M309","Male",NA,"2","Adult","Add",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","75086","982000149975086",2014-09-18,"M292","Male",NA,"2","Adult","Add",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","24908","485E224908",2014-09-18,"M293","Male",NA,"4","Adult","Switch",NA,0
+"San Miguel Island","Lake Bed to Research Station","87291","982000153687291",2014-09-25,"M310","Male",NA,"1","Adult","Add",NA,0
+"San Miguel Island","Lake Bed to Research Station","39004","989001001239004",2014-09-25,"F386","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","East End Dunes","C6125","4A1D0C6125",2014-11-24,"M269","Male",NA,"3","Adult","Add",NA,0
+"San Miguel Island","East End Dunes","D0522","4A0A7D0522",2014-11-25,"M279","Male",NA,"3","Adult","Switch",NA,1
+"San Miguel Island","Southeast side of San Miguel Hill","03547","900118001203547",2014-11-22,"M289","Male",NA,"2","Adult","Add",NA,1
+"San Miguel Island","Point Bennett","39017","989001001239017",2014-12-05,"F387","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","Point Bennett","72803","4457772803",2014-12-05,"F372","Female",NA,"4","Adult","Switch",NA,0
+"San Miguel Island","Point Bennett","24902","989001000124902",2014-12-05,"F388","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","Point Bennett","15745","989001000415745",2014-12-05,"M312","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Otter Harbor","61796","982000163661796",2014-12-06,"F378","Female",NA,"3","Adult","Switch",NA,1
+"San Miguel Island","Caliche Forest","15761","989001000415761",2015-01-12,"M313","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","Caliche Forest","15754","989001000415754",2015-01-12,"F389","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","Caliche Forest","D2E53","4A0D6D2E53",2015-01-13,"M299","Male",NA,"2","Adult","Switch",NA,0
+"San Miguel Island","CHARCOAL CANYON GRID","39038","989001001239038",2015-09-02,"F390","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Bee Canyon Grid","83564","982000163683564",2014-08-09,"F204","Female",NA,"1","Adult","Remove",NA,0
+"Santa Rosa Island","Johnsons Lee Grid","86885","900118001186885",2014-08-23,"F197","Female",NA,"2","Adult","Remove",NA,1
+"Santa Rosa Island","Clapp Springs","39033","989001001239033",2014-09-04,"M113","Male",NA,"1","Adult","Switch",NA,1
+"Santa Rosa Island","Mud Tanks","73145","982000149973145",2014-09-09,"M103","Male",NA,"2","Adult","Remove",NA,0
+"Santa Rosa Island","Upper Johnsons Lee U-Bend Canyon","86945","900118001186945",2014-09-09,"F198","Female",NA,"3","Adult","Remove",NA,1
+"Santa Rosa Island","Upper La Jolla Vieja Canyon","42D3B","4959042D3B",2014-09-11,"M050","Male",NA,"4","Adult","Remove",NA,0
+"Santa Rosa Island","Lower Windmill Canyon","24269","982000190724269",2014-09-11,"M104","Male",NA,"2","Adult","Remove",NA,1
+"Santa Rosa Island","Lopez Road/Johnsons Lee","15752","989001000415752",2014-10-20,"F214","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Orrs Camp Road","15771","989001000415771",2014-11-03,"F215","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Wreck/Quemada Roads","16070","989001000416070",2014-11-12,"F216","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Mid Cow / Verde Canyons","16090","989001000416090",2014-11-16,"F217","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Arlington/Soledad at Smith","16118","989001000416118",2014-11-15,"M118","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Main Road between Signal/Black Mountain","16062","989001000416062",2014-11-17,"F218","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Windmill Canyon","86634","900118001186634",2014-12-26,"F193","Female",NA,"3","Adult","Switch",NA,1
+"Santa Rosa Island","Windmill Canyon","15669","989001000415669",2014-12-27,"M119","Male",NA,"0","Pup","Add","collar added 166.9074",1
+"Santa Rosa Island","Carrington Pasture","16444","989001000416444",2014-12-28,"M120","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Burma corrals/Upper Tecolote","24148","989001000124148",2015-01-04,"M121","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Lower Old Ranch House","24141","989001000124141",2015-01-05,"M122","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Lower Old Ranch House","90816","982000190690816",2015-01-05,"F201","Female",NA,"1","Adult","Remove",NA,1
+"San Miguel Island","JACKASS FLATS GRID","71C60","4A1D771C60",2015-09-05,"M258","Male",NA,"3","Adult","Add",NA,0
+"San Miguel Island","SANDBLAST PASS GRID","54D62","4B05254D62",2015-09-02,"F367","Female",NA,"4","Adult","Remove",NA,1
+"San Miguel Island","CARDWELL POINT GRID","15729","989001000415729",2015-09-07,"M314","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","CARDWELL POINT GRID","07084","900118001207084",2015-09-07,"F375","Female",NA,"2","Adult","Switch",NA,0
+"San Miguel Island","Northeast Slope San Miguel Hill","87568","982000153687568",2015-09-15,"F376","Female",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","Orrs Road Tecelote Canyon","87453","900118001187453",2015-07-10,"F192","Female",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","Smith Highway and Windmill Canyon","2184D","4A0E02184D",2015-07-13,"F195","Female",NA,"3","Adult","Remove",NA,1
+"Santa Rosa Island","Burma Road Grid","93678","982000190693678",2015-07-26,"M107","Male",NA,"3","Adult","Remove",NA,0
+"Santa Rosa Island","Pocket Field Grid","4466C","4A7114466C",2015-07-26,"M091","Male",NA,"2","Adult","Remove",NA,1
+"Santa Rosa Island","Sierra Pablo Grid","C6F06","4A4A3C6F06",2015-08-23,"F167","Female",NA,"4","Adult","Remove",NA,0
+"Santa Rosa Island","Orrs Camp Road","16420","989001000416420",2015-09-30,"M123","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","WCMG","D1531","44577D1531",2009-11-14,"M205","Male",NA,"2","Adult","Switch","Replaced CS with holohil",0
+"San Miguel Island","WCMG","06E4A","4457306E4A",2009-11-13,"F304","Female",NA,"2","Adult","Switch","Replaced CS with holohil",0
+"San Miguel Island","WCMG","81177","4A61081177",2009-11-14,"M262","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","WCMG","62538","492E462538",2009-11-13,"M261","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","WCMG","E7059","485F4E7095",2009-11-13,"M260","Male",NA,"1","Adult","Add",NA,0
+"San Miguel Island","WCMG","B112A","453B1B112A",2009-11-16,"M223","Male",NA,"2","Adult","Add",NA,0
+"San Miguel Island","Harris Point Trail","44227","4A63144227",2009-10-19,"F350","Female",NA,"2","Adult","Add",NA,0
+"San Miguel Island","Harris Point Trail","F4C46","433D5F4C46",2009-10-18,"M210","Male",NA,"2","Adult","Add",NA,0
+"San Miguel Island","Harris Point Trail","15A49","453B215A49",2009-10-18,"F309","Female",NA,"2","Adult","Remove","Removed CS collar, UVA",0
+"San Miguel Island","Harris Point Trail","15A49","453B215A49",2009-10-19,"F309","Female",NA,"2","Adult","Add",NA,0
+"San Miguel Island","Dry Lake Bed/West","C2E6D","44567C2E6D",2009-11-29,"M229","Male",NA,"2","Adult","Add",NA,0
+"San Miguel Island","Dry Lake Bed/West","27F67","484E527F67",2009-11-29,"M248","Male",NA,"2","Adult","Add",NA,0
+"San Miguel Island","Dry Lake Bed/West","25A56","453B325A56",2009-11-29,"M232","Male",NA,"3","Adult","Switch","REMOVED CS COLLAR",0
+"San Miguel Island","Dry Lake Bed/West","F075B","4A6A7F075B",2009-11-30,"M263","Male",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Carrington Point Grid","24113","989001000124113",2016-07-06,"F224","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Carrington Point Grid","24009","989001000124009",2016-07-06,"M128","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Wreck Canyon Grid","A5825","4A0A7A5825",2016-08-03,"M083","Male",NA,"4","Adult","Add",NA,1
+"Santa Rosa Island","Black Mountain Target","43388","982000167843388",2016-07-24,"M105","Male",NA,"3","Adult","Switch",NA,1
+"Santa Rosa Island","Black Mountain Target","56111","982000190556111",2016-07-23,"F225","Female",NA,"3","Adult","Add",NA,0
+"Santa Rosa Island","Carrington Point Grid","16444","989001000416444",2016-07-09,"M120","Male",NA,"2","Adult","Switch",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","44036","4B08744036",2016-09-16,"M291","Male",NA,"3","Adult","Switch",NA,0
+"San Miguel Island","CHARCOAL CANYON GRID","00C50","4A0D500C50",2016-09-16,"F355","Female",NA,"4","Adult","Switch",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","24396","989001000124396",2016-09-16,"M318","Male",NA,"2","Adult","Add",NA,1
+"San Miguel Island","JACKASS FLATS GRID","24385","989001000124385",2016-09-16,"F393","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","JACKASS FLATS GRID","24406","989001000124406",2016-09-17,"F394","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","JACKASS FLATS GRID","24048","989001000124048",2016-09-18,"M319","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Dry Canyon Grid","16520","989001000416520",2016-11-16,"M135","Male",NA,"0","Pup","Add","collar added",1
+"Santa Rosa Island","Trancion Canyon Grid","23810","989001000123810",2016-08-18,"M129","Male",NA,"2","Adult","Add",NA,1
+"San Miguel Island","CARDWELL POINT GRID","57D6C","4B04057D6C",2016-09-21,"F357","Female",NA,"3","Adult","Switch",NA,1
+"San Miguel Island","CARDWELL POINT GRID","4514E","445804514E",2016-09-21,"F373","Female",NA,"3","Adult","Switch",NA,0
+"San Miguel Island","CARDWELL POINT GRID","24050","989001000124050",2016-09-23,"F395","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","CARDWELL POINT GRID","F2A69","4A0B7F2A69",2016-09-23,"F364","Female",NA,"2","Adult","Switch",NA,1
+"San Miguel Island","Ranger Station to Campground","E537D","4A4E7E537D",2016-10-25,"M264","Male",NA,"4","Adult","Switch",NA,0
+"San Miguel Island","Ranger Station to Campground","24390","989001000124390",2016-10-25,"M322","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","85823","900118001185823",2016-10-12,"M288","Male",NA,"3","Adult","Switch",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","15739","989001000415739",2016-10-14,"F396","Female",NA,"2","Adult","Add",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","87568","982000153687568",2016-10-15,"F376","Female",NA,"3","Adult","Switch",NA,0
+"San Miguel Island","Nidever Canyon","24021","989001000124021",2016-10-20,"M320","Male",NA,"2","Adult","Add",NA,1
+"San Miguel Island","Nidever Canyon","24053","989001000124053",2016-10-21,"F397","Female",NA,"3","Adult","Add",NA,1
+"San Miguel Island","Harris Point Trail","24032","989001000124032",2016-10-25,"M321","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","Harris Point Trail","B7104","4A750B7104",2016-10-25,"M277","Male",NA,"4","Adult","Switch",NA,1
+"San Miguel Island","Brooks Pensite","24063","989001000124063",2016-01-02,"F391","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Brooks Pensite","77B54","4B1A677B54",2016-01-02,"M316","Male",NA,"2","Adult","Add",NA,0
+"San Miguel Island","Cuyler Harbor East Dunes","43518","4B0B743518",2016-01-08,"F392","Female",NA,"3","Adult","Add",NA,0
+"San Miguel Island","Cuyler Harbor East Dunes","47204","4A0A647204",2016-01-11,"M317","Male",NA,"3","Adult","Add",NA,0
+"San Miguel Island","Dry Lake and Jackass Flats Trail","39016","989001001239016",2015-11-25,"F383","Female",NA,"1","Adult","Switch",NA,1
+"San Miguel Island","Dry Lake and Jackass Flats Trail","26252","989001000126252",2015-11-28,"M315","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","Cardwell Point","C2036","4B044C2036",2015-11-30,"F361","Female",NA,"2","Adult","Switch",NA,0
+"San Miguel Island","Nidever Canyon","52B7A","4A0B752B7A",2015-12-02,"M280","Male",NA,"4","Adult","Switch",NA,0
+"San Miguel Island","Central Dunes","15754","989001000415754",2016-01-01,"F389","Female",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","Arlington Springs Grid","23990","989001000123990",2016-10-12,"M132","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Arlington Canyon Grid","16428","989001000416428",2016-11-03,"M133","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Arlington Canyon Grid","16493","989001000416493",2016-11-03,"F226","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Arlington Canyon Grid","24105","989001000124105",2016-11-07,"M134","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Dry Canyon Grid","04953","900118001204953",2016-11-20,"M102","Male",NA,"3","Adult","Remove",NA,1
+"Santa Rosa Island","Verde Canyon Grid","23813","989001000123813",2016-11-16,"F227","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Pocket Field Grid","4466C","4A7114466C",2016-08-31,"M091","Male",NA,"2","Adult","Add",NA,1
+"Santa Rosa Island","Signal Road Grid","26070","982000190726070",2016-08-17,"F207","Female",NA,"2","Adult","Switch",NA,1
+"Santa Rosa Island","Johnsons Lee Grid","86885","900118001186885",2016-08-17,"F197","Female",NA,"3","Adult","Add",NA,1
+"Santa Rosa Island","Burma Road Grid","24043","989001000124043",2016-09-02,"M131","Male",NA,"0","Pup","Add","collar added",1
+"Santa Rosa Island","Signal Road Grid","15806","989001000415806",2016-08-19,"M130","Male",NA,"2","Adult","Add",NA,1
+"San Miguel Island","San Miguel Hill","24959","989001000124959",2017-01-10,"F398","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Ranger Station","24411","989001000124411",2017-01-26,"F399","Female",NA,"3","Adult","Add",NA,0
+"San Miguel Island","Point Bennett Trail","24958","989001000124958",2017-07-09,"F404","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","Cardwell Point Trail","D5156","4A0B2D5156",2017-07-11,"M282","Male",NA,"3","Adult","Add",NA,1
+"San Miguel Island","Point Bennett Trail","63C2F","497F663C2F",2017-01-28,"F374","Female",NA,"4","Adult","Switch",NA,0
+"San Miguel Island","Point Bennett Trail","24011","989001000124011",2017-01-28,"M323","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","Harris Point Trail","26168","989001000126168",2017-01-29,"F401","Female",NA,"3","Adult","Add",NA,0
+"San Miguel Island","Harris Point Trail","86F74","4A0E086F74",2017-01-29,"F402","Female",NA,"4","Adult","Add",NA,0
+"San Miguel Island","Harris Point Trail","18229","900118001218229",2017-01-30,"M326","Male",NA,"4","Adult","Add",NA,0
+"San Miguel Island","Cardwell Point Trail","15768","989001000415768",2017-01-29,"F400","Female",NA,"4","Adult","Add",NA,0
+"San Miguel Island","Cardwell Point Trail","85925","900118001185925",2017-01-29,"M324","Male",NA,"2","Adult","Add",NA,0
+"San Miguel Island","San Miguel Hill / Central Dunes","72219","982000153672219",2017-01-30,"M325","Male",NA,"4","Adult","Add",NA,0
+"San Miguel Island","San Miguel Hill / Central Dunes","53510","982000163653510",2017-01-30,"M296","Male",NA,"4","Adult","Add",NA,1
+"San Miguel Island","San Miguel Hill / Central Dunes","87117","900118001187117",2017-01-30,"F403","Female",NA,"3","Adult","Add",NA,0
+"San Miguel Island","Campground to Nidever","86232","900118001186232",2017-01-31,"M327","Male",NA,"3","Adult","Add",NA,0
+"Santa Rosa Island","Orrs Camp Road","34F10","4959734F10",2016-12-01,"F149","Female",NA,"4","Adult","Remove",NA,0
+"Santa Rosa Island","Smith Highway near Lobo Canyon","77001","4920477001",2016-12-04,"M052","Male",NA,"4","Adult","Remove",NA,0
+"Santa Rosa Island","Mid Wreck Road","24931","989001000124931",2015-10-22,"F219","Female",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Wreck Canyon Crossing","A5825","4A0A7A5825",2015-10-25,"M083","Male",NA,"4","Adult","Remove",NA,1
+"Santa Rosa Island","Wreck Canyon Crossing","16337","989001000416337",2015-10-25,"M125","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Quemada Canyon","24955","989001000124955",2015-10-24,"M124","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Rita Road","23989","989001000123989",2015-11-19,"M126","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Verde Canyon","24876","989001000124876",2015-11-19,"F221","Female",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Brockway Road","23800","989001000123800",2015-11-18,"F220","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Burma Road","24109","989001000124109",2015-11-20,"F222","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Pocket Field","23830","989001000123830",2015-11-21,"M127","Male",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Signal Road","24114","989001000124114",2015-11-21,"F223","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Housing, Foxpital, Ranch","24049","989001000124049",2016-12-21,"F228","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Housing, Foxpital, Ranch","55511","982000364355511",2016-12-25,"M136","Male",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Housing, Foxpital, Ranch","24269","982000190724269",2016-12-25,"M104","Male",NA,"3","Adult","Add",NA,0
+"Santa Rosa Island","Smith Highway above Lobo Canyon","77001","4920477001",2017-01-15,"M052","Male",NA,"4","Adult","Add",NA,0
+"Santa Rosa Island","Signal Road Grid","D6642","4A1C7D6642",2011-07-08,"F180","Female",NA,"2","Adult","Remove",NA,0
+"Santa Rosa Island","Johnsons Lee Grid","07180","900118001207180",2011-08-24,"M100","Male",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Southeast Anchorage","24269","982000190724269",2012-11-07,"M104","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Harris Point Trail","B0E36","424B3B0E36",2010-01-06,"M212","Male",NA,"3","Adult","Add","gave a Sirtrack collar; looked great!",0
+"San Miguel Island","Harris Point Trail","85C2F","484E485C2F",2010-01-08,"M273","Male",NA,"2","Adult","Add",NA,0
+"San Miguel Island","Harris Point Trail","81E3B","4A5E281E3B",2010-01-08,"F354","Female",NA,"0","Pup","Add",NA,0
+"San Miguel Island","Brooks Pen Sites","A1905","4A6C4A1905",2010-01-08,"M272","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","Brooks Pen Sites","C3B3E","4A663C3B3E",2010-01-09,"M274","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","Northeast Slope San Miguel Hill","20D06","4A68520D06",2010-01-11,"M275","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","Willow Canyon","66C6E","424E766C6E",2009-12-24,"M214","Male",NA,"3","Adult","Add","gave sirtrack proximity collar",0
+"San Miguel Island","Willow Canyon","F3164","430F6F3164",2009-12-24,"F313","Female",NA,"2","Adult","Switch","Removed old Holohil (not transmitting, expired); gave sirtrack proximity collar; looks good",0
+"San Miguel Island","Willow Canyon","C6125","4A1D0C6125",2009-12-24,"M269","Male",NA,"0","Pup","Add","gave sirtrack proximity collar",0
+"San Miguel Island","Willow Canyon","86128","985121012486128",2009-12-25,"M271","Male",NA,"0","Pup","Add","gave sirtrack proximity collar",0
+"San Miguel Island","Willow Canyon","93132","985121011293132",2009-12-25,"M270","Male",NA,"1","Adult","Add",NA,0
+"San Miguel Island","BC pen site","43956","4858543956",2007-01-06,"F328","Female",NA,"0","Pup","Add",NA,0
+"San Miguel Island","BC pen site","8331E","445708331E",2007-01-06,"M235","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","Nidever Canyon","F6558","20041F6558",2008-02-13,"F323","Female",NA,"3","Adult","Switch",NA,0
+"San Miguel Island","Terrace below Brooks Overlook","89655","900118001189655",2011-10-28,"M286","Male",NA,"1","Adult","Add",NA,0
+"San Miguel Island","Terrace below Brooks Overlook","88319","900118001188319",2011-10-29,"F371","Female",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Soledad Peak Target","84542","985121012484542",2010-01-01,"F179","Female",NA,"0","Pup","Add","added ATS collar",0
+"Santa Rosa Island","East Point  Road/Torrey Pines Road","16345","989001000416345",2017-06-28,"F229","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","East Point  Road/Torrey Pines Road","26079","982000190726079",2017-06-28,"F202","Female",NA,"3","Adult","Switch",NA,1
+"Santa Rosa Island","Mid Main Road","56717","982000190556717",2017-06-30,"M137","Male",NA,"2","Adult","Add",NA,1
+"Santa Rosa Island","Mid Main Road","16062","989001000416062",2017-06-30,"F218","Female",NA,"2","Adult","Switch",NA,1
+"Santa Rosa Island","Mid Main Road","06263","982000363806263",2017-06-30,"M138","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Mid Main Road","26169","989001000126169",2017-06-30,"F211","Female",NA,"3","Adult","Switch",NA,1
+"San Miguel Island","Southeast side of San Miguel Hill","03547","900118001203547",2017-07-06,"M289","Male",NA,"4","Adult","Switch",NA,1
+"Santa Rosa Island","Bee Canyon Grid","96419","982000364296419",2017-07-27,"F230","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Burma Road Grid","16441","989001000416441",2017-07-31,"F233","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Pocket Field Grid","24147","989001000124147",2017-07-30,"F232","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","China Camp Grid","24038","989001000124038",2017-07-30,"F231","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Trancion Canyon Grid","24395","989001000124395",2017-08-09,"F234","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Signal Road Grid","15806","989001000415806",2017-08-12,"M130","Male",NA,"2","Adult","Remove",NA,0
+"Santa Rosa Island","Lighthouse Road Grid","86945","900118001186945",2017-08-14,"F198","Female",NA,"4","Adult","Add",NA,1
+"Santa Rosa Island","Carrington Point Grid","95291","982000364295291",2017-08-24,"F235","Female",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Arlington Springs Grid","58335","982000364358335",2017-08-26,"M139","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Old Ranch Canyon Grid","24165","989001000124165",2017-09-08,"M140","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Sierra Pablo Grid","21565","982000364221565",2017-09-16,"M141","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","CARDWELL POINT GRID","14675","982000363814675",2017-09-29,"M328","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","11686","982000363811686",2017-10-05,"M329","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","09132","982000419809132",2017-10-06,"F405","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","26191","989001000126191",2017-10-06,"M308","Male",NA,"2","Adult","Remove",NA,0
+"San Miguel Island","JACKASS FLATS GRID","07447","982000419807447",2017-10-29,"M330","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Telephone Road Grid","00317","982000364300317",2017-09-25,"M142","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","Charcoal Canyon","11211","982000363811211",2017-11-06,"F406","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Target","F6C14","48492F6C14",2009-10-29,"F336","Female",NA,"1","Adult","Switch",NA,0
+"San Miguel Island","Nidever to Willow Canyon","54E46","4A6C054E46",2009-12-09,"M265","Male",NA,"1","Adult","Add","SIRTRACK 1",0
+"San Miguel Island","Nidever to Willow Canyon","B3966","4A441B3966",2009-12-09,"M267","Male",NA,"0","Pup","Add","SIRTRACK 2",0
+"San Miguel Island","Nidever to Willow Canyon","C3F63","4A602C3F63",2009-12-09,"M266","Male",NA,"1","Adult","Add","SIRTRACK 9",0
+"San Miguel Island","Nidever to Willow Canyon","3061E","484C63061E",2009-12-09,"M245","Male",NA,"2","Adult","Switch","SIRTRACK 8",0
+"San Miguel Island","Nidever to Willow Canyon","87160","451F087160",2009-12-09,"F352","Female",NA,"2","Adult","Add","SIRTRACK 7",0
+"San Miguel Island","Nidever to Willow Canyon","E537D","4A4E7E537D",2009-12-09,"M264","Male",NA,"1","Adult","Add","SIRTRACK 4",0
+"San Miguel Island","Nidever to Willow Canyon","07C0B","453B107C0B",2009-12-09,"F351","Female",NA,"1","Adult","Add",NA,0
+"San Miguel Island","Nidever to Willow Canyon","6343D","484F26343D",2009-12-10,"M268","Male",NA,"0","Pup","Add","SIRTRACK 3",0
+"San Miguel Island","Nidever to Willow Canyon","95869","4860395869",2009-12-15,"F353","Female",NA,"1","Adult","Add","SIRTRACK 6",0
+"San Miguel Island","San Miguel Hill / Central Dunes","E270B","424E0E270B",2006-01-20,"M202","Male",NA,"1","Adult","Switch","Holohil put on",0
+"San Miguel Island","San Miguel Hill / Central Dunes","03A13","4360203A13",2006-01-23,"F305","Female",NA,"1","Adult","Switch",NA,0
+"Santa Rosa Island","Wreck Road","21801","982000364221801",2017-11-11,"F236","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Signal Road","21824","982000364221824",2017-11-23,"M144","Male",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Target","58118","982000364358118",2017-11-24,"F238","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Sierra Pablo","45013","4B04245013",2017-11-25,"M101","Male",NA,"4","Adult","Switch",NA,1
+"Santa Rosa Island","Quemada","23775","989001000123775",2017-11-26,"F213","Female",NA,"4","Adult","Remove",NA,1
+"Santa Rosa Island","Smith West of Lobo Canyon","16090","989001000416090",2017-11-20,"F217","Female",NA,"2","Adult","Remove",NA,1
+"Santa Rosa Island","Smith between Green and Arlington Canyons","97250","982000363797250",2017-11-16,"M143","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Smith between Green and Arlington Canyons","02601","982000364302601",2017-11-16,"F237","Female",NA,"0","Pup","Add",NA,0
+"San Miguel Island","Cardwell Grid Target","11841","982000363811841",2017-12-01,"F407","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Cardwell Grid Target","03030","982000363803030",2017-12-02,"M331","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Arlington Springs Road","16348","989001000416348",2017-12-29,"M146","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Arlington Springs Road","16092","989001000416092",2017-12-29,"F239","Female",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Arlington Springs Road","66F7D","4A1D066F7D",2017-12-28,"M145","Male",NA,"3","Adult","Add",NA,0
+"San Miguel Island","Harris Point Trail","26234","989001000126234",2017-12-15,"M305","Male",NA,"4","Adult","Switch",NA,1
+"San Miguel Island","Harris Point Trail","03913","900118001203913",2017-12-14,"F409","Female",NA,"4","Adult","Add",NA,0
+"San Miguel Island","Harris Point Trail","06632","982000363806632",2017-12-13,"F408","Female",NA,"2","Adult","Add",NA,1
+"Santa Rosa Island","Main Road Paved","10378","982000363810378",2018-01-17,"F240","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Main Road Paved","24160","989001000124160",2018-01-18,"M148","Male",NA,"2","Adult","Add",NA,1
+"Santa Rosa Island","Smith: Burma to Tecolote","23854","989001000123854",2018-01-18,"F241","Female",NA,"2","Adult","Add",NA,1
+"San Miguel Island","Brooks Pen Sites","06147","982000363806147",2018-01-19,"M335","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","Sandblast to Jackass Flats trail","87837","900118001187837",2018-01-21,"M336","Male",NA,"4","Adult","Add",NA,0
+"San Miguel Island","Sandblast to Jackass Flats trail","04286","982000363804286",2018-01-21,"F413","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","Sandblast to Jackass Flats trail","14377","982000363814377",2018-01-21,"M337","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Sandblast to Jackass Flats trail","11328","982000363811328",2018-01-22,"F414","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Sandblast to Jackass Flats trail","15747","989001000415747",2018-01-23,"F415","Female",NA,"3","Adult","Add",NA,0
+"San Miguel Island","Sandblast to Jackass Flats trail","15775","989001000415775",2018-01-24,"M338","Male",NA,"3","Adult","Add",NA,0
+"Santa Rosa Island","Main - Housing to West Black Mtn","26263","989001000126263",2017-12-31,"F210","Female",NA,"4","Adult","Switch",NA,1
+"Santa Rosa Island","Main - Housing to West Black Mtn","16400","989001000416400",2018-01-01,"M147","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Mid Smith Target","97250","982000363797250",2018-01-27,"M143","Male",NA,"0","Pup","Switch","collar swapped bc repeat frequency",0
+"Santa Rosa Island","Mid Smith Target","24072","989001000124072",2018-01-26,"M149","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Johnson's Lee Road Target","02762","982000364302762",2018-01-28,"M150","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Main Road","86634","900118001186634",2017-11-17,"F193","Female",NA,"4","Adult","Switch","collar switched",0
+"San Miguel Island","Brooks Overlook Trail","00458","982000363800458",2017-12-17,"F410","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","Brooks Overlook Trail","38960","989001001238960",2017-12-16,"M332","Male",NA,"4","Adult","Add",NA,0
+"San Miguel Island","Brooks Overlook Trail","11889","982000363811889",2017-12-16,"M333","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Brooks Overlook Trail","11790","982000363811790",2017-12-16,"M334","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Cardwell Point Trail","73844","982000149973844",2017-12-18,"F411","Female",NA,"3","Adult","Add",NA,0
+"San Miguel Island","Sandblast to Jackass Flats trail","09174","982000419809174",2018-01-24,"F416","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Sandblast to Jackass Flats trail","07440","982000419807440",2018-01-24,"M339","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Dry Lake Bed/West","07450","982000419807450",2018-01-25,"M340","Male",NA,"2","Adult","Add",NA,1
+"San Miguel Island","Dry Lake Bed/West","09135","982000419809135",2018-01-25,"M341","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","Dry Lake Bed/West","87291","982000153687291",2018-01-27,"M310","Male",NA,"4","Adult","Switch",NA,0
+"San Miguel Island","N-NW Slope of San Miguel Hill","64035","982000163664035",2018-01-04,"F412","Female",NA,"2","Adult","Add",NA,0
+"San Miguel Island","N-NW Slope of San Miguel Hill","86871","485F786871",2018-01-05,"F343","Female",NA,"4","Adult","Add",NA,0
+"San Miguel Island","Willow Canyon","186128","900118001186128",2018-01-08,"M287","Male",NA,"3","Adult","Switch",NA,0
+"San Miguel Island","Dry Lake Bed TO WEST END","24902","989001000124902",2018-07-08,"F388","Female",NA,"4","Adult","Switch",NA,1
+"Santa Rosa Island","Arlington Springs Grid","09945","982000363809945",2018-07-11,"F243","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Trancion Canyon Grid","01836","982000364301836",2018-07-30,"F244","Female",NA,"1",NA,"Add","Collar added",0
+"San Miguel Island","Dry Lake Area","07572","982000419807572",2018-07-19,"F417","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","Dry Lake Area","07579","982000419807579",2018-07-21,"M342","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Signal Road Grid","26070","982000190726070",2018-08-06,"F207","Female",NA,"3","Adult","Switch",NA,1
+"Santa Rosa Island","Dry Canyon Grid","96539","982000364296539",2018-08-11,"M151","Male",NA,"2","Adult","Add",NA,1
+"Santa Rosa Island","Verde Canyon Grid","24876","989001000124876",2018-08-08,"F221","Female",NA,"2","Adult","Remove","collar removed",1
+"Santa Rosa Island","Carrington Point Grid","03627","982000363803627",2018-08-08,"F245","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Old Ranch Canyon Grid","16058","989001000416058",2018-08-25,"M152","Male",NA,"4","Adult","Add",NA,1
+"Santa Rosa Island","Signal Road Grid","26070","982000190726070",2018-08-07,"F207","Female",NA,"3",NA,"Switch","recacp - just to switch collar",1
+"Santa Rosa Island","Telephone Road Grid","80073","985113002180073",2018-09-08,"M153","Male",NA,"0",NA,"Add",NA,1
+"San Miguel Island","East Campground","24390","989001000124390",2018-07-09,"M322","Male",NA,"2","Adult","Add","Previous collar dropped",1
+"San Miguel Island","Dry Lake Bed TO WEST END","15745","989001000415745",2018-07-08,"M312","Male",NA,"4","Adult","Switch","Replaced collar",1
+"Santa Rosa Island","Sierra Pablo Junction Canyon","98008","982000363798008",2018-06-30,"F242","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","07528","982000419807528",2018-09-20,"M343","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","JACKASS FLATS GRID","24048","989001000124048",2018-09-19,"M319","Male",NA,"3","Adult","Switch",NA,1
+"San Miguel Island","JACKASS FLATS GRID","14377","982000363814377",2018-09-19,"M337","Male",NA,"1","Adult","Switch",NA,1
+"San Miguel Island","JACKASS FLATS GRID","24385","989001000124385",2018-09-20,"F393","Female",NA,"2","Adult","Switch",NA,1
+"San Miguel Island","JACKASS FLATS GRID","09186","982000419809186",2018-09-21,"F418","Female",NA,"1",NA,"Add",NA,0
+"San Miguel Island","CARDWELL POINT GRID","11264","982000363811264",2018-09-26,"M344","Male",NA,"1","Adult","Add",NA,0
+"San Miguel Island","CARDWELL POINT GRID","F2A69","4A0B7F2A69",2018-09-26,"F364","Female",NA,"3","Adult","Switch",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","07472","982000419807472",2018-09-26,"M345","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","79949","985113002179949",2018-09-27,"F419","Female",NA,"0","Pup","Add",NA,0
+"San Miguel Island","CARDWELL POINT GRID","57D6C","4B04057D6C",2018-09-27,"F357","Female",NA,"3","Adult","Switch",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","07466","982000419807466",2018-09-28,"M346","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","MM347","SMM347",2018-09-29,"M347","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","CARDWELL POINT GRID","06268","982000363806268",2018-09-30,"F420","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","Cardwell Point","C2036","4B044C2036",2018-08-12,"F361","Female",NA,"4","Adult","Switch","Switched collar",0
+"San Miguel Island","Hurricane Deck/Nidever Canyon","39038","989001001239038",2018-10-11,"F390","Female",NA,"3","Adult","Remove",NA,1
+"San Miguel Island","Hurricane Deck/Nidever Canyon","80263","985113002180263",2018-10-12,"M348","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Hurricane Deck/Nidever Canyon","84371","985113002184371",2018-10-12,"M349","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","Hurricane Deck/Nidever Canyon","39038","989001001239038",2018-10-13,"F390","Female",NA,"3",NA,"Add",NA,0
+"San Miguel Island","Cuyler Beach","43518","4B0B743518",2018-10-15,"F392","Female",NA,"4","Adult","Remove",NA,0
+"San Miguel Island","Brooks Overlook Trail to Cardwell Point Trail","80069","985113002180069",2018-11-15,"M350","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","Brooks Overlook Trail to Cardwell Point Trail","79800","985113002179800",2018-11-16,"F421","Female",NA,"1","Adult","Add",NA,0
+"San Miguel Island","Brooks Overlook Trail to Cardwell Point Trail","06716","982000363806716",2018-11-18,"M351","Male",NA,"1",NA,"Add",NA,0
+"Santa Rosa Island","Quemada Rd/ Wreck Rd Junction / Upper Torrey Pines","79598","985113002179598",2018-10-25,"F246","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Point Bennett Trail - San Miguel Hill to GM","79952","985113002179952",2018-12-03,"M352","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Point Bennett","16378","989001000416378",2018-12-15,"F422","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Verde Canyon","80096","985113002180096",2018-11-28,"F247","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Verde Canyon","80084","985113002180084",2018-12-02,"M154","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Orrs Camp Road","06142","982000363806142",2018-12-02,"F248","Female",NA,"0","Pup","Add",NA,0
+"San Miguel Island","Between Divine Hill and airstrip","24411","989001000124411",2019-01-30,"F399","Female",NA,"3","Adult","Add",NA,0
+"San Miguel Island","Between Divine Hill and airstrip","79860","985113002179860",2019-02-02,"M353","Male",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","CHINA CAMP","23989","989001000123989",2018-12-12,"M126","Male",NA,"3","Adult","Switch",NA,1
+"Santa Rosa Island","Pocket Field","73145","982000149973145",2018-12-15,"M103","Male",NA,"4","Adult","Add",NA,1
+"Santa Rosa Island","Pocket Field","79910","985113002179910",2018-12-15,"M155","Male",NA,"3","Adult","Add",NA,1
+"Santa Cruz Island","Scorpion Grid","E6D7F","4A1D4E6D7F",2019-06-29,NA,"Male",NA,"3",NA,"Add",NA,0
+"Santa Cruz Island","Potato Harbor Grid","A283F","4A5A3A283F",2019-06-29,NA,"Female",NA,"2","Adult","Add",NA,1
+"Santa Cruz Island","Potato Harbor Grid","1295F","4A3421295F",2019-07-01,NA,"Male",NA,"3",NA,"Remove","do not know frequency",0
+"San Miguel Island","RANGER STATION TO San Miguel Hill","86232","900118001186232",2019-07-14,"M327","Male",NA,"4","Adult","Switch",NA,0
+"San Miguel Island","RANGER STATION TO San Miguel Hill","24959","989001000124959",2019-07-14,"F398","Female",NA,"2","Adult","Switch",NA,1
+"San Miguel Island","Nidever Canyon to Harris Point","24021","989001000124021",2019-07-14,"M320","Male",NA,"3","Adult","Switch",NA,1
+"San Miguel Island","Nidever Canyon to Harris Point","73182","985113002773182",2019-07-15,"F423","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","China Camp Grid","83948","985113002183948",2019-07-25,NA,"Female",NA,"1",NA,"Add",NA,0
+"Santa Rosa Island","Pocket Field Grid","16203","982000363816203",2019-07-25,"M156","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Signal Road Grid","39044","989001001239044",2019-08-08,"F253","Female",NA,"4","Adult","Add",NA,1
+"Santa Rosa Island","Signal Road Grid","20472","982000364220472",2019-08-11,"M157","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Carrington Point Grid","03627","982000363803627",2019-07-24,"F245","Female",NA,"1","Adult","Switch",NA,1
+"Santa Rosa Island","Carrington Point Grid","07441","982000419807441",2019-07-24,"F249","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Arlington Canyon Grid","58196","982000364358196",2019-08-07,"F251","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Arlington Canyon Grid","83407","985113002183407",2019-08-11,"M158","Male",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Burma Road Grid","79680","985113002179680",2019-08-09,"F254","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Johnsons Lee Grid","16397","989001000416397",2019-08-21,"M159","Male",NA,"2","Adult","Add",NA,1
+"Santa Rosa Island","Trancion Canyon Grid","01836","982000364301836",2019-08-21,"F244","Female",NA,"2","Adult","Add","dropped old collar?",1
+"Santa Rosa Island","Trancion Canyon Grid","83561","985113002183561",2019-08-23,"M160","Male",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Dry Canyon Grid","58118","982000364358118",2019-08-21,"F238","Female",NA,"1","Adult","Add","Dropped collar?",1
+"Santa Rosa Island","Dry Canyon Grid","16520","989001000416520",2019-08-24,"M135","Male",NA,"2","Adult","Remove",NA,1
+"Santa Rosa Island","Arlington Springs Grid","80253","985113002180253",2019-08-07,"F252","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Verde Canyon Grid","23813","989001000123813",2019-08-21,"F227","Female",NA,"3","Adult","Remove",NA,1
+"Santa Rosa Island","Verde Canyon Grid","23813","989001000123813",2019-08-22,"F227","Female",NA,"3",NA,"Add",NA,0
+"Santa Rosa Island","Telephone Road Grid","00317","982000364300317",2019-08-21,"M142","Male",NA,"2","Adult","Switch",NA,0
+"Santa Rosa Island","Telephone Road Grid","24049","989001000124049",2019-08-25,"F228","Female",NA,"3","Adult","Remove",NA,0
+"Santa Rosa Island","Sierra Pablo Grid","99896","982000364299896",2019-09-04,"M161","Male",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Old Ranch Canyon Grid","36813","982000363836813",2019-09-06,"M162","Male",NA,"2",NA,"Add",NA,0
+"San Miguel Island","CARDWELL POINT GRID","85925","900118001185925",2019-09-24,"M324","Male",NA,"4","Adult","Switch",NA,0
+"San Miguel Island","CARDWELL POINT GRID","73627","985113002773627",2019-09-25,"M503","Male",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Quemada Canyon Grid","16330","989001000416330",2019-09-06,"F255","Female",NA,"3","Adult","Add","2017 pup, 2+ Female Sentinel",1
+"San Miguel Island","SANDBLAST PASS GRID","60501","985113002760501",2019-09-25,"M502","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","73441","985113002773441",2019-09-26,"M504","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","53510","982000163653510",2019-09-27,"M296","Male",NA,"4","Adult","Switch",NA,1
+"San Miguel Island","CARDWELL POINT GRID","24050","989001000124050",2019-09-28,"F395","Female",NA,"3","Adult","Switch",NA,0
+"San Miguel Island","SANDBLAST PASS GRID","07592","982000419807592",2019-09-30,"M505","Male",NA,"0",NA,"Add",NA,0
+"San Miguel Island","SANDBLAST PASS GRID","09132","982000419809132",2019-09-30,"F405","Female",NA,"2","Adult","Switch",NA,1
+"San Miguel Island","Cardwell Point","85925","900118001185925",2020-01-25,"M324","Male",NA,NA,NA,"Remove",NA,0
+"Santa Rosa Island","Lighthouse Road Grid","73203","985113002773203",2020-08-21,"F263","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","JACKASS FLATS GRID","79990","985113002179990",2019-09-22,"M354","Male",NA,"2","Adult","Add",NA,0
+"San Miguel Island","JACKASS FLATS GRID","51939","985113002751939",2019-09-22,"F424","Female",NA,"0",NA,"Add",NA,0
+"San Miguel Island","JACKASS FLATS GRID","52722","985113002752722",2019-09-22,"M355","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","JACKASS FLATS GRID","80066","985113002180066",2019-09-23,"M500","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","JACKASS FLATS GRID","17472","985113002617472",2019-09-23,"M501","Male",NA,"0",NA,"Add",NA,0
+"Santa Rosa Island","Wreck Canyon Grid","07550","982000419807550",2019-09-11,"M163","Male",NA,"2",NA,"Add",NA,0
+"San Miguel Island","CHARCOAL CANYON GRID","83751","985113002183751",2019-10-19,"F425","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Main Road Paved","26169","989001000126169",2019-10-31,"F211","Female",NA,"4","Adult","Switch",NA,0
+"San Miguel Island","Sandblast to Jackass Flats trail","11889","982000363811889",2019-11-02,"M333","Male",NA,"3","Adult","Switch","collar expired early",0
+"San Miguel Island","Sandblast to Jackass Flats trail","11328","982000363811328",2019-11-02,"F414","Female",NA,"2","Adult","Switch","collar expired early",0
+"San Miguel Island","Sandblast to Jackass Flats trail","11328","982000363811328",2019-11-04,"F414","Female",NA,"2",NA,"Remove","collar was deployed 11/2/19 and was functioning fine, but today it wasn't transmitting and couldn't get it to work, so removed",0
+"Santa Rosa Island","Housing","73682","985113002773682",2019-11-05,"M164","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Lopez Road","73817","985113002773817",2019-11-08,"F256","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Lopez Road","07556","982000419807556",2019-11-09,"M165","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","Green Mountain Summit","11858","982000363811858",2019-11-16,"M506","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","Green Mountain Summit","79902","985113002179902",2019-11-17,"F426","Female",NA,"1","Adult","Add",NA,0
+"San Miguel Island","Southeast side of San Miguel Hill","80144","985113002180144",2019-11-29,"M507","Male",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","East Point  Road, Torrey Pines","16345","989001000416345",2019-12-05,"F229","Female",NA,"3","Adult","Remove",NA,1
+"Santa Rosa Island","East Point  Road, Torrey Pines","60450","985113002760450",2019-12-05,"M166","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Campground to Airstrip","60622","985113002760622",2019-11-29,"F427","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Black Mountain","79953","985113002179953",2019-12-13,"M168","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Black Mountain","22874","982000167822874",2019-12-13,"M167","Male",NA,"4","Adult","Add",NA,1
+"San Miguel Island","Dry Lake Bed TO WEST END","24011","989001000124011",2019-12-20,"M323","Male",NA,"3","Adult","Remove",NA,0
+"San Miguel Island","Dry Lake Bed TO WEST END","79642","985113002179642",2019-12-20,"M508","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","San Miguel Hill / Central Dunes","64035","982000163664035",2020-01-04,"F412","Female",NA,"4","Adult","Remove",NA,0
+"San Miguel Island","San Miguel Hill / Central Dunes","64035","982000163664035",2020-01-04,"F412","Female",NA,"4","Adult","Remove",NA,0
+"San Miguel Island","Central Dunes","39741","985113002739741",2020-01-18,"F428","Female",NA,"0","Pup","Add",NA,0
+"San Miguel Island","Campground to Brooks","03030","982000363803030",2020-01-23,"M331","Male",NA,"2","Adult","Remove",NA,1
+"San Miguel Island","Campground to Brooks","80273","985113002180273",2020-01-25,"F429","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Campground to Brooks","07446","982000419807446",2020-01-26,"F430","Female",NA,"1","Adult","Add",NA,0
+"San Miguel Island","Cardwell Point","11841","982000363811841",2020-01-27,"F407","Female",NA,"2","Adult","Switch",NA,1
+"San Miguel Island","Lake Bed to Research Station","24902","989001000124902",2020-01-23,"F388","Female",NA,"4","Adult","Remove",NA,1
+"San Miguel Island","Lake Bed to Research Station","15745","989001000415745",2020-01-27,"M312","Male",NA,NA,NA,"Remove",NA,1
+"San Miguel Island","Lake Bed to Research Station","30585","985113002730585",2020-01-27,"F431","Female",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Burma Road Grid","60838","985113002760838",2020-07-16,"F259","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Bee Canyon Grid","99232","982000364299232",2020-07-17,"F260","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Arlington Springs Grid","80304","985113002180304",2020-07-24,"M170","Male",NA,NA,NA,"Add",NA,0
+"Santa Rosa Island","Dry Canyon Grid","16520","989001000416520",2020-08-12,"M135","Male",NA,"3","Adult","Add",NA,1
+"Santa Rosa Island","Johnsons Lee Grid","59936","985113002759936",2020-08-17,"F261","Female",NA,"2","Adult","Add",NA,1
+"Santa Rosa Island","China Camp Grid","60308","985113002760308",2020-08-19,"F262","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Wreck Canyon Grid","60598","985113002760598",2020-08-28,"M171","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Old Ranch Canyon Grid","73655","985113002773655",2020-09-04,"F264","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Quemada Canyon Grid","11709","982000363811709",2020-09-02,"M172","Male",NA,"2","Adult","Add",NA,1
+"Santa Rosa Island","Quemada Canyon Grid","21801","982000364221801",2020-09-03,"F236","Female",NA,"2","Adult","Remove",NA,1
+"Santa Rosa Island","Quemada Canyon Grid","16330","989001000416330",2020-09-04,"F255","Female",NA,"2","Adult","Remove",NA,1
+"San Miguel Island","JACKASS FLATS GRID","39532","985113002739532",2020-09-16,"F433","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","JACKASS FLATS GRID","17576","985113002617576",2020-09-16,"M509","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","JACKASS FLATS GRID","09174","982000419809174",2020-09-16,"F416","Female",NA,"2","Adult","Switch",NA,1
+"San Miguel Island","JACKASS FLATS GRID","09186","982000419809186",2020-09-16,"F418","Female",NA,"3","Adult","Remove",NA,1
+"San Miguel Island","JACKASS FLATS GRID","80027","985113002180027",2020-09-16,"F432","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","JACKASS FLATS GRID","39131","985113002739131",2020-09-18,"F434","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","JACKASS FLATS GRID","07440","982000419807440",2020-09-18,"M339","Male",NA,"2","Adult","Remove",NA,1
+"Santa Rosa Island","Trancion Canyon Grid","73678","985113002773678",2020-10-15,"M173","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","83796","985113002183796",2020-09-24,"M511","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","42579","985113004542579",2020-09-25,"F435","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","52197","985113002752197",2020-09-23,"M510","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","15739","989001000415739",2020-09-24,"F396","Female",NA,"3","Adult","Add","missing old collar",1
+"San Miguel Island","SANDBLAST PASS GRID","52197","985113002752197",2020-09-26,"M510",NA,NA,NA,NA,"Switch","duplicate frequency on SRI, swapped collar",0
+"San Miguel Island","Brooks Overlook Trail","73627","985113002773627",2020-10-26,"M503","Male",NA,"1","Adult","Switch","goes into false mort mode",1
+"Santa Rosa Island","Trancion Canyon Grid","83561","985113002183561",2020-10-17,"M160","Male",NA,NA,NA,"Remove",NA,0
+"Santa Rosa Island","Trancion Canyon Grid","83561","985113002183561",2020-10-20,"M160","Male",NA,NA,NA,"Add",NA,0
+"San Miguel Island","CARDWELL POINT GRID","11841","982000363811841",2020-09-16,"F407","Female",NA,"2","Adult","Switch",NA,0
+"San Miguel Island","Brooks Overlook Trail","17629","985113002617629",2020-10-28,"F436","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Cardwell Point Trail","38995","985113002738995",2020-11-13,"M512","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Cardwell Point Trail","73372","985113002773372",2020-11-15,"M513","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Cardwell Point Trail","57D6C","4B04057D6C",2020-11-16,"F357","Female",NA,"4","Adult","Remove",NA,1
+"Santa Rosa Island","Main Road","16352","989001000416352",2020-12-12,"F265","Female",NA,"3","Adult","Add",NA,1
+"Santa Rosa Island","Airstrip","42780","985113004542780",2020-12-12,"F266","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Airstrip","52800","985113002752800",2020-12-13,"M174","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Airstrip","38879","985113002738879",2020-12-13,"M175","Male",NA,"2","Adult","Add",NA,1
+"Santa Rosa Island","Airstrip","39419","985113002739419",2020-12-13,"M176","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","Nidever Canyon","73489","985113002773489",2020-11-21,"F437","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Caliche Forest","73055","985113002773055",2020-11-27,"F438","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Caliche Forest","07472","982000419807472",2020-11-28,"M345","Male",NA,"3","Adult","Remove",NA,1
+"San Miguel Island","Caliche Forest","07472","982000419807472",2020-11-29,"M345","Male",NA,NA,NA,"Add",NA,1
+"San Miguel Island","S Green Mountain Canyon","52268","985113002752268",2020-11-27,"M514","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Jackass Flats","24385","989001000124385",2020-12-13,"F393","Female",NA,"3","Adult","Remove",NA,1
+"San Miguel Island","Jackass Flats","15747","989001000415747",2020-12-13,"F415","Female",NA,"4","Adult","Remove",NA,0
+"Santa Rosa Island","Lighthouse Road","02762","982000364302762",2020-12-16,"M150","Male",NA,"4","Adult","Switch",NA,1
+"San Miguel Island","N-NW Slope of San Miguel Hill","00458","982000363800458",2021-01-07,"F410","Female",NA,"3","Adult","Remove",NA,0
+"San Miguel Island","Brooks","06268","982000363806268",2020-07-13,"F420","Female",NA,"3","Adult","Switch",NA,1
+"Santa Rosa Island","Telephone Road Grid","16377","989001000416377",2020-07-08,"F258","Female",NA,"4","Adult","Add",NA,0
+"Santa Rosa Island","Carrington Point Grid","24125","989001000124125",2020-07-13,"M169","Male",NA,"2","Adult","Add",NA,1
+"Santa Rosa Island","Arlington Canyon Grid","16092","989001000416092",2020-07-15,"F239","Female",NA,"3","Adult","Switch",NA,1
+"Santa Rosa Island","Signal Road Grid","26070","982000190726070",2020-07-23,"F207","Female",NA,"4","Adult","Switch",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","21244","985113005521244",2021-09-24,"M516","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","JACKASS FLATS GRID","14377","982000363814377",2021-09-19,"M337","Male",NA,"4","Adult","Switch",NA,1
+"San Miguel Island","JACKASS FLATS GRID","24048","989001000124048",2021-09-20,"M319","Male",NA,"4","Adult","Switch",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","07466","982000419807466",2021-09-26,"M346","Male",NA,"3","Adult","Switch",NA,1
+"Santa Rosa Island","Old Ranch Canyon Grid","60850","985113002760850",2021-07-22,"F269","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Old Ranch Canyon Grid","52462","985113002752462",2022-07-13,"F257","Female",NA,"1","Adult","Remove","due to expire",1
+"Santa Rosa Island","Old Ranch Canyon Grid","52462","985113002752462",2022-07-14,"F257",NA,NA,NA,NA,"Add",NA,0
+"Santa Rosa Island","Arlington Springs Grid","09945","982000363809945",2022-07-23,"F243","Female",NA,"2","Adult","Switch",NA,1
+"Santa Rosa Island","Arlington Springs Grid","80253","985113002180253",2022-07-24,"F252","Female",NA,"2","Adult","Remove",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","21574","985113005521574",2022-09-24,"F446","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","73441","985113002773441",2022-09-27,"M504","Male",NA,"2","Adult","Switch",NA,1
+"Santa Rosa Island","Black Mountain/Main","16352","989001000416352",2022-11-05,"F265","Female",NA,"4","Adult","Remove",NA,0
+"Santa Rosa Island","Black Mountain/Main","73682","985113002773682",2022-11-06,"M164",NA,NA,"3","Adult","Switch",NA,1
+"Santa Rosa Island","Black Mountain/Main","60742","985113002760742",2022-11-06,"F280","Female",NA,"3","Adult","Add",NA,1
+"Santa Rosa Island","Verde Canyon Grid","80084","985113002180084",2022-07-07,"M154","Male",NA,"2","Adult","Remove",NA,1
+"Santa Rosa Island","Verde Canyon Grid","80096","985113002180096",2022-07-08,"F247","Female",NA,"3","Adult","Switch",NA,1
+"Santa Rosa Island","Arlington Canyon Grid","39127","985113002739127",2021-07-06,"F268","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Verde Canyon Grid","23813","98900100123813",2021-07-01,"F227","Female",NA,"3","Adult","Remove",NA,1
+"Santa Rosa Island","Carrington","59989","985113002759989",2022-01-23,"M184","Male",NA,"2","Adult","Add",NA,1
+"Santa Rosa Island","Bee Canyon Grid","20894","985113005520894",2023-07-08,NA,"Male",NA,NA,NA,"Add",NA,0
+"Santa Rosa Island","Bee Canyon Grid","79641","985113002179641",2023-07-08,"F283","Female",NA,NA,NA,"Add",NA,1
+"Santa Rosa Island","Telephone Road Grid","52025","985113002752025",2023-08-22,"M194",NA,NA,NA,NA,"Add",NA,0
+"Santa Rosa Island","Old Ranch Canyon Grid","73655","985113002773655",2023-09-01,"F264","Female",NA,"3","Adult","Switch",NA,1
+"Santa Rosa Island","Old Ranch Canyon Grid","52462","985113002752462",2023-09-02,"F257","Female",NA,"2","Adult","Switch",NA,1
+"San Miguel Island","CARDWELL POINT GRID","F2A69","4A0B7F2A69",2021-09-17,"F364","Female",NA,NA,NA,"Add",NA,0
+"Santa Rosa Island","Wreck Canyon Grid","60598","985113002760598",2023-09-30,"M171","Male",NA,"2","Adult","Remove",NA,1
+"San Miguel Island","CARDWELL POINT GRID","11264","982000363811264",2021-09-19,"M344","Male",NA,"3","Adult","Remove",NA,0
+"San Miguel Island","Cardwell Point","18451","985113005518451",2023-12-10,"F453","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Cardwell Point","18456","985113005518456",2023-12-11,"M524","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","Cardwell Point","21094","985113005521094",2023-12-12,"M525","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Cardwell Point","21071","985113005521071",2023-12-12,"M526","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","South side San Miguel Hill","18273","985113005518273",2021-11-17,"F439","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Southwest of San Miguel Hill","42903","985113004542903",2022-01-20,"F441","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","Cardwell Point Trail","73650","985113002773650",2022-01-22,"F442","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Cardwell Point Trail","21741","985113005521741",2022-01-22,"F443","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Cardwell Point Trail","79973","985113002179973",2022-01-23,"M518","Male",NA,"1","Adult","Add",NA,0
+"San Miguel Island","CHARCOAL CANYON GRID","80263","985113002180263",2021-09-18,"M348","Male",NA,"2","Adult","Switch",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","17940","985113005517940",2021-09-18,"M515","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Dry Canyon Grid","97796","982000364297796",2021-07-02,"M179","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Arlington Springs Grid","79587","985113002179587",2021-07-07,"M180","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Sierra Pablo Grid","99896","982000364299896",2021-07-08,"M161","Male",NA,NA,NA,"Remove",NA,1
+"Santa Rosa Island","Sierra Pablo Grid","99896","982000364299896",2021-07-12,"M161","Male",NA,NA,NA,"Add",NA,0
+"San Miguel Island","Cardwell Point Trail","C2036","4B044C2036",2021-10-06,"F361","Female",NA,"4","Adult","Switch",NA,0
+"San Miguel Island","Cardwell Point Trail","79800","985113002179800",2021-10-07,"F421","Female",NA,"3","Adult","Switch",NA,0
+"San Miguel Island","Ranger Station/Campground","24959","989001000124959",2021-10-11,"F398","Female",NA,"3","Adult","Remove",NA,1
+"Santa Rosa Island","Wreck Canyon Grid","43354","985113004543354",2021-07-22,"M181","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Smith Highway between Arlington and Burma","24105","989001000124105",2021-10-22,"M134","Male",NA,"3","Adult","Add","previous collar not retrieved, assumed dropped (213086, 167.901)",1
+"Santa Rosa Island","Quemada Canyon Grid","16330","989001000416330",2021-07-24,"F255","Female",NA,"3","Adult","Add",NA,1
+"San Miguel Island","Dry Lake Area","51939","985113002751939",2021-12-07,"F424","Female",NA,"2","Adult","Remove","too tight, sores forming on neck",0
+"San Miguel Island","Point Bennett","24958","989001000124958",2021-12-05,"F404","Female",NA,"4","Adult","Remove",NA,0
+"San Miguel Island","Point Bennett","16378","989001000416378",2021-12-06,"F422","Female",NA,"3","Adult","Switch",NA,0
+"San Miguel Island","Harris Point Trail","39038","989001001239038",2021-12-03,"F390","Female",NA,"4","Adult","Remove",NA,0
+"San Miguel Island","Harris Point Trail",NA,NA,2021-12-03,"M349","Male",NA,"3","Adult","Remove",NA,0
+"San Miguel Island","Harris Point Trail","21344","985113005521344",2021-12-03,"M517","Male",NA,"0","Pup","Add",NA,0
+"San Miguel Island","Campground to Nidever","21366","985113005521366",2021-12-03,"F440","Female",NA,"0","Pup","Add",NA,0
+"San Miguel Island","Campground to Nidever","06716","982000363806716",2021-12-06,"M351","Male",NA,"3","Adult","Remove",NA,0
+"Santa Rosa Island","Johnsons Lee Grid","59936","985113002759936",2021-08-06,"F261","Female",NA,"2","Adult","Remove",NA,1
+"Santa Rosa Island","Trancion Canyon Grid","44190","985113004544190",2021-08-06,"F270","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","China Camp Grid","23989","989001000123989",2021-08-22,"M126","Male",NA,"4","Adult","Remove",NA,1
+"Santa Rosa Island","China Camp Grid","23989","989001000123989",2021-08-23,"M126","Male",NA,NA,NA,"Add",NA,0
+"Santa Rosa Island","Pocket Field Grid","82938","985113002182938",2021-08-20,"F271","Female",NA,"3","Adult","Add",NA,1
+"Santa Rosa Island","Burma Road Grid","39437","985113002739437",2021-08-20,"M182","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Carrington Point Grid","24113","989001000124113",2021-09-01,"F224","Female",NA,"4","Adult","Remove",NA,1
+"Santa Rosa Island","Carrington Point Grid","39830","985113002739830",2021-09-03,"F272","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Lopez Road","06182","982000364306182",2021-11-20,"F273","Female",NA,"3","Adult","Add",NA,0
+"Santa Rosa Island","Lopez Road","24160","989001000124160",2021-11-20,"M148","Male",NA,"4","Adult","Remove",NA,0
+"Santa Rosa Island","Lopez Road","10378","982000363810378",2021-11-21,"F240","Female",NA,"4","Adult","Remove",NA,0
+"Santa Rosa Island","Lopez Road","24160","989001000124160",2021-11-22,"M148","Male",NA,"4","Adult","Add",NA,0
+"Santa Rosa Island","Main Road, Black Mountain to Ranch","30734","985113002730734",2021-11-30,"M183","Male",NA,"3","Adult","Add",NA,0
+"Santa Rosa Island","Main Road, Black Mountain to Ranch","26263","989001000126263",2021-12-01,"F210","Female",NA,"4","Adult","Switch",NA,0
+"Santa Rosa Island","Old Ranch Canyon Grid","80331","985113002180331",2022-07-12,"F276",NA,NA,NA,NA,"Add",NA,0
+"Santa Rosa Island","China Camp Grid","79964","985113002179964",2022-07-08,"F275","Female",NA,"2","Adult","Add",NA,1
+"Santa Rosa Island","China Camp Grid","60308","985113002760308",2022-07-09,"F262",NA,NA,NA,NA,"Switch",NA,0
+"Santa Rosa Island","China Camp Grid","24038","989001000124038",2022-07-12,"F231","Female",NA,"4","Adult","Remove",NA,1
+"Santa Rosa Island","Telephone Road Grid","52025","985113002752025",2022-08-04,"TORY72","Male",NA,"3","Adult","Add",NA,0
+"Santa Rosa Island","Telephone Road Grid","24051","989001000124051",2022-08-04,"IF05","Male",NA,"4","Adult","Add",NA,0
+"Santa Rosa Island","Telephone Road Grid","17993","985113005517993",2022-08-04,"TORY45","Male",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Telephone Road Grid","42466","985113005742466",2022-08-05,"TORY82",NA,NA,NA,NA,"Add",NA,0
+"Santa Rosa Island","Telephone Road Grid","98521","982000363798521",2022-08-07,"TORY78",NA,NA,NA,NA,"Add",NA,0
+"Santa Rosa Island","Carrington Point Grid","18426","985113005518426",2022-08-19,"IF04","Male",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Carrington Point Grid","03627","982000363803627",2022-08-20,"F245","Female",NA,"2","Adult","Remove",NA,1
+"Santa Rosa Island","Carrington Point Grid","34415","982000363834415",2022-08-21,"IF01","Male",NA,"3","Adult","Add",NA,0
+"Santa Rosa Island","Carrington Point Grid","79820","985113002179820",2022-08-22,"IF03",NA,NA,NA,NA,"Add",NA,0
+"Santa Rosa Island","Quemada Canyon Grid","42241","985113005742241",2022-08-19,"IF08",NA,NA,NA,NA,"Add",NA,0
+"Santa Rosa Island","Quemada Canyon Grid","11709","982000363811709",2022-08-20,"IF02",NA,NA,NA,NA,"Switch",NA,0
+"Santa Rosa Island","Quemada Canyon Grid","21374","985113005521374",2022-08-20,"IF07","Male",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Quemada Canyon Grid","16418","989001000416418",2022-08-21,"TORY71","Male",NA,"4","Adult","Add",NA,0
+"Santa Rosa Island","Quemada Canyon Grid","18807","985113005518807",2022-08-21,"IF06","Male",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Carrington Point Target","41978","985113005741978",2022-08-25,"TORY63","Male",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Carrington Point Target","42695","985113005742695",2022-08-26,"TORY96","Male",NA,"1","Adult","Add",NA,0
+"San Miguel Island","CARDWELL POINT GRID","79694","985113002179694",2022-09-14,"M159","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","CARDWELL POINT GRID","84396","985113002184396",2022-09-17,"F445","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","CARDWELL POINT GRID","24050","989001000124050",2022-09-18,"F395","Female",NA,"3","Adult","Switch",NA,1
+"Santa Rosa Island","Signal Road Grid","16329","989001000416329",2022-07-22,"F277","Female",NA,"3","Adult","Add",NA,1
+"Santa Rosa Island","Signal Road Grid","41550","985113004541550",2022-07-23,"F278","Female",NA,"2","Adult","Add",NA,1
+"Santa Rosa Island","Signal Road Grid","20472","982000364220472",2022-07-23,"M157","Male",NA,"3","Adult","Remove",NA,1
+"Santa Rosa Island","Signal Road Grid","20472","982000364220472",2022-07-25,"M157",NA,NA,NA,NA,"Add",NA,0
+"Santa Rosa Island","Dry Canyon Grid","91426","982000363791426",2022-07-07,"F274","Female",NA,"3","Adult","Add",NA,1
+"Santa Rosa Island","Dry Canyon Grid","58118","982000364358118",2022-07-08,"F238","Female",NA,"3","Adult","Remove",NA,1
+"Santa Rosa Island","Pocket Field Grid","91357","982000363791357",2022-08-21,"F279","Female",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Verde","83574","985113002183574",2021-01-18,"M177","Male",NA,"2","Adult","Add",NA,1
+"Santa Rosa Island","Ranch","43872","985113004543872",2021-01-19,"F267","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Ranch","43473","985113004543473",2021-01-20,"M178","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Point Bennett Trail","52722","985113002752722",2021-01-16,"M355","Male",NA,"1","Adult","Remove",NA,0
+"San Miguel Island","Dry Lake Area","07450","982000419807450",2021-01-11,"M340","Male",NA,NA,NA,"Remove",NA,0
+"Santa Rosa Island","Burma Road Grid","73145","985113002773145",2023-07-08,"F282","Female",NA,"2","Adult","Add",NA,1
+"Santa Rosa Island","Burma Road Grid","59907","985113002759907",2023-07-08,"M185","Male",NA,"3","Adult","Add",NA,1
+"Santa Rosa Island","Arlington Springs Grid","79954","985113002179954",2023-07-06,"F281","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Arlington Springs Grid","80304","985113002180304",2023-07-08,"M170","Male",NA,"2","Adult","Switch",NA,1
+"Santa Rosa Island","Verde Canyon Grid","80033","985113002180033",2023-07-23,"M187","Male",NA,"3","Adult","Add",NA,1
+"Santa Rosa Island","Verde Canyon Grid","60731","985113002760731",2023-07-23,"F284","Female",NA,"2","Adult","Add",NA,1
+"Santa Rosa Island","Verde Canyon Grid","80084","985113002180084",2023-07-24,"M154","Male",NA,NA,NA,"Add",NA,0
+"Santa Rosa Island","Verde Canyon Grid","80096","985113002180096",2023-07-27,"F247","Female",NA,"3","Adult","Switch",NA,1
+"Santa Rosa Island","Trancion Canyon Grid","60553","985113002760553",2023-08-04,"F287","Female",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Trancion Canyon Grid","39323","985113002739323",2023-08-04,"F288","Female",NA,"3","Adult","Add",NA,1
+"Santa Rosa Island","Trancion Canyon Grid","18466","985113005518466",2023-08-05,"F289","Female",NA,NA,NA,"Add",NA,0
+"Santa Rosa Island","Trancion Canyon Grid","73678","985113002773678",2023-08-06,"M173","Male",NA,"2","Adult","Switch",NA,1
+"Santa Rosa Island","Trancion Canyon Grid","18149","985113005518149",2023-08-07,"M188","Male",NA,NA,NA,"Add",NA,0
+"Santa Rosa Island","Telephone Road Grid","38878","985113002738878",2023-08-17,"F290","Female",NA,"3","Adult","Add",NA,0
+"Santa Rosa Island","Telephone Road Grid","42466","985113005742466",2023-08-17,"M190","Male",NA,"3","Adult","Switch",NA,1
+"Santa Rosa Island","Telephone Road Grid","24051","989001000124051",2023-08-18,"M191","Male",NA,"4","Adult","Switch",NA,0
+"Santa Rosa Island","Telephone Road Grid","98521","982000363798521",2023-08-18,"TORY78","Male",NA,"4","Adult","Remove",NA,0
+"Santa Rosa Island","Telephone Road Grid","52025","985113002752025",2023-08-19,"TORY72","Male",NA,"3","Adult","Remove",NA,0
+"Santa Rosa Island","Quemada Canyon Grid","42241","985113005742241",2023-08-25,"IF08","Male",NA,"2","Adult","Remove",NA,0
+"Santa Rosa Island","Quemada Canyon Grid","11709","982000363811709",2023-08-25,"M172","Male",NA,"4","Adult","Remove",NA,1
+"Santa Rosa Island","Quemada Canyon Grid","42553","985113004542553",2023-08-25,"F292","Female",NA,"3","Adult","Add",NA,1
+"Santa Rosa Island","Quemada Canyon Grid","42530","985113005742530",2023-08-25,"F291","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Quemada Canyon Grid","18807","985113005518807",2023-08-26,"IF06","Male",NA,"3","Adult","Remove",NA,0
+"San Miguel Island","CARDWELL POINT GRID","11841","982000363811841",2023-09-14,"F407","Female",NA,"3","Adult","Switch",NA,1
+"San Miguel Island","CARDWELL POINT GRID","06268","982000363806268",2023-09-16,"F420","Female",NA,"3","Adult","Remove",NA,1
+"San Miguel Island","JACKASS FLATS GRID","09186","982000419809186",2023-09-16,"F418","Female",NA,"4","Adult","Add",NA,0
+"San Miguel Island","JACKASS FLATS GRID","21506","985113005521506",2023-09-17,"M521","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","JACKASS FLATS GRID","18058","985113002618058",2023-09-18,"F448","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","JACKASS FLATS GRID","20831","985113005520831",2023-09-18,"M522","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","JACKASS FLATS GRID","38995","985113002738995",2023-09-18,"M512","Male",NA,"2","Adult","Switch",NA,1
+"Santa Rosa Island","Carrington Point Grid","79591","985113002179591",2023-08-18,"M192","Male",NA,"2","Adult","Add",NA,1
+"Santa Rosa Island","Arlington Canyon Grid","07566","982000419807566",2023-07-23,"F285","Female",NA,"3","Adult","Add",NA,1
+"Santa Rosa Island","Arlington Canyon Grid","06995","982000363806995",2023-07-24,"F286","Female",NA,"4","Adult","Add",NA,1
+"Santa Rosa Island","Lighthouse Road Grid","52609","985113002752609",2023-09-02,"F293","Female",NA,NA,NA,"Add",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","52197","985113002752197",2023-09-19,"M510","Male",NA,"2","Adult","Switch",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","09132","982000419809132",2023-09-19,"F405","Female",NA,"3","Adult","Switch",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","79547","985113002179547",2023-09-21,"M523","Male",NA,"4","Adult","Add",NA,0
+"San Miguel Island","SANDBLAST PASS GRID","07466","982000419807466",2023-09-23,"M346","Male",NA,"3","Adult","Switch",NA,0
+"San Miguel Island","CHARCOAL CANYON GRID","07528","982000419807528",2023-09-23,"M343","Male",NA,"3","Adult","Add",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","83751","985113002183751",2023-09-23,"F425","Female",NA,"2","Adult","Switch",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","11211","982000363811211",2023-09-24,"F406","Female",NA,"4","Adult","Add","was wearing collar, collar missing",1
+"San Miguel Island","CHARCOAL CANYON GRID","17842","985113005517842",2023-09-24,"F452","Female",NA,"2","Adult","Add",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","21129","985113005521129",2023-09-24,"F449","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","44396","985113004544396",2023-09-24,"F450","Female",NA,"2","Adult","Add",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","24021","989001000124021",2023-09-25,"M320","Male",NA,"4","Adult","Add",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","21075","985113005521075",2023-09-25,"F451","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","42579","985113004542579",2023-09-26,"F435","Female",NA,"2","Adult","Switch",NA,1
+"Santa Rosa Island","Signal Road Grid","07617","982000419807617",2023-08-11,"M189","Male",NA,"2","Adult","Add",NA,1
+"Santa Rosa Island","Dry Canyon Grid","97796","982000364297796",2023-07-19,"M179","Male",NA,"2","Adult","Switch",NA,1
+"Santa Rosa Island","Dry Canyon Grid","07515","982000419807515",2023-07-22,"M186","Male",NA,"3","Adult","Add",NA,1
+"Santa Rosa Island","China Camp Grid","60013","985113002760013",2023-08-18,"M193","Male",NA,"2","Adult","Add",NA,1
+"Santa Rosa Island","China Camp Grid","60308","985113002760308",2023-08-18,"F262","Female",NA,"2","Adult","Switch",NA,1
+"Santa Rosa Island","Housing","17993","985113005517993",2023-09-04,NA,"Male",NA,"2","Adult","Remove",NA,0
+"Santa Rosa Island","Telephone Road Grid","42133","985113005742133",2023-12-24,"M195","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Telephone Road Grid","41899","985113005741899",2023-12-24,"F294","Female",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Telephone Road Grid","98521","982000363798521",2023-12-24,"M196","Male",NA,NA,NA,"Add",NA,0
+"Santa Rosa Island","Wreck Road","17992","985113002617992",2024-01-18,"M197","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Wreck Road","79968","985113002179968",2024-01-18,"F295","Female",NA,"3","Adult","Add",NA,1
+"Santa Rosa Island","Wreck Road","44184","985113004544184",2024-01-18,"F296","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Wreck Road","42336","985113005742336",2024-01-19,"F297","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","San Miguel Hill","52197","985113002752197",2024-01-15,"M510","Male",NA,"2","Adult","Switch","early failure",1
+"San Miguel Island","San Miguel Hill","21114","985113005521114",2024-01-16,"M527","Male",NA,"1","Adult","Add",NA,0
+"San Miguel Island","San Miguel Hill","21126","985113005521126",2024-01-17,"M528","Male",NA,NA,NA,"Add",NA,0
+"San Miguel Island","Ranger Station","07692","982000419807692",2024-01-18,"F454","Female",NA,"3","Adult","Add",NA,0
+"Santa Rosa Island","Carrington","39830","985113002739830",2024-01-27,"F272","Female",NA,"2","Adult","Add",NA,1
+"Santa Rosa Island","Carrington","42391","985113005742391",2024-01-28,"F298","Female",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Carrington","42175","985113005742175",2024-01-28,"M198","Male",NA,"0","Pup","Add",NA,1
+"Santa Rosa Island","Carrington","39830","985113002739830",2023-09-03,"F272","Female",NA,"2","Adult","Remove",NA,0
+"Santa Rosa Island","Trancion Canyon Grid","21349","985113005521349",2024-07-04,"M199","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Pocket Field Grid","42376","985113005742376",2024-07-19,"F800","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","China Camp Grid","42177","985113005742177",2024-08-02,"M601","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Carrington Point Grid","42362","985113005742362",2024-08-03,"F801","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Signal Road Grid","60690","985113002760690",2024-08-11,NA,NA,NA,NA,NA,"Add",NA,0
+"Santa Rosa Island","Lighthouse Road Grid","96841","985113007296841",2024-08-11,"M603",NA,NA,NA,NA,"Add",NA,0
+"Santa Rosa Island","Arlington Canyon Grid","39127","985113002739127",2024-08-14,"F268","Female",NA,"2","Adult","Switch",NA,1
+"Santa Rosa Island","Arlington Canyon Grid","07608","982000419807608",2024-08-16,"M604","Male",NA,"2","Adult","Add",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","72377","985113007272377",2024-09-21,"M529","Male",NA,"0","Pup","Add",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","21446","985113005521446",2024-09-23,"F455","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","21811","985113005521811",2024-09-23,"F456","Female",NA,"2","Adult","Add",NA,1
+"San Miguel Island","JACKASS FLATS GRID","83710","985113002183710",2024-09-26,"M530","Male",NA,"3","Adult","Add",NA,0
+"San Miguel Island","JACKASS FLATS GRID","14377","982000363814377",2024-09-26,"M337","Male",NA,"4","Adult","Switch",NA,1
+"San Miguel Island","JACKASS FLATS GRID","24406","989001000124406",2024-09-26,"F394","Female",NA,"4","Adult","Add",NA,1
+"San Miguel Island","JACKASS FLATS GRID","09174","982000419809174",2024-09-27,"F416","Female",NA,"3","Adult","Switch",NA,1
+"San Miguel Island","JACKASS FLATS GRID","39131","985113002739131",2024-09-27,"F434","Female",NA,"4","Adult","Switch",NA,1
+"San Miguel Island","JACKASS FLATS GRID","80027","985113002180027",2024-09-29,"F432","Female",NA,"2","Adult","Switch",NA,1
+"San Miguel Island","CARDWELL POINT GRID","18684","985113005518684",2024-09-26,"M531","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","CARDWELL POINT GRID","79973","985113002179973",2024-09-26,"M518","Male",NA,"1","Adult","Switch",NA,0
+"San Miguel Island","CARDWELL POINT GRID","21071","985113005521071",2024-09-26,"M526","Male",NA,"1","Adult","Switch",NA,1
+"San Miguel Island","CARDWELL POINT GRID","20819","985113005520819",2024-09-27,"F457","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","CARDWELL POINT GRID","25369","985113009225369",2024-09-27,"M532","Male",NA,"0","Pup","Add",NA,0
+"Santa Rosa Island","Verde Canyon Grid","79804","985113002179804",2024-08-14,NA,"Female",NA,"3","Adult","Add",NA,1
+"Santa Rosa Island","Verde Canyon Grid","42683","985113005742683",2024-08-15,"F803","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Verde Canyon Grid","42462","985113005742462",2024-08-19,"M605",NA,NA,NA,NA,"Add",NA,0
+"Santa Rosa Island","Dry Canyon Grid","79920","985113002179920",2024-08-15,"F804","Female",NA,"4","Adult","Add",NA,1
+"Santa Rosa Island","Wreck Canyon Grid","16375","989001000416375",2024-08-29,"F805","Female",NA,"3","Adult","Add",NA,1
+"Santa Rosa Island","Wreck Canyon Grid","60598","985113002760598",2024-08-31,NA,NA,NA,NA,NA,"Add",NA,0
+"Santa Rosa Island","Old Ranch Canyon Grid","42861","985113005742861",2024-08-30,"M606","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","CARDWELL POINT GRID","11264","982000363811264",2024-09-29,"M344","Male",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Sierra Pablo Grid","99896","982000364299896",2024-10-23,"M161","Male",NA,"3","Adult","Remove",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","42903","985113004542903",2024-11-09,"F441","Female",NA,"3","Adult","Switch",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","21254","985113005521254",2024-11-09,"M533","Male",NA,"3","Adult","Add",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","22387","985113009222387",2024-11-10,"F458","Female",NA,"0","Pup","Add",NA,1
+"San Miguel Island","Dry Lake Bed TO WEST END","80031","985113002180031",2024-12-08,"M534","Male",NA,"3","Adult","Add",NA,0
+"San Miguel Island","Ranger Station Campground","03465","982000363803465",2024-12-13,"M535","Male",NA,"4","Adult","Add",NA,0
+"San Miguel Island","Ranger Station Campground","06716","982000363806716",2024-12-16,"M351","Male",NA,"3","Adult","Add",NA,0
+"San Miguel Island","Ranger Station Campground","07604","982000419807604",2024-12-16,"M536","Male",NA,"3","Adult","Add",NA,0
+"San Miguel Island","Ranger Station Campground","39813","985113002739813",2024-12-17,"M537","Male",NA,"3","Adult","Add",NA,1
+"San Miguel Island","Green Mountain","80201","985113002180201",2025-01-11,"F459","Female",NA,"2","Adult","Add",NA,1
+"San Miguel Island","Nidever Canyon","21366","985113005521366",2025-01-14,"F440","Female",NA,"2","Adult","Switch",NA,1
+"San Miguel Island","Nidever Canyon","73489","985113002773489",2025-01-15,"F437","Female",NA,"3","Adult","Remove",NA,0
+"San Miguel Island","Cardwell Point","79800","985113002179800",2025-01-19,"F421","Female",NA,"3","Adult","Switch",NA,0
+"Santa Rosa Island","Arlington Canyon Grid","18414","985113005518414",2025-07-11,"F806","Female",NA,"2","Adult","Add",NA,1
+"Santa Rosa Island","Signal Road Grid","73281","985113002773281",2025-07-10,"JJJ09","Female",NA,"4","Adult","Add",NA,0
+"Santa Rosa Island","Signal Road Grid","96851","985113007296851",2025-07-10,"IF02","Female",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Signal Road Grid","17419","985113002617419",2025-07-11,"JJJ07","Male",NA,"3","Adult","Add",NA,0
+"Santa Rosa Island","Signal Road Grid","42290","985113005742290",2025-07-11,"TORY82","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Signal Road Grid","60690","985113002760690",2025-07-12,"JJJ01","Male",NA,"3","Adult","Switch",NA,0
+"Santa Rosa Island","Signal Road Grid","97273","985113007297273",2025-07-12,"TORY72","Female",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Signal Road Grid","72452","985113007272452",2025-07-12,"JJJ02","Female",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Signal Road Grid","52716","985113002752716",2025-07-14,"JJJ05","Male",NA,"3","Adult","Add",NA,0
+"Santa Rosa Island","Signal Road Grid","31828","985113009231828",2025-07-15,"TORY45","Female",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Soledad Beach","30102","985113002730102",2025-07-03,"JJJ03","Male",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Soledad Beach","24058","985113009224058",2025-07-03,"IF05","Female",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Soledad Beach","22395","985113009222395",2025-07-03,"JJJ10","Male",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Soledad Beach","23925","985113009223925",2025-07-03,"JJJ04","Male",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Soledad Beach","22333","985113009222333",2025-07-04,"TORY78","Female",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Soledad Beach","68124","985113005968124",2025-07-04,"IF06","Male",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Soledad Beach","68359","985113005968359",2025-07-04,"IF02","Female",NA,"3","Adult","Add",NA,0
+"Santa Rosa Island","Soledad Beach","08994","985113005908994",2025-07-04,"JJJ08","Male",NA,"3","Adult","Add",NA,0
+"Santa Rosa Island","Soledad Beach","68359","985113005968359",2025-07-05,"IF08",NA,NA,NA,NA,"Switch",NA,0
+"Santa Rosa Island","Soledad Beach","79585","985113002179585",2025-07-05,"TORY19","Female",NA,"4","Adult","Add",NA,0
+"Santa Rosa Island","Soledad Beach","24379","985113009224379",2025-07-06,"JJJ11","Female",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","China Camp Grid","79964","985113002179964",2025-07-22,"F275","Female",NA,NA,NA,"Switch",NA,1
+"Santa Rosa Island","Arlington Springs Grid","97006","985113005897006",2025-08-05,"M607","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Arlington Springs Grid","71849","985113007271849",2025-08-05,"F807","Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Bee Canyon Grid","84102","982000419784102",2025-08-08,NA,"Female",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Bee Canyon Grid","42102","985113005742102",2025-08-09,"F809","Female",NA,"2","Adult","Add",NA,0
+"Santa Rosa Island","Bee Canyon Grid","84114","982000419784114",2025-08-09,"M608","Male",NA,"1","Adult","Add",NA,1
+"Santa Rosa Island","Pocket Field Grid","68212","985113005968212",2025-08-06,"M609","Male",NA,"1","Adult","Add",NA,0
+"Santa Rosa Island","Pocket Field Grid","42376","985113005742376",2025-08-07,"F800","Female",NA,"1","Adult","Switch",NA,0
+"Santa Rosa Island","Dry Canyon Grid","97796","982000364297796",2025-08-20,"M179","Male",NA,"3","Adult","Switch",NA,1
+"Santa Rosa Island","Dry Canyon Grid","07515","982000419807515",2025-08-21,"M186","Male",NA,"3","Adult","Switch",NA,1
+"Santa Rosa Island","Dry Canyon Grid","91426","982000363791426",2025-08-25,"F274","Female",NA,"3","Adult","Remove",NA,1
+"Santa Rosa Island","Telephone Road Grid","52025","985113002752025",2025-08-21,"M194","Male",NA,"4","Adult","Remove",NA,1
+"Santa Rosa Island","Telephone Road Grid","42780","985113004542780",2025-08-25,"F266","Female",NA,"4","Adult","Remove",NA,0
+"Santa Rosa Island","Wreck Canyon Grid","44318","985113004544318",2025-08-22,"M610","Male",NA,"2","Adult","Add",NA,1
+"Santa Rosa Island","Wreck Canyon Grid","22369","985113009222369",2025-08-23,"F810","Female",NA,"1","Adult","Add",NA,1
+"San Miguel Island","SANDBLAST PASS GRID","21441","985113009221441",2025-09-07,"F461","Female",NA,"1","Adult","Add",NA,0
+"San Miguel Island","SANDBLAST PASS GRID","24016","985113009224016",2025-09-07,"M542","Male",NA,"1","Adult","Add",NA,0
+"San Miguel Island","JACKASS FLATS GRID","24922","985113009224922",2025-09-04,"F460","Female",NA,"1","Adult","Add",NA,0
+"San Miguel Island","JACKASS FLATS GRID","97416","985113007297416",2025-09-04,"M538","Male",NA,"2","Adult","Add",NA,1
+"San Miguel Island","JACKASS FLATS GRID","79915","985113002179915",2025-09-05,"M539","Male",NA,"2","Adult","Add",NA,0
+"San Miguel Island","JACKASS FLATS GRID","25371","985113009225371",2025-09-05,"M540","Male",NA,"1","Adult","Add",NA,0
+"San Miguel Island","JACKASS FLATS GRID","54374","985113010954374",2025-09-06,"M541","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","JACKASS FLATS GRID","18058","985113002618058",2025-09-07,"F448","Female",NA,"3","Adult","Remove",NA,1
+"San Miguel Island","CARDWELL POINT GRID","21338","985113005521338",2025-09-14,"M547","Male",NA,"1","Adult","Add",NA,0
+"San Miguel Island","CHARCOAL CANYON GRID","39775","985113002739775",2025-09-11,"F462","Female",NA,"3","Adult","Add",NA,0
+"San Miguel Island","CHARCOAL CANYON GRID","73615","985113002773615",2025-09-11,"M543","Male",NA,"3","Adult","Add",NA,0
+"San Miguel Island","CHARCOAL CANYON GRID","97100","985113007297100",2025-09-12,"M544","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","52923","985113010952923",2025-09-13,"M545","Male",NA,"1","Adult","Add",NA,1
+"San Miguel Island","CHARCOAL CANYON GRID","44396","985113004544396",2025-09-14,"F450","Female",NA,"3","Adult","Remove",NA,1
+"Santa Rosa Island","Old Ranch Canyon Grid","24179","985113009224179",2025-09-27,"F811","Female",NA,NA,NA,"Add",NA,0
+"Santa Rosa Island","Old Ranch Canyon Grid","23904","985113009223904",2025-09-28,"M611","Male",NA,"1","Adult","Add",NA,1
+"Santa Cruz Island","Scorpion Grid","97225","985113005897225",2025-10-07,NA,"Male",NA,"1","Adult","Add",NA,1
+"Santa Cruz Island","Scorpion Grid","21328","985113005521328",2025-10-10,NA,"Female",NA,"1","Adult","Add",NA,0
