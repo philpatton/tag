@@ -7,3 +7,6 @@ __pycache__*
 
 # mac stuff
 *.DS_Store
+
+# output
+out_*
