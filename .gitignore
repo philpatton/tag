@@ -1,3 +1,9 @@
 # pixi environments
 .pixi/*
 !.pixi/config.toml
+
+# python stuff
+__pycache__*
+
+# mac stuff
+*.DS_Store
