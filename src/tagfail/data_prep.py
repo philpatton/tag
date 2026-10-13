@@ -2,7 +2,7 @@ from tagfail.utils import first_nonzero, last_nonzero
 import numpy as np
 import pandas as pd
 
-INPUT_DIR = '../data/telemetry/nps/'
+INPUT_DIR = 'data/telemetry/nps/'
 START_YEAR = 2009
 END_YEAR = 2025
 
@@ -14,6 +14,10 @@ def numpyro_data(island: str, annual: bool = False) -> dict:
     # transpose into more useful format for numpyro 
     fate = collar_data['fate'].T
     addition = collar_data['addition'].T
+
+    age = collar_data['collar_age'].T
+    # age = (age - age.mean()) / age.std()
+    age = (age - age.min()) / (age.max() - age.min())
 
     # OPTIONAL: coarsen to annual
     if annual:
@@ -46,7 +50,7 @@ def numpyro_data(island: str, annual: bool = False) -> dict:
     # put everything into a dict
     data_dict = dict(y=fate.values, effort=effort, year=year_idx, 
                     addition=addition.values, year_count=year_count, 
-                    fox_count=fox_count)
+                    fox_count=fox_count, age=age)
 
     return data_dict
 

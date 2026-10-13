@@ -1,5 +1,3 @@
-import numpyro
-numpyro.set_host_device_count(4)
 
 
 ## Imports
@@ -25,13 +23,13 @@ from tagfail.models import state_space
 
 ## Constants
 
-RUN_NAME = 'TEST'
+RUN_NAME = 'AGE'
 
 RANDOM_SEED = 1792
 WARMUP_STAGE_SAMPLES = 120
 MCMC_SETTINGS = {
     'num_warmup': 500,
-    'num_samples': 500,
+    'num_samples': 1000,
     'batch_size': 8,
 }
 
@@ -43,7 +41,7 @@ def current_model(data, predict=False):
 def current_model_pred(data, predict=True):
     return state_space(data, predict)
 
-def main(island, stage, debug):
+def fit(island, stage, debug):
 
     print('=' * 60)
     lab_dict = {'sri': 'Santa Rosa', 'smi': 'San Miguel', 'sci': 'Santa Cruz'}
@@ -224,16 +222,3 @@ def merge(outdir):
 
     return None
 
-if __name__ == '__main__':
-
-    # grab the stage from the command line
-    parser = argparse.ArgumentParser(description='Run MCMC')
-    parser.add_argument('island', type=str, choices=['smi', 'sri', 'sci'],
-                        help='Which island are we running?')
-    parser.add_argument("--stage", '-s', type=str, required=True, choices=['w', '1', '2', '0'], 
-                        help='Stage w runs just the warmup.')    
-    parser.add_argument("--debug", '-d', default=False, action="store_true",
-                        help="Run just a few iterations") 
-    args = parser.parse_args()
-
-    main(args.island, args.stage, args.debug)
