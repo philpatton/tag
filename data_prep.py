@@ -6,6 +6,50 @@ INPUT_DIR = 'data/telemetry/nps/'
 START_YEAR = 2009
 END_YEAR = 2025
 
+def numpyro_data(island: str, annual: bool = False) -> dict:
+    """Load data for NumPyro"""
+
+    collar_data = get_collar_data(island)
+
+    # transpose into more useful format for numpyro 
+    fate = collar_data['fate'].T
+    addition = collar_data['addition'].T
+
+    # OPTIONAL: coarsen to annual
+    if annual:
+        fate = fate.groupby('year').max()
+        addition = addition.groupby('year').max()
+
+    # ENCOURAGED: set y=1 any time there is an addition AND move mortality to next month
+    # get indices for this addition
+    add_row, add_col = np.where(addition == 1)
+    for r, c in zip(add_row, add_col):
+        their_fate = fate.iloc[r, c]
+
+        # move mortality to following month 
+        if their_fate == 2:
+            fate.iloc[r + 1, c] = 2
+
+        # set y=1 for this month
+        fate.iloc[r, c] = 1
+
+    # create a numpy array of effort
+    effort = np.any(fate != 0, axis=1).values * 1
+
+    # some useful keys and dimensions
+    years = fate.index.get_level_values('year').to_numpy()
+    year_idx, year_key = pd.factorize(years)
+
+    year_count = len(year_key)
+    _, fox_count = fate.shape
+
+    # put everything into a dict
+    data_dict = dict(y=fate.values, effort=effort, year=year_idx, 
+                    addition=addition.values, year_count=year_count, 
+                    fox_count=fox_count)
+
+    return data_dict
+
 def get_collar_data(island: str, summarized: bool = False) -> dict:
     """Load collar data for a given island."""
 
