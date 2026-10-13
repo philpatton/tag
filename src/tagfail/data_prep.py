@@ -1,8 +1,8 @@
-from utils import first_nonzero, last_nonzero
+from tagfail.utils import first_nonzero, last_nonzero
 import numpy as np
 import pandas as pd
 
-INPUT_DIR = 'data/telemetry/nps/'
+INPUT_DIR = '../data/telemetry/nps/'
 START_YEAR = 2009
 END_YEAR = 2025
 

@@ -20,8 +20,8 @@ import pandas as pd
 import xarray as xr
 import yaml
 
-from data_prep import numpyro_data
-from models import state_space
+from tagfail.data_prep import numpyro_data
+from tagfail.models import state_space
 
 ## Constants
 
