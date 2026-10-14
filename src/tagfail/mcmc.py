@@ -169,7 +169,7 @@ def derive_quantities(model, samples, data, batch_size):
     batch_count = (total_samples + batch_size - 1) // batch_size
 
     # stash each batch in a list
-    stat_pred = np.zeros((total_samples, occasion_count))
+    stat_pred = np.zeros(total_samples, dtype=int)
 
     for i in range(batch_count):
 
@@ -187,7 +187,7 @@ def derive_quantities(model, samples, data, batch_size):
         )(key, data, predict=True,)
 
         pred_data = predictions['tag_data']
-        total_mortalities = np.sum(pred_data == 2, axis=-1)
+        total_mortalities = np.any(pred_data==2, axis=-2).sum(axis=-1)
         stat_pred[start:end] = total_mortalities
 
     out_dict = {
