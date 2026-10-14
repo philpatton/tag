@@ -53,9 +53,9 @@ def state_space(data, predict):
     rho_mat = jnp.array([
         [      1,   0,   0],  # 0 pre-tag
         [1 - rho, rho,   0],  # 1 alive, tag
+        [      1,   0,   0],  # 4 alive, tag failed
         [1 - rho,   0, rho],  # 2 dead, transmitting
         [      1,   0,   0],  # 3 dead, silent
-        [      1,   0,   0],  # 4 alive, tag failed
     ])
 
     def transition_and_capture(carry, y_current):
@@ -65,14 +65,6 @@ def state_space(data, predict):
         s_t = s_monthly[year_t]
         addition_t = addition[t]
         age_t = age[t]
-
-        # # compute the capture probability
-        # lm_scr = jnp.exp(a0 - a1*age_t**2)
-        # gamma = 1 - jnp.exp(-lm_scr)
-        # gamma = 1 - jnp.exp(-a0 * a1 )
-        # g = jnp.exp(-(age_t**2) / (2 * sigma**2))
-        # gamma = 1 - jnp.exp(-a0 * g)
-        gamma = expit(a0 + a1 * age_t)
 
         tpm = build_tpm(addition_t=addition_t, gamma=gamma, s_t=s_t, r=r)
         
@@ -116,10 +108,10 @@ def build_tpm(addition_t, gamma, s_t, r):
     one = jnp.ones(batch)
 
     rows = [
-        jnp.stack([1 - a,    a,      zero,            zero,      zero], -1), # from pre-tag
-        jnp.stack([ zero,  s*g, (1 - s)*g, (1 - s)*(1 - g), s*(1 - g)], -1), # from alive, working tag
-        jnp.stack([ zero, zero,     1 - r,               r,      zero], -1), # from dead, working tag
-        jnp.stack([ zero, zero,      zero,             one,      zero], -1), # from dead, broken tag
-        jnp.stack([ zero,  a*s,      zero,           1 - s, (1 - a)*s], -1), # from  alive, tag failed
+        jnp.stack([1 - a,    a,      zero,            zero,            zero], -1), # from pre-tag
+        jnp.stack([ zero,  s*g, s*(1 - g),       (1 - s)*g, (1 - s)*(1 - g)], -1), # from alive, working tag
+        jnp.stack([ zero,  a*s, (1 - a)*s,            zero,           1 - s], -1), # from  alive, tag failed
+        jnp.stack([ zero, zero,      zero,               r,           1 - r], -1), # from dead, working tag
+        jnp.stack([ zero, zero,      zero,            zero,             one], -1), # from dead, broken tag
     ]
     return jnp.stack(rows, axis=-2)
