@@ -17,7 +17,8 @@ def numpyro_data(island: str, annual: bool = False) -> dict:
 
     age = collar_data['collar_age'].T
     # age = (age - age.mean()) / age.std()
-    age = (age - age.min()) / (age.max() - age.min())
+    # age = (age - age.min()) / (age.max() - age.min())
+    age = age / 12
 
     # OPTIONAL: coarsen to annual
     if annual:
