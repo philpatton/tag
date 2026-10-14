@@ -47,10 +47,11 @@ def state_space(data, predict):
     #     'tag_lifespan', 1 / (12 * (1 - gamma))
     # )
 
-    a0 = numpyro.sample('a0', dist.Normal(0, 2))
-    log_sigma = numpyro.sample('log_sigma', dist.Normal(-0.5, 0.5))
-    sigma = numpyro.deterministic('sigma', jnp.exp(log_sigma))
-    a1 = numpyro.deterministic('a1', 1 / (2 * sigma**2))
+    a0 = numpyro.sample('a0', dist.Normal(0, 5))
+    a1 = numpyro.sample('a1', dist.Normal(0, 5))
+    # log_sigma = numpyro.sample('log_sigma', dist.Normal(-0.5, 0.5))
+    # sigma = numpyro.deterministic('sigma', jnp.exp(log_sigma))
+    # a1 = numpyro.deterministic('a1', 1 / (2 * sigma**2))
 
     # probability of tag going silent
     logit_r = numpyro.sample('logit_r', dist.Normal(0, 5))
@@ -77,8 +78,9 @@ def state_space(data, predict):
         # lm_scr = jnp.exp(a0 - a1*age_t**2)
         # gamma = 1 - jnp.exp(-lm_scr)
         # gamma = 1 - jnp.exp(-a0 * a1 )
-        g = jnp.exp(-(age_t**2) / (2 * sigma**2))
-        gamma = 1 - jnp.exp(-a0 * g)
+        # g = jnp.exp(-(age_t**2) / (2 * sigma**2))
+        # gamma = 1 - jnp.exp(-a0 * g)
+        gamma = expit(a0 + a1 * age_t)
 
         tpm = build_tpm(addition_t=addition_t, gamma=gamma, s_t=s_t, r=r)
         
