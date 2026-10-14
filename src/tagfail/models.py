@@ -40,12 +40,17 @@ def state_space(data, predict):
     logit_rho = numpyro.sample('logit_rho', dist.Normal(0, 5))
     rho = numpyro.deterministic('rho', expit(logit_rho))
 
-    # probability tag surviving from month to month 
-    logit_gamma = numpyro.sample('logit_gamma', dist.Normal(0, 5))
-    gamma = numpyro.deterministic('gamma', expit(logit_gamma))
-    tag_lifespan = numpyro.deterministic(
-        'tag_lifespan', 1 / (12 * (1 - gamma))
-    )
+    # # probability tag surviving from month to month 
+    # logit_gamma = numpyro.sample('logit_gamma', dist.Normal(0, 5))
+    # gamma = numpyro.deterministic('gamma', expit(logit_gamma))
+    # tag_lifespan = numpyro.deterministic(
+    #     'tag_lifespan', 1 / (12 * (1 - gamma))
+    # )
+
+    a0 = numpyro.sample('a0', dist.Normal(0, 2))
+    log_sigma = numpyro.sample('log_sigma', dist.Normal(-0.5, 0.5))
+    sigma = numpyro.deterministic('sigma', jnp.exp(log_sigma))
+    a1 = numpyro.deterministic('a1', 1 / (2 * sigma**2))
 
     # probability of tag going silent
     logit_r = numpyro.sample('logit_r', dist.Normal(0, 5))
@@ -66,6 +71,14 @@ def state_space(data, predict):
         year_t = year_idx[t]
         s_t = s_monthly[year_t]
         addition_t = addition[t]
+        age_t = age[t]
+
+        # # compute the capture probability
+        # lm_scr = jnp.exp(a0 - a1*age_t**2)
+        # gamma = 1 - jnp.exp(-lm_scr)
+        # gamma = 1 - jnp.exp(-a0 * a1 )
+        g = jnp.exp(-(age_t**2) / (2 * sigma**2))
+        gamma = 1 - jnp.exp(-a0 * g)
 
         tpm = build_tpm(addition_t=addition_t, gamma=gamma, s_t=s_t, r=r)
         
