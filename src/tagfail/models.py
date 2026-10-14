@@ -40,7 +40,7 @@ def state_space(data, predict):
 
     # probability of hearing dead transmission
     logit_theta = numpyro.sample('logit_theta', dist.Normal(0, 5))
-    theta = numpyro.deterministic('theta', expit(logit_rho))
+    theta = numpyro.deterministic('theta', expit(logit_theta))
 
     # probability tag surviving from month to month 
     logit_gamma = numpyro.sample('logit_gamma', dist.Normal(0, 5))
