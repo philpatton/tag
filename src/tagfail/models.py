@@ -34,9 +34,13 @@ def state_space(data, predict):
     # annual survival probability 
     s = numpyro.deterministic('s', s_month ** 12)
 
-    # probability of hearing transmission
+    # probability of hearing live transmission
     logit_rho = numpyro.sample('logit_rho', dist.Normal(0, 5))
     rho = numpyro.deterministic('rho', expit(logit_rho))
+
+    # probability of hearing dead transmission
+    logit_theta = numpyro.sample('logit_theta', dist.Normal(0, 5))
+    theta = numpyro.deterministic('theta', expit(logit_rho))
 
     # probability tag surviving from month to month 
     logit_gamma = numpyro.sample('logit_gamma', dist.Normal(0, 5))
@@ -52,7 +56,7 @@ def state_space(data, predict):
         [      1,   0,   0],  # 0 pre-tag
         [1 - rho, rho,   0],  # 1 alive, tag
         [      1,   0,   0],  # 4 alive, tag failed
-        [1 - rho,   0, rho],  # 2 dead, transmitting
+        [1 - theta,   0, theta],  # 2 dead, transmitting
         [      1,   0,   0],  # 3 dead, silent
     ])
 
