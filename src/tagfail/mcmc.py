@@ -23,7 +23,7 @@ from tagfail.models import state_space
 
 ## Constants
 
-RUN_NAME = 'HAZARD'
+RUN_NAME = 'TEST'
 
 RANDOM_SEED = 1792
 WARMUP_STAGE_SAMPLES = 120
@@ -110,7 +110,7 @@ def run_stage(stage, kernel, data, outdir, debug, **kwargs):
     path_dict = {'0': stage0_path, '1': stage1_path, '2': stage2_path}
     path = path_dict[stage]
 
-    if os.path.exists(path):
+    if os.path.exists(path) and 'TEST' not in path:
         raise FileExistsError(f"{path} already exists; delete it to rerun.")
 
     mcmc = MCMC(kernel, num_warmup=kwargs['num_warmup'], 
