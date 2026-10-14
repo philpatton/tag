@@ -23,14 +23,14 @@ from tagfail.models import state_space
 
 ## Constants
 
-RUN_NAME = 'AGE'
+RUN_NAME = ''
 
 RANDOM_SEED = 1792
 WARMUP_STAGE_SAMPLES = 120
 MCMC_SETTINGS = {
     'num_warmup': 500,
     'num_samples': 1000,
-    'batch_size': 8,
+    'batch_size': 1000,
 }
 
 # create a partial function with the structure parameters
