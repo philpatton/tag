@@ -29,12 +29,10 @@ def state_space(data, predict):
     # monthly survival for each year 
     with year_plate:
         raw_s = numpyro.sample('raw_s', dist.Normal(0, 1))
-        s_monthly = numpyro.deterministic(
-            's_monthly', expit(mu_s + sigma_s * raw_s)
-        )
+        s_month = numpyro.deterministic('s_month', expit(mu_s + sigma_s*raw_s))
 
     # annual survival probability 
-    s = numpyro.deterministic('s', s_monthly ** 12)
+    s = numpyro.deterministic('s', s_month ** 12)
 
     # probability of hearing transmission
     logit_rho = numpyro.sample('logit_rho', dist.Normal(0, 5))
@@ -62,7 +60,7 @@ def state_space(data, predict):
 
         x_previous, t = carry
         year_t = year_idx[t]
-        s_t = s_monthly[year_t]
+        s_t = s_month[year_t]
         addition_t = addition[t]
         age_t = age[t]
 
