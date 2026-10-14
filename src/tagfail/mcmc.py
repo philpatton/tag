@@ -23,7 +23,7 @@ from tagfail.models import state_space
 
 ## Constants
 
-RUN_NAME = ''
+RUN_NAME = 'HAZARD'
 
 RANDOM_SEED = 1792
 WARMUP_STAGE_SAMPLES = 120
