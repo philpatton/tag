@@ -51,6 +51,9 @@ def state_space(data, predict):
     logit_r = numpyro.sample('logit_r', dist.Normal(0, 5))
     r = numpyro.deterministic('r', expit(logit_r))
 
+    eta = numpyro.sample('eta', dist.HalfNormal(1))
+    b = numpyro.sample('b', dist.HalfNormal(1))
+
     # observation probability matrix
     rho_mat = jnp.array([
         [      1,   0,   0],  # 0 pre-tag
@@ -68,7 +71,9 @@ def state_space(data, predict):
         addition_t = addition[t]
         age_t = age[t]
 
-        tpm = build_tpm(addition_t=addition_t, gamma=gamma, s_t=s_t, r=r)
+        gamma_t = jnp.exp(-eta * jnp.exp(b * t) * jnp.expm1(b))
+
+        tpm = build_tpm(addition_t=addition_t, gamma=gamma_t, s_t=s_t, r=r)
         
         with fox_plate:
 
