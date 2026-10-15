@@ -51,8 +51,10 @@ def state_space(data, predict):
     logit_r = numpyro.sample('logit_r', dist.Normal(0, 5))
     r = numpyro.deterministic('r', expit(logit_r))
 
-    eta = numpyro.sample('eta', dist.HalfNormal(1))
-    b = numpyro.sample('b', dist.HalfNormal(1))
+    log_eta = numpyro.sample('log_eta', dist.Normal(0, 1))
+    eta = numpyro.deterministic('eta', jnp.exp(log_eta))
+    log_b = numpyro.sample('log_b', dist.Normal(0, 1))
+    b = numpyro.deterministic('b', jnp.exp(log_b))
 
     # observation probability matrix
     rho_mat = jnp.array([
