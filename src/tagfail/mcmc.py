@@ -23,7 +23,7 @@ from tagfail.models import state_space
 
 ## Constants
 
-RUN_NAME = 'TEST'
+RUN_NAME = 'GOMPERTZ'
 
 RANDOM_SEED = 1792
 WARMUP_STAGE_SAMPLES = 120
@@ -48,11 +48,6 @@ def fit(island, stage, debug):
     print(f'Estimating parameters for {lab_dict[island]}')
     print('=' * 60)
 
-    # load in the settings for the run
-    config_path = f'configs/{island}.yml'
-    with open(config_path, "r") as f:
-        cfg = yaml.load(f, Loader=yaml.FullLoader)
-
     # name this run 
     d_flag = '_d_' if debug else ''
     run = f'{d_flag}{island.upper()}_{RUN_NAME}'
@@ -68,7 +63,7 @@ def fit(island, stage, debug):
     os.makedirs(output_dir, exist_ok=True)
 
     # load in the data 
-    data_dict = numpyro_data(island=cfg['island'])
+    data_dict = numpyro_data(island=island)
 
     # save the data dictionary
     data_dict_path = f'{output_dir}/data.pkl'
