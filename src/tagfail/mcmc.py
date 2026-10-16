@@ -71,7 +71,7 @@ def fit(island, stage, debug):
         pickle.dump(data_dict, f)
 
     # init_to_median seems to be the most effective and sensible
-    nuts_kernel = NUTS(current_model, init_strategy=init_to_median, target_accept_prob=0.95)
+    nuts_kernel = NUTS(current_model, init_strategy=init_to_median)
 
     # just run a few warmup samples and save. helpful for adjusting hyper params 
     if stage == 'w':
