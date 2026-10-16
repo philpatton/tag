@@ -14,7 +14,6 @@ REPLICATE_COUNT = 100
 MCMC_SETTINGS = {
     'num_warmup': 500,
     'num_samples': 1000,
-    'num_chains': 4,
     'batch_size': 1000,
 }
 
@@ -23,6 +22,9 @@ def main(scenario, stage):
     nuts_kernel = NUTS(tag_hmm, init_strategy=init_to_median)
 
     scenario_dir = f'out_sim/scenario-{scenario}'
+
+    chain_dict = {'0': 4, '1': 2, '2': 2}
+    MCMC_SETTINGS['num_chains'] = chain_dict[stage]
 
     for replicate in range(REPLICATE_COUNT):
 
