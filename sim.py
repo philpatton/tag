@@ -28,7 +28,6 @@ def main(scenario, stage):
 
     for replicate in range(REPLICATE_COUNT):
 
-        replicate = 0
         rep_dir =f'{scenario_dir}/rep-{str(replicate).zfill(3)}/'
 
         data_path = f'{rep_dir}/data.pkl'
