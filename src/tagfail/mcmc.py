@@ -23,7 +23,7 @@ from tagfail.models import state_space
 
 ## Constants
 
-RUN_NAME = 'GOMPERTZ'
+RUN_NAME = 'TEST'
 
 RANDOM_SEED = 1792
 WARMUP_STAGE_SAMPLES = 120
@@ -63,7 +63,7 @@ def fit(island, stage, debug):
     os.makedirs(output_dir, exist_ok=True)
 
     # load in the data 
-    data_dict = numpyro_data(island=island)
+    data_dict = numpyro_data(island=island.upper())
 
     # save the data dictionary
     data_dict_path = f'{output_dir}/data.pkl'
