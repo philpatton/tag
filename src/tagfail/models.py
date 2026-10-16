@@ -7,7 +7,10 @@ import jax.numpy as jnp
 import numpyro
 import numpyro.distributions as dist
 
-def state_space(data, predict):
+def state_space(data, predict, tag_model='exponential'):
+
+    if tag_model not in ['gompertz', 'exponential']:
+        raise ValueError("'battery_model must be 'gompertz' or 'exponential'")
 
     # unpack dict
     y = jnp.array(data['y'])
@@ -42,25 +45,20 @@ def state_space(data, predict):
     logit_theta = numpyro.sample('logit_theta', dist.Normal(0, 5))
     theta = numpyro.deterministic('theta', expit(logit_theta))
 
-    # # probability tag surviving from month to month 
-    # logit_gamma = numpyro.sample('logit_gamma', dist.Normal(0, 5))
-    # gamma = numpyro.deterministic('gamma', expit(logit_gamma))
-    # tag_lifespan = numpyro.deterministic('tag_lifespan', 1 / (12 * (1 - gamma)))
-
     # probability of tag going silent
     logit_r = numpyro.sample('logit_r', dist.Normal(0, 5))
     r = numpyro.deterministic('r', expit(logit_r))
 
-    log_m = numpyro.sample('log_m', dist.Normal(0, 1))
-    m = numpyro.deterministic('m', jnp.exp(log_m))
-    log_b = numpyro.sample('log_b', dist.Normal(0, 1))
-    b = numpyro.deterministic('b', jnp.exp(log_b))
+    if tag_model == 'gompertz':
+        log_eta = numpyro.sample('log_eta', dist.Normal(0, 1))
+        eta = numpyro.deterministic('eta', jnp.exp(log_eta))
+        log_b = numpyro.sample('log_b', dist.Normal(0, 1))
+        b = numpyro.deterministic('b', jnp.exp(log_b))
 
-    # m = numpyro.sample('m', dist.LogNormal(jnp.log(3), 0.3))
-    # b = numpyro.sample('b', dist.LogNormal(0, 0.5))
-    eta = numpyro.deterministic('eta', jnp.log(2) / jnp.expm1(b * m))
-
-    # tag_lifespan = numpyro.deterministic('tag_lifespan', jnp.exp(eta) * j(eta) / b)
+    elif tag_model == 'exponential':
+        logit_gamma = numpyro.sample('logit_gamma', dist.Normal(0, 5))
+        gamma = numpyro.deterministic('gamma', expit(logit_gamma))
+        tag_lifespan = numpyro.deterministic('tag_lifespan', 1 / (12 * (1 - gamma)))
 
     # observation probability matrix
     rho_mat = jnp.array([
@@ -77,9 +75,13 @@ def state_space(data, predict):
         year_t = year_idx[t]
         s_t = s_month[year_t]
         addition_t = addition[t]
-        age_t = age[t]
 
-        gamma_t = jnp.exp(-eta * jnp.exp(b * age_t) * jnp.expm1(b))
+        if tag_model == 'gompertz':
+            age_t = age[t]
+            gamma_t = jnp.exp(-eta * jnp.exp(b * age_t) * jnp.expm1(b))
+
+        elif tag_model == 'exponential':
+            gamma_t = gamma
 
         tpm = build_tpm(addition_t=addition_t, gamma=gamma_t, s_t=s_t, r=r)
         
