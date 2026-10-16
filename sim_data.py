@@ -1,6 +1,7 @@
 
 from copy import deepcopy
 import os
+import multiprocessing
 import pickle
 
 from scipy.special import expit
@@ -138,8 +139,8 @@ def simulate(cfg, seed=0):
 
     age = np.zeros((T, N))
 
-    return dict(x=x, y=y.T, effort=effort, addition=adds, age=age, 
-                year_idx=year_idx, year_count=year_count, fox_count=N)
+    return dict(x=x, y=y.T, effort=effort, addition=adds.T, age=age, 
+                year=year_idx, year_count=year_count, fox_count=N)
 
 def load_config(scenario):
 
@@ -170,28 +171,36 @@ def load_config(scenario):
 
     return config
 
-def simulate_scenarios():
+def simulate_scenario(scenario):
 
-    for scenario in range(1, 5):
+    print('\nSimulating data for scenario', scenario, '='*40)
 
-        print('\nSimulating data for scenario', scenario, '='*40)
+    config = load_config(scenario)
 
-        scenario = 1
-        config = load_config(scenario)
+    scenario_dir = f'out_sim/scenario-{scenario}/'
+    os.makedirs(scenario_dir, exist_ok=True)
 
-        scenario_dir = f'out_sim/scenario-{scenario}/data'
-        os.makedirs(scenario_dir, exist_ok=True)
+    replicate_count = 100
+    for replicate in range(replicate_count):
+        out = simulate(config, seed=1865 + replicate)
 
-        replicate_count = 100
-        for replicate in trange(replicate_count, ncols=80):
-            out = simulate(config, seed=1865 + replicate)
+        rep_dir = f'{scenario_dir}/rep-{str(replicate).zfill(3)}/'
+        os.makedirs(rep_dir, exist_ok=True)
 
-            out_path = f'{scenario_dir}/rep-{str(replicate).zfill(3)}.pkl'
-            with open(out_path, 'wb') as f:
-                pickle.dump(out, f)
+        out_path = f'{rep_dir}/data.pkl'
+        with open(out_path, 'wb') as f:
+            pickle.dump(out, f)
+
+    return None
+
+def simulate_all():
+
+    scenarios = list('1234')
+    with multiprocessing.Pool(processes=6) as pool:
+        _ = pool.map(simulate_scenario, scenarios)
 
     print('Done!')
     return None
 
 if __name__ == '__main__':
-    simulate_scenarios()
+    simulate_all()
