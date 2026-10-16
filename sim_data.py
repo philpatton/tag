@@ -136,7 +136,10 @@ def simulate(cfg, seed=0):
     for i in range(N):
         adds[i, first_tag_month[i]] = 1
 
-    return dict(x=x, y=y, adds=adds, year_count=year_count)
+    age = np.zeros((T, N))
+
+    return dict(x=x, y=y.T, effort=effort, addition=adds, age=age, 
+                year_idx=year_idx, year_count=year_count, fox_count=N)
 
 def load_config(scenario):
 
