@@ -19,7 +19,7 @@ import xarray as xr
 import yaml
 
 from tagfail.data_prep import numpyro_data
-from tagfail.models import state_space
+from tagfail.models import tag_hmm
 
 ## Constants
 
@@ -35,11 +35,11 @@ MCMC_SETTINGS = {
 
 # create a partial function with the structure parameters
 def current_model(data, predict=False):
-    return state_space(data, predict)
+    return tag_hmm(data, predict)
 
 # create a partial function with the structure parameters
 def current_model_pred(data, predict=True):
-    return state_space(data, predict)
+    return tag_hmm(data, predict)
 
 def fit(island, stage, debug):
 

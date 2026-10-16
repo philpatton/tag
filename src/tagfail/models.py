@@ -7,7 +7,7 @@ import jax.numpy as jnp
 import numpyro
 import numpyro.distributions as dist
 
-def state_space(data, predict, tag_model='exponential'):
+def tag_hmm(data, predict, tag_model='exponential'):
 
     if tag_model not in ['gompertz', 'exponential']:
         raise ValueError("'battery_model must be 'gompertz' or 'exponential'")
