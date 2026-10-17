@@ -8,6 +8,7 @@ from jax import random
 from numpyro.handlers import substitute
 from numpyro.infer import NUTS, init_to_median, Predictive
 import arviz as az
+import numpy as np
 
 from tagfail.data_prep import numpyro_data
 from tagfail.sim_data import load_config
@@ -25,16 +26,20 @@ MCMC_SETTINGS = {
 
 def sim_numpyro(scenario, replicate=0):
 
-    # 
+    # load in the data
+    data = numpyro_data('SRI')
+
+    # load in the true parameter values
     true_values = load_config(scenario)
+
+    # simulate annual monthly survival probabilities 
+    rng = np.random.default_rng(RANDOM_SEED + replicate)
+    true_values['raw_s'] = rng.normal(size=data['year_count'])
 
     # substitute in parameter values 
     fixed_model = substitute(tag_hmm, data=true_values)
 
-    # load in the data
-    data = numpyro_data('SRI')
-
-    # simulate a capture history 
+    # simulate the observed data and true states
     key = random.PRNGKey(RANDOM_SEED + replicate)
     predictions = Predictive(
         model=fixed_model,
@@ -42,11 +47,11 @@ def sim_numpyro(scenario, replicate=0):
         return_sites=["y", "x"]
     )(key, data, predict=True, )
     
-    # extract the data and predictions
+    # extract the data and predicted states
     y = predictions["y"][0]
     x = predictions["x"][0]
 
-    # replace the history and update with true values
+    # replace the data and update with true values
     sim_data = deepcopy(data)
     sim_data['y'] = y
     sim_data['x'] = x
@@ -56,24 +61,32 @@ def sim_numpyro(scenario, replicate=0):
 
 def main(scenario, stage):
 
+    # create the kernel 
     nuts_kernel = NUTS(tag_hmm, init_strategy=init_to_median)
 
+    # load the scenario directory
     scenario_dir = f'out_sim/scenario-{scenario}'
 
+    # number of chains
     chain_dict = {'0': 4, '1': 2, '2': 2}
     MCMC_SETTINGS['num_chains'] = chain_dict[stage]
 
+    # iterate over the replicates
     for replicate in range(REPLICATE_COUNT):
 
+        # make the directory for the replicate
         rep_dir =f'{scenario_dir}/rep-{str(replicate).zfill(3)}/'
         os.makedirs(rep_dir, exist_ok=True)
 
+        # simulate data 
         data = sim_numpyro(scenario, replicate)
 
+        # save 
         data_path = f'{rep_dir}/data.pkl'
         with open(data_path, 'wb') as f:
             pickle.dump(data, f)
-        
+
+        # run mcmc and save
         run_stage(stage, nuts_kernel, data, rep_dir, debug=False, **MCMC_SETTINGS)
 
 if __name__ == '__main__':
