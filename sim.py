@@ -1,21 +1,58 @@
 
+from copy import deepcopy
 import argparse
 import os
 import pickle
 
-from numpyro.infer import NUTS, init_to_median
+from jax import random
+from numpyro.handlers import substitute
+from numpyro.infer import NUTS, init_to_median, Predictive
 import arviz as az
 
+from tagfail.data_prep import numpyro_data
+from tagfail.sim_data import load_config
 from tagfail.models import tag_hmm
 from tagfail.mcmc import run_stage, MCMC_SETTINGS
 
-REPLICATE_COUNT = 100
+REPLICATE_COUNT = 1
+RANDOM_SEED = 1871
 
 MCMC_SETTINGS = {
     'num_warmup': 500,
     'num_samples': 1000,
     'batch_size': 1000,
 }
+
+def sim_numpyro(scenario, replicate=0):
+
+    # 
+    true_values = load_config(scenario)
+
+    # substitute in parameter values 
+    fixed_model = substitute(tag_hmm, data=true_values)
+
+    # load in the data
+    data = numpyro_data('SRI')
+
+    # simulate a capture history 
+    key = random.PRNGKey(RANDOM_SEED + replicate)
+    predictions = Predictive(
+        model=fixed_model,
+        num_samples=1,
+        return_sites=["y", "x"]
+    )(key, data, predict=True, )
+    
+    # extract the data and predictions
+    y = predictions["y"][0]
+    x = predictions["x"][0]
+
+    # replace the history and update with true values
+    sim_data = deepcopy(data)
+    sim_data['y'] = y
+    sim_data['x'] = x
+    sim_data.update(true_values)
+
+    return sim_data
 
 def main(scenario, stage):
 
@@ -29,10 +66,13 @@ def main(scenario, stage):
     for replicate in range(REPLICATE_COUNT):
 
         rep_dir =f'{scenario_dir}/rep-{str(replicate).zfill(3)}/'
+        os.makedirs(rep_dir, exist_ok=True)
+
+        data = sim_numpyro(scenario, replicate)
 
         data_path = f'{rep_dir}/data.pkl'
-        with open(data_path, 'rb') as f:
-            data = pickle.load(f)
+        with open(data_path, 'wb') as f:
+            pickle.dump(data, f)
         
         run_stage(stage, nuts_kernel, data, rep_dir, debug=False, **MCMC_SETTINGS)
 

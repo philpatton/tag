@@ -14,24 +14,25 @@ MONTHS_PER_YEAR = 12
 def default_dict():
 
     d = { # sample stats
-        'N': 256,                          # total number of tagged animals 
-        'months_per_year': 12,
-        'year_count': 16,
+        # 'N': 256,                          # total number of tagged animals 
+        # 'months_per_year': 12,
+        # 'year_count': 16,
 
         # probabilities and parameters 
-        'effort_prob': 0.9,                # percent of months they went out 
-        'g': 0.97,                         # monthly tag survival rate
-        'rho': 0.95,                       # probability of hearing an alive signal
-        'r': 0.35,                         # probability of recovering a tag 
-        'p': 0.4,                         # annual probability of recapture
-        'stay_prob': 0.9,                 # annual probability of staying 
-        'avg_add_count': 0.43,             # average number of additional tags 
-        'mu_logit_s_month': 4.5,           # average monthly survival 
-        'sigma_logit_s_month': 0.5,        # year-to-year variation in monthly survival
+        # 'effort_prob': 0.9,    # percent of months they went out 
+        'logit_gamma': 3.4,         # monthly tag survival rate
+        'logit_rho': 2.8,           # probability of hearing an alive signal
+        'logit_theta': 2.0,         # probability of hearing a dead signal
+        'logit_r': -0.58,             # probability of recovering a tag 
+        # 'p': 0.4,              # annual probability of recapture
+        # 'stay_prob': 0.9,      # annual probability of staying 
+        # 'avg_add_count': 0.43, # average number of additional tags 
+        'mu_s': 4.6,           # average monthly survival 
+        'sigma_s': 0.48,        # year-to-year variation in monthly survival
     }
 
-    d['T'] = d['year_count'] * MONTHS_PER_YEAR # total number of occasions
-    d['stay_prob_month'] = d['stay_prob'] ** (1 / MONTHS_PER_YEAR)
+    # d['T'] = d['year_count'] * MONTHS_PER_YEAR # total number of occasions
+    # d['stay_prob_month'] = d['stay_prob'] ** (1 / MONTHS_PER_YEAR)
 
     return d
 
@@ -66,8 +67,8 @@ def simulate(cfg, seed=0):
     first_tag_year = rng.choice(range(year_count), N)
     first_tag_month = first_tag_year * MONTHS_PER_YEAR
 
-    # simulate emigration potential 
-    emigrated = rng.uniform(size=(N, T)) > stay_prob_month
+    # # simulate emigration potential 
+    # emigrated = rng.uniform(size=(N, T)) > stay_prob_month
 
     # simulate potential additions
     pa = rng.binomial(1, p, size=(N, T))
@@ -108,12 +109,12 @@ def simulate(cfg, seed=0):
             row_sums = tpm.sum(axis=1)
             assert np.all(np.isclose(row_sums, 1))
 
-            # simulate permanent emigration 
-            alive = x[i, t] == 2 or x[i, t] == 3
-            if alive and emigrated[i, t]:
-                y[i, t:] = 0
-                x[i, t:] = 5
-                break
+            # # simulate permanent emigration 
+            # alive = x[i, t] == 2 or x[i, t] == 3
+            # if alive and emigrated[i, t]:
+            #     y[i, t:] = 0
+            #     x[i, t:] = 5
+            #     break
 
             # simulate observations for this state
             emission_probs = epm[x[i, t]]
