@@ -92,7 +92,7 @@ def tag_hmm(data, predict=False, tag_model='exponential'):
             mu_x_current = Vindex(tpm)[..., x_previous, :]
             mu_x_current = (mu_x_current + eps) / (1 + eps * mu_x_current.shape[-1])
             x_current = numpyro.sample(
-                "state",
+                "x",
                 dist.Categorical(probs=mu_x_current),
                 infer={"enumerate": "parallel"},
             )
@@ -102,7 +102,7 @@ def tag_hmm(data, predict=False, tag_model='exponential'):
             probs = jnp.where(effort[t] == 1, rho_mat[x_current], zeros)
 
             numpyro.sample(
-                "tag_data",
+                "y",
                 dist.Categorical(probs=dist.util.clamp_probs(probs)),
                 obs=None if predict else y_current
             )  
