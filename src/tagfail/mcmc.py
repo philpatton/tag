@@ -175,10 +175,10 @@ def derive_quantities(model, samples, data, batch_size):
         predictions = Predictive(
             model,
             posterior_samples=posterior_batch,
-            return_sites=["tag_data"],
+            return_sites=["y"],
         )(key, data, predict=True,)
 
-        pred_data = predictions['tag_data']
+        pred_data = predictions['y']
         total_mortalities = np.any(pred_data==2, axis=-2).sum(axis=-1)
         stat_pred[start:end] = total_mortalities
 
