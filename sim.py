@@ -14,7 +14,7 @@ from tagfail.sim_data import load_config
 from tagfail.models import tag_hmm
 from tagfail.mcmc import run_stage, MCMC_SETTINGS
 
-REPLICATE_COUNT = 1
+REPLICATE_COUNT = 100
 RANDOM_SEED = 1871
 
 MCMC_SETTINGS = {
