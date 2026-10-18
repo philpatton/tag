@@ -15,7 +15,6 @@ from tagfail.sim_data import load_config
 from tagfail.models import tag_hmm
 from tagfail.mcmc import run_stage, MCMC_SETTINGS
 
-REPLICATE_COUNT = 5
 RANDOM_SEED = 1871
 
 MCMC_SETTINGS = {
@@ -68,7 +67,7 @@ def sim_numpyro(scenario, replicate=0):
 
     return sim_data
 
-def main(scenario, stage):
+def main(scenario, stage, start=0, end=100):
 
     # create the kernel 
     nuts_kernel = NUTS(tag_hmm, init_strategy=init_to_median)
@@ -81,7 +80,7 @@ def main(scenario, stage):
     MCMC_SETTINGS['num_chains'] = chain_dict[stage]
 
     # iterate over the replicates
-    for replicate in range(REPLICATE_COUNT):
+    for replicate in range(start, end):
 
         # make the directory for the replicate
         rep_dir =f'{scenario_dir}/rep-{str(replicate).zfill(3)}/'
@@ -106,6 +105,8 @@ if __name__ == '__main__':
                         help='Which scenario are we running?') 
     parser.add_argument("--stage", '-s', type=str, required=True, choices=['w', '1', '2', '0'], 
                         help='Stage w runs just the warmup.')    
+    parser.add_argument('--start')
+    parser.add_argument('--end')
     args = parser.parse_args()
 
-    main(args.scenario, args.stage)
+    main(args.scenario, args.stage, args.start, args.end)
