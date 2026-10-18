@@ -36,13 +36,18 @@ def sim_numpyro(scenario, replicate=0):
     rng = np.random.default_rng(RANDOM_SEED + replicate)
     config['raw_s'] = rng.normal(size=data['year_count'])
 
-    # substitute in parameter values 
-    fixed_model = substitute(tag_hmm, data=config)
+    # under SBC, simulate data from the prior
+    if scenario == 'sbc':
+        model = tag_hmm
+
+    # otherwise, use fixed values from the config
+    else:
+        model = substitute(tag_hmm, data=config)
 
     # simulate the observed data and true states
     key = random.PRNGKey(RANDOM_SEED + replicate)
     predictions = Predictive(
-        model=fixed_model,
+        model=model,
         num_samples=1,
         return_sites=["y", "x"]
     )(key, data, predict=True, )
