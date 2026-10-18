@@ -30,14 +30,14 @@ def sim_numpyro(scenario, replicate=0):
     data = numpyro_data('SRI')
 
     # load in the true parameter values
-    true_values = load_config(scenario)
+    config = load_config(scenario)
 
     # simulate annual monthly survival probabilities 
     rng = np.random.default_rng(RANDOM_SEED + replicate)
-    true_values['raw_s'] = rng.normal(size=data['year_count'])
+    config['raw_s'] = rng.normal(size=data['year_count'])
 
     # substitute in parameter values 
-    fixed_model = substitute(tag_hmm, data=true_values)
+    fixed_model = substitute(tag_hmm, data=config)
 
     # simulate the observed data and true states
     key = random.PRNGKey(RANDOM_SEED + replicate)
@@ -55,7 +55,7 @@ def sim_numpyro(scenario, replicate=0):
     sim_data = deepcopy(data)
     sim_data['y'] = y
     sim_data['x'] = x
-    sim_data.update(true_values)
+    sim_data.update(config)
 
     return sim_data
 
