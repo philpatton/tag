@@ -70,7 +70,7 @@ def sim_numpyro(scenario, replicate=0):
 
     return sim_data
 
-def main(scenario, stage, start=0, end=100):
+def main(scenario, stage, start=None, end=None):
 
     # create the kernel 
     nuts_kernel = NUTS(tag_hmm, init_strategy=init_to_median)
@@ -81,6 +81,10 @@ def main(scenario, stage, start=0, end=100):
     # number of chains
     chain_dict = {'0': 4, '1': 2, '2': 2}
     MCMC_SETTINGS['num_chains'] = chain_dict[stage]
+
+    if start is None:
+        start = 0
+        end = 100
 
     # iterate over the replicates
     for replicate in range(start, end):
