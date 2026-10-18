@@ -1,7 +1,10 @@
 
+# multiple processes on the same GPU
+import os
+os.environ["NCCL_MULTI_RANK_GPU_ENABLE"] = "1"
+
 from copy import deepcopy
 import argparse
-import os
 import pickle
 
 from jax import random
@@ -105,8 +108,8 @@ if __name__ == '__main__':
                         help='Which scenario are we running?') 
     parser.add_argument("--stage", '-s', type=str, required=True, choices=['w', '1', '2', '0'], 
                         help='Stage w runs just the warmup.')    
-    parser.add_argument('--start')
-    parser.add_argument('--end')
+    parser.add_argument('--start', type=int)
+    parser.add_argument('--end', type=int)
     args = parser.parse_args()
 
     main(args.scenario, args.stage, args.start, args.end)
