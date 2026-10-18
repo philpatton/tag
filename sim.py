@@ -51,10 +51,14 @@ def sim_numpyro(scenario, replicate=0):
     y = predictions["y"][0]
     x = predictions["x"][0]
 
+    # simulate collar replacement
+    addition = rng.binomial(1, config['p'], size=(y.shape))
+
     # replace the data and update with true values
     sim_data = deepcopy(data)
     sim_data['y'] = y
     sim_data['x'] = x
+    sim_data['addition'] = addition
     sim_data.update(config)
 
     return sim_data
