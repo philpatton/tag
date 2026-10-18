@@ -151,11 +151,10 @@ def load_config(scenario):
     high_capture_prob = 0.4
     low_capture_prob = 0.1
 
-    # no emigration, low recapture
-    if scenario == 1:
-        config['p'] = high_capture_prob
+    # default to a high capture prob
+    config['p'] = high_capture_prob
 
-    # low emigration, medium recapture
+    # low p
     if scenario == 2:
         config['p'] = low_capture_prob
 
