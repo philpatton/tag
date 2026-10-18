@@ -4,7 +4,7 @@ import os
 import multiprocessing
 import pickle
 
-from scipy.special import expit
+from scipy.special import expit, logit
 from tqdm import trange
 import numpy as np
 
@@ -148,27 +148,16 @@ def load_config(scenario):
     defaults = default_dict()
     config = deepcopy(defaults)
 
-    no_emigration = 1
-    low_recapture = 0.1
+    high_capture_prob = 0.4
+    low_capture_prob = 0.1
 
     # no emigration, low recapture
     if scenario == 1:
-        config['stay_prob'] = no_emigration
-        config['stay_prob_month'] = no_emigration
-        config['p'] = low_recapture
+        config['p'] = high_capture_prob
 
     # low emigration, medium recapture
     if scenario == 2:
-        config['p'] = low_recapture
-
-    # no emigration, low recapture
-    if scenario == 3:
-        config['stay_prob'] = no_emigration
-        config['stay_prob_month'] = no_emigration
-
-    # low emigration, medium recapture
-    if scenario == 4:
-        pass
+        config['p'] = low_capture_prob
 
     return config
 
