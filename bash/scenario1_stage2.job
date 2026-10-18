@@ -6,8 +6,8 @@
 #$ -l mres=64G,h_data=64G,h_vmem=256G
 #$ -cwd
 #$ -j y
-#$ -N scenario1_stage1
-#$ -o logs/scenario1_stage1_$JOB_ID.log
+#$ -N scenario1_stage2
+#$ -o logs/scenario1_stage2_$JOB_ID.log
 #$ -m bea
 #$ -M pattonp@si.edu
 #$ -l gpu,ngpus=2
