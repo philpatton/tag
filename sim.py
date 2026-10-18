@@ -15,7 +15,7 @@ from tagfail.sim_data import load_config
 from tagfail.models import tag_hmm
 from tagfail.mcmc import run_stage, MCMC_SETTINGS
 
-REPLICATE_COUNT = 100
+REPLICATE_COUNT = 5
 RANDOM_SEED = 1871
 
 MCMC_SETTINGS = {
@@ -102,7 +102,7 @@ if __name__ == '__main__':
     
     # grab the stage from the command line
     parser = argparse.ArgumentParser(description='Run MCMC for simulated data')
-    parser.add_argument('scenario', type=int,
+    parser.add_argument('scenario',
                         help='Which scenario are we running?') 
     parser.add_argument("--stage", '-s', type=str, required=True, choices=['w', '1', '2', '0'], 
                         help='Stage w runs just the warmup.')    
