@@ -102,7 +102,7 @@ if __name__ == '__main__':
     
     # grab the stage from the command line
     parser = argparse.ArgumentParser(description='Run MCMC for simulated data')
-    parser.add_argument('scenario', type=int, choices=[1, 2, 3, 4],
+    parser.add_argument('scenario', type=int,
                         help='Which scenario are we running?') 
     parser.add_argument("--stage", '-s', type=str, required=True, choices=['w', '1', '2', '0'], 
                         help='Stage w runs just the warmup.')    
