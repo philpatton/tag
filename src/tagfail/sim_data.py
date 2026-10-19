@@ -40,20 +40,30 @@ def simulate(cfg, seed=0):
 
     rng = np.random.default_rng(seed)
 
-    mu_logit_s_month = cfg['mu_logit_s_month']
-    sigma_logit_s_month = cfg['sigma_logit_s_month']
+    # sample stats
     year_count = cfg['year_count']
     effort_prob = cfg['effort_prob']
     N = cfg['N']
     T = cfg['T']
     stay_prob_month = cfg['stay_prob_month']
-    rho = cfg['rho']
+
+    # probabilities and parameters 
+    mu_s = cfg['mu_s']
+    sigma_s = cfg['sigma_s']
     p = cfg['p']
-    r = cfg['r']
-    g = cfg['g']
+
+    logit_rho = cfg['logit_rho']
+    logit_r = cfg['logit_r']
+    logit_gamma = cfg['logit_gamma']
+
+    rho = expit(logit_rho)
+    r = expit(logit_r)
+    g = expit(logit_gamma)
 
     # simulate monthly survival probability
-    s_month = expit(rng.normal(mu_logit_s_month, sigma_logit_s_month, size=year_count))
+    raw_s = rng.normal(size=year_count)
+    cfg['raw_s'] = raw_s
+    s_month = expit(mu_s + sigma_s*raw_s)
 
     # align it with the year 
     year_idx = np.repeat(range(year_count), MONTHS_PER_YEAR)
@@ -140,8 +150,10 @@ def simulate(cfg, seed=0):
 
     age = np.zeros((T, N))
 
-    return dict(x=x, y=y.T, effort=effort, addition=adds.T, age=age, 
-                year=year_idx, year_count=year_count, fox_count=N)
+    out_dict = dict(x=x, y=y.T, effort=effort, addition=adds.T, age=age, 
+                    year=year_idx, year_count=year_count, fox_count=N)
+
+    return out_dict, cfg
 
 def load_config(scenario):
 
