@@ -14,11 +14,13 @@ import arviz as az
 import numpy as np
 
 from tagfail.data_prep import numpyro_data
-from tagfail.sim_data import load_config
+from tagfail.sim_data import load_config, simulate
 from tagfail.models import tag_hmm
 from tagfail.mcmc import run_stage, MCMC_SETTINGS
 
 RANDOM_SEED = 1871
+
+MONTHS_PER_YEAR = 12
 
 MCMC_SETTINGS = {
     'num_warmup': 500,
@@ -86,6 +88,14 @@ def main(scenario, stage, start=None, end=None):
         start = 0
         end = 100
 
+    cfg = load_config(scenario)
+
+    cfg['year_count'] = 16
+    cfg['effort_prob'] = 1
+    cfg['N'] = 256
+    cfg['T'] = 16 * MONTHS_PER_YEAR
+    cfg['stay_prob_month'] = 1
+
     # iterate over the replicates
     for replicate in range(start, end):
 
@@ -94,7 +104,8 @@ def main(scenario, stage, start=None, end=None):
         os.makedirs(rep_dir, exist_ok=True)
 
         # simulate data 
-        data = sim_numpyro(scenario, replicate)
+        # data = sim_numpyro(scenario, replicate)
+        data = simulate(cfg)
 
         # save 
         data_path = f'{rep_dir}/data.pkl'
