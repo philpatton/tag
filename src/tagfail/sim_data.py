@@ -80,10 +80,7 @@ def simulate(cfg, seed=0):
     # # simulate emigration potential 
     # emigrated = rng.uniform(size=(N, T)) > stay_prob_month
 
-    # simulate potential additions
-    pa = rng.binomial(1, p, size=(N, T))
-
-    # ones up until  
+    # one at first addition
     a = np.zeros((N, T), int)
     for i in range(N):
         a[i, first_tag_month[i]] = 1
@@ -102,6 +99,10 @@ def simulate(cfg, seed=0):
     ])
     _, emission_count = epm.shape
 
+    # recapture probabilities 
+    p = np.insert(np.zeros(MONTHS_PER_YEAR - 1), 0, p)
+    p = np.tile(p, year_count)
+
     # slow, but easy
     for i in range(N):
         for t in range(T):
@@ -110,7 +111,7 @@ def simulate(cfg, seed=0):
             tpm = np.array([
                 [1 - a[i, t],          a[i, t],                       0,              0,                    0], # pre-tag
                 [          0,         phi[t]*g,          phi[t]*(1 - g), (1 - phi[t])*g, (1 - phi[t])*(1 - g)], # alive working
-                [          0,  pa[i, t]*phi[t],   (1 - pa[i, t])*phi[t],              0,           1 - phi[t]], # alive broken
+                [          0,      p[t]*phi[t],       (1 - p[t])*phi[t],              0,           1 - phi[t]], # alive broken
                 [          0,                0,                       0,          1 - r,                    r], # dead working
                 [          0,                0,                       0,              0,                    1], # dead silent
             ])
@@ -142,15 +143,12 @@ def simulate(cfg, seed=0):
     x = x[:, 1:]
     y = y[:, 1:]
 
-    # correct additions 
-    alive_and_broken = x == 2
-    adds = alive_and_broken * pa
-    for i in range(N):
-        adds[i, first_tag_month[i]] = 1
+    add_indices = infer_additions(x)
+    a[add_indices] = 1
 
     age = np.zeros((T, N))
 
-    out_dict = dict(x=x, y=y.T, effort=effort, addition=adds.T, age=age, 
+    out_dict = dict(x=x, y=y.T, effort=effort, addition=a.T, age=age, 
                     year=year_idx, year_count=year_count, fox_count=N)
 
     return out_dict, cfg
@@ -171,6 +169,14 @@ def load_config(scenario):
         config['p'] = low_capture_prob
 
     return config
+
+def infer_additions(x):
+
+    mask = (x[:, :-1] == 2) & (x[:, 1:] == 1)
+    rows, cols = np.nonzero(mask)
+    cols = cols + 1   # index of the first 1 in each switch
+
+    return rows, cols
 
 def simulate_scenario(scenario):
 
