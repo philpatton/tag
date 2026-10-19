@@ -22,7 +22,7 @@ def default_dict():
         # 'effort_prob': 0.9,    # percent of months they went out 
         'logit_gamma': 3.4,         # monthly tag survival rate
         'logit_rho': 2.8,           # probability of hearing an alive signal
-        'logit_theta': 2.0,         # probability of hearing a dead signal
+        # 'logit_theta':  2.0,         # probability of hearing a dead signal
         'logit_r': -0.58,             # probability of recovering a tag 
         # 'p': 0.4,              # annual probability of recapture
         # 'stay_prob': 0.9,      # annual probability of staying 
