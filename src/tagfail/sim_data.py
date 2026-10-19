@@ -151,7 +151,9 @@ def simulate(cfg, seed=0):
     out_dict = dict(x=x, y=y.T, effort=effort, addition=a.T, age=age, 
                     year=year_idx, year_count=year_count, fox_count=N)
 
-    return out_dict, cfg
+    out_dict.update(cfg)
+
+    return out_dict
 
 def load_config(scenario):
 
