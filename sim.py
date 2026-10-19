@@ -105,7 +105,7 @@ def main(scenario, stage, start=None, end=None):
 
         # simulate data 
         # data = sim_numpyro(scenario, replicate)
-        data = simulate(cfg)
+        data = simulate(cfg, seed=RANDOM_SEED + replicate)
 
         # save 
         data_path = f'{rep_dir}/data.pkl'
