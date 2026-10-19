@@ -112,7 +112,7 @@ def simulate(cfg, seed=0):
                 [1 - a[i, t],          a[i, t],                       0,              0,                    0], # pre-tag
                 [          0,         phi[t]*g,          phi[t]*(1 - g), (1 - phi[t])*g, (1 - phi[t])*(1 - g)], # alive working
                 [          0,      p[t]*phi[t],       (1 - p[t])*phi[t],              0,           1 - phi[t]], # alive broken
-                [          0,                0,                       0,          1 - r,                    r], # dead working
+                [          0,                0,                       0,              r,                1 - r], # dead working
                 [          0,                0,                       0,              0,                    1], # dead silent
             ])
 
