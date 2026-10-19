@@ -37,9 +37,9 @@ def sim_numpyro(scenario, replicate=0):
     # load in the true parameter values
     config = load_config(scenario)
 
-    # simulate annual monthly survival probabilities 
-    rng = np.random.default_rng(RANDOM_SEED + replicate)
-    config['raw_s'] = rng.normal(size=data['year_count'])
+    # # simulate annual monthly survival probabilities 
+    # rng = np.random.default_rng(RANDOM_SEED + replicate)
+    # config['raw_s'] = rng.normal(size=data['year_count'])
 
     # recapture probabilities 
     p = np.insert(np.zeros(MONTHS_PER_YEAR - 1), 0, config['p'])
