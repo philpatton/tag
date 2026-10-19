@@ -17,6 +17,7 @@ from tagfail.data_prep import numpyro_data
 from tagfail.sim_data import load_config, simulate
 from tagfail.models import tag_hmm
 from tagfail.mcmc import run_stage, MCMC_SETTINGS
+from tagfail.utils import first_nonzero
 
 RANDOM_SEED = 1871
 
@@ -40,6 +41,16 @@ def sim_numpyro(scenario, replicate=0):
     rng = np.random.default_rng(RANDOM_SEED + replicate)
     config['raw_s'] = rng.normal(size=data['year_count'])
 
+    # recapture probabilities 
+    p = np.insert(np.zeros(MONTHS_PER_YEAR - 1), 0, config['p'])
+    p = np.tile(p, data['year_count'])
+
+    # replace the additions with probabilities 
+    T = len(data['year'])
+    N = data['fox_count']
+    addition = np.broadcast_to(p, (N, T))
+    data['addition'] = addition.T
+
     # under SBC, simulate data from the prior
     if scenario == 'sbc':
         model = tag_hmm
@@ -60,17 +71,33 @@ def sim_numpyro(scenario, replicate=0):
     y = predictions["y"][0]
     x = predictions["x"][0]
 
-    # simulate collar replacement
-    addition = rng.binomial(1, config['p'], size=(y.shape))
+    # infer collar addition and replacement
+    # TODO: get rid of confusing transposes
+    addition = np.zeros_like(y.T)
+    first_detection = first_nonzero(y.T, axis=1)
+
+    for i in range(N):
+        addition[i, first_detection[i]] = 1
+    
+    add_indices = infer_additions(x.T)
+    addition[add_indices] = 1
 
     # replace the data and update with true values
     sim_data = deepcopy(data)
     sim_data['y'] = y
     sim_data['x'] = x
-    sim_data['addition'] = addition
+    sim_data['addition'] = addition.T
     sim_data.update(config)
 
     return sim_data
+
+def infer_additions(x):
+
+    mask = (x[:, :-1] == 2) & (x[:, 1:] == 1)
+    rows, cols = np.nonzero(mask)
+    cols = cols + 1   # index of the first 1 in each switch
+
+    return rows, cols
 
 def main(scenario, stage, start=None, end=None):
 
@@ -88,13 +115,12 @@ def main(scenario, stage, start=None, end=None):
         start = 0
         end = 100
 
-    cfg = load_config(scenario)
-
-    cfg['year_count'] = 16
-    cfg['effort_prob'] = 1
-    cfg['N'] = 256
-    cfg['T'] = 16 * MONTHS_PER_YEAR
-    cfg['stay_prob_month'] = 1
+    # cfg = load_config(scenario)
+    # cfg['year_count'] = 16
+    # cfg['effort_prob'] = 1
+    # cfg['N'] = 256
+    # cfg['T'] = 16 * MONTHS_PER_YEAR
+    # cfg['stay_prob_month'] = 1
 
     # iterate over the replicates
     for replicate in range(start, end):
@@ -104,8 +130,8 @@ def main(scenario, stage, start=None, end=None):
         os.makedirs(rep_dir, exist_ok=True)
 
         # simulate data 
-        # data = sim_numpyro(scenario, replicate)
-        data = simulate(cfg, seed=RANDOM_SEED + replicate)
+        data = sim_numpyro(scenario, replicate)
+        # data = simulate(cfg, seed=RANDOM_SEED + replicate)
 
         # save 
         data_path = f'{rep_dir}/data.pkl'
