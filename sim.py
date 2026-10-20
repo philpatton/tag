@@ -149,12 +149,12 @@ def main(scenario, stage, start=None, end=None):
         start = 0
         end = 100
 
-    cfg = load_config(scenario)
-    cfg['year_count'] = 16
-    cfg['effort_prob'] = 1
-    cfg['N'] = 256
-    cfg['T'] = 16 * MONTHS_PER_YEAR
-    cfg['stay_prob_month'] = 1
+    # cfg = load_config(scenario)
+    # cfg['year_count'] = 16
+    # cfg['effort_prob'] = 1
+    # cfg['N'] = 256
+    # cfg['T'] = 16 * MONTHS_PER_YEAR
+    # cfg['stay_prob_month'] = 1
 
     print(f'\nStarting first of {end - start} replicates...\n')
 
@@ -168,8 +168,8 @@ def main(scenario, stage, start=None, end=None):
         os.makedirs(rep_dir, exist_ok=True)
 
         # simulate data 
-        # data = sim_numpyro(scenario, replicate)
-        data = simulate(cfg, seed=RANDOM_SEED + replicate)
+        data = sim_numpyro(scenario, replicate)
+        # data = simulate(cfg, seed=RANDOM_SEED + replicate)
 
         # save 
         data_path = f'{rep_dir}/data.pkl'
