@@ -177,7 +177,18 @@ def main(scenario, stage, start=None, end=None):
             pickle.dump(data, f)
 
         # run mcmc and save
-        run_stage(stage, nuts_kernel, data, rep_dir, debug=False, **MCMC_SETTINGS)
+        samples = run_stage(stage, nuts_kernel, data, rep_dir, debug=False, 
+                            **MCMC_SETTINGS)
+
+        def print_par(par):
+            low, est, high = np.quantile(samples[par], [0.05, 0.5, 0.95])
+            true = data[par]
+            print(f'\t{par.ljust(11)}: {est:>5.2f} ({low:>5.2f}, {high:>5.2f}) [{true:>5.2f}]')
+
+        print('Sampling complete.')
+        print('\tparameter  :  est. (low  ,  high)  [truth]')
+        for p in ['mu_s', 'sigma_s', 'logit_rho', 'logit_gamma', 'logit_r']:
+            print_par(p)
 
     print(f'\nSimulation complete.\n')
 
