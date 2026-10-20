@@ -75,21 +75,13 @@ def sim_numpyro(scenario, replicate=0):
     y = predictions["y"][0]
     x = predictions["x"][0]
 
-    # infer collar addition and replacement
-    # TODO: get rid of confusing transposes
-    addition = np.zeros_like(y.T)
-    first_detection = first_nonzero(y.T, axis=1)
-
-    for i in range(N):
-        addition[i, first_detection[i]] = 1
-    
-    add_indices = infer_additions(x.T)
-    addition[add_indices] = 1
+    # replace the addition matrix
+    addition = get_additions(x, fox_count=N, time_count=T)
 
     if scenario == 'sbc':
         predictions['x'] = x
         predictions['y'] = y
-        predictions['addition'] = addition.T
+        predictions['addition'] = addition
         predictions['effort'] = data['effort']
         predictions['age'] = data['age']
         predictions['year'] = data['year']
@@ -101,16 +93,32 @@ def sim_numpyro(scenario, replicate=0):
     sim_data = deepcopy(data)
     sim_data['y'] = y
     sim_data['x'] = x
-    sim_data['addition'] = addition.T
+    sim_data['addition'] = addition
     sim_data.update(config)
 
     return sim_data
 
-def infer_additions(x):
+def get_additions(x, fox_count, time_count):
+
+    # flipping from zero to one represents an add
+    first_addition = first_nonzero(x, axis=0)
+
+    # put a one at every occasion with an add
+    addition = np.zeros((fox_count, time_count), int)
+    for i in range(fox_count):
+        addition[i, first_addition[i]] = 1
+
+    # get the indices for those who had their collar replaced
+    replacement_idx = infer_replacements(x.T)
+
+    addition[replacement_idx] = 1
+    return addition.T
+
+def infer_replacements(x):
 
     mask = (x[:, :-1] == 2) & (x[:, 1:] == 1)
     rows, cols = np.nonzero(mask)
-    cols = cols + 1   # index of the first 1 in each switch
+    cols = cols + 1  # index of the first 1 in each switch
 
     return rows, cols
 
