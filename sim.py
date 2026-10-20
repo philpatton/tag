@@ -7,6 +7,7 @@ from copy import deepcopy
 import argparse
 import pickle
 
+from jax import devices
 from jax import random
 from numpyro.handlers import substitute
 from numpyro.infer import NUTS, init_to_median, Predictive
@@ -101,6 +102,17 @@ def infer_additions(x):
 
 def main(scenario, stage, start=None, end=None):
 
+    print('=' * 60)
+    # lab_dict = {'sri': 'Santa Rosa', 'smi': 'San Miguel', 'sci': 'Santa Cruz'}
+    print('Simulation study:')
+    lab = 'Simulation based calibration' if scenario == 'sbc' else f'Scenario: {scenario}'
+    print(f'\t{lab}')
+    print('=' * 60)
+
+    print(f'Stage: {stage}')
+    for device in devices():
+        print(f"Device: {device.device_kind}")
+        
     # create the kernel 
     nuts_kernel = NUTS(tag_hmm, init_strategy=init_to_median)
 
@@ -122,8 +134,12 @@ def main(scenario, stage, start=None, end=None):
     # cfg['T'] = 16 * MONTHS_PER_YEAR
     # cfg['stay_prob_month'] = 1
 
+    print(f'\nStarting first of{end - start} replicates...\n')
+
     # iterate over the replicates
     for replicate in range(start, end):
+
+        print(f'\nReplicate" {replicate}\n')
 
         # make the directory for the replicate
         rep_dir =f'{scenario_dir}/rep-{str(replicate).zfill(3)}/'
@@ -140,6 +156,8 @@ def main(scenario, stage, start=None, end=None):
 
         # run mcmc and save
         run_stage(stage, nuts_kernel, data, rep_dir, debug=False, **MCMC_SETTINGS)
+
+    print(f'\nSimulation complete.\n')
 
 if __name__ == '__main__':
     
