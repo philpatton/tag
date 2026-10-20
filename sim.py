@@ -38,24 +38,24 @@ def sim_numpyro(scenario, replicate=0):
     # load in the true parameter values
     config = load_config(scenario)
 
-    # # simulate annual monthly survival probabilities 
-    rng = np.random.default_rng(RANDOM_SEED + replicate)
-    # config['raw_s'] = rng.normal(size=data['year_count'])
+    # # # simulate annual monthly survival probabilities 
+    # rng = np.random.default_rng(RANDOM_SEED + replicate)
+    # # config['raw_s'] = rng.normal(size=data['year_count'])
 
-    if scenario == 'sbc':
-        p = rng.beta(2, 2)
-    else:
-        p = config['p']
+    # if scenario == 'sbc':
+    #     p = rng.beta(2, 2)
+    # else:
+    #     p = config['p']
 
-    # recapture probabilities 
-    p = np.insert(np.zeros(MONTHS_PER_YEAR - 1), 0, p)
-    p = np.tile(p, data['year_count'])
+    # # recapture probabilities 
+    # p = np.insert(np.zeros(MONTHS_PER_YEAR - 1), 0, p)
+    # p = np.tile(p, data['year_count'])
 
-    # replace the additions with probabilities 
-    T = len(data['year'])
-    N = data['fox_count']
-    addition = np.broadcast_to(p, (N, T))
-    data['addition'] = addition.T
+    # # replace the additions with probabilities 
+    # T = len(data['year'])
+    # N = data['fox_count']
+    # addition = np.broadcast_to(p, (N, T))
+    # data['addition'] = addition.T
 
     # under SBC, simulate data from the prior
     if scenario == 'sbc':
@@ -76,12 +76,12 @@ def sim_numpyro(scenario, replicate=0):
     x = predictions["x"][0]
 
     # replace the addition matrix
-    addition = get_additions(x, fox_count=N, time_count=T)
+    # addition = get_additions(x, fox_count=N, time_count=T)
 
     if scenario == 'sbc':
         predictions['x'] = x
         predictions['y'] = y
-        predictions['addition'] = addition
+        predictions['addition'] = data['addition']
         predictions['effort'] = data['effort']
         predictions['age'] = data['age']
         predictions['year'] = data['year']
@@ -93,7 +93,7 @@ def sim_numpyro(scenario, replicate=0):
     sim_data = deepcopy(data)
     sim_data['y'] = y
     sim_data['x'] = x
-    sim_data['addition'] = addition
+    # sim_data['addition'] = data[]
     sim_data.update(config)
 
     return sim_data
