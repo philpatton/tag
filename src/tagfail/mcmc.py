@@ -79,7 +79,7 @@ def fit(island, stage, debug):
         return None
 
     # set the number of chains depending on the stage
-    chain_dict = {'0': 4, '1': 2, '2': 2}
+    chain_dict = {'0': 4, '1': 2, '2': 2, '3': 3}
     MCMC_SETTINGS['num_chains'] = chain_dict[stage]
          
     # split RNG key so the two runs are independent
