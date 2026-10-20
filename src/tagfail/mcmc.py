@@ -102,7 +102,7 @@ def run_stage(stage, kernel, data, outdir, debug, **kwargs):
     stage1_path = f'{outdir}/chains_01.nc'
     stage2_path = f'{outdir}/chains_23.nc'
 
-    path_dict = {'0': stage0_path, '1': stage1_path, '2': stage2_path}
+    path_dict = {'0': stage0_path, '1': stage1_path, '2': stage2_path, '3': stage0_path}
     path = path_dict[stage]
     
     mcmc = MCMC(kernel, num_warmup=kwargs['num_warmup'], 
