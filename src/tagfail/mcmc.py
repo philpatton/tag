@@ -135,7 +135,7 @@ def run_stage(stage, kernel, data, outdir, debug, **kwargs):
     if os.path.exists(other_path):
         merge(outdir)
 
-    return None
+    return samples
 
 def run_warmup(kernel, data, outdir, num_warmup):
 
