@@ -83,6 +83,10 @@ def sim_numpyro(scenario, replicate=0):
     add_indices = infer_additions(x.T)
     addition[add_indices] = 1
 
+    if scenario == 'sbc':
+        predictions['addition'] = addition.T
+        return predictions
+
     # replace the data and update with true values
     sim_data = deepcopy(data)
     sim_data['y'] = y
