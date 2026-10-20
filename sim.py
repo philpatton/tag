@@ -48,7 +48,7 @@ def sim_numpyro(scenario, replicate=0):
         p = config['p']
 
     # recapture probabilities 
-    p = np.insert(np.zeros(MONTHS_PER_YEAR - 1), 0, config['p'])
+    p = np.insert(np.zeros(MONTHS_PER_YEAR - 1), 0, p)
     p = np.tile(p, data['year_count'])
 
     # replace the additions with probabilities 
