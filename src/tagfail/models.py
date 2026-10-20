@@ -128,10 +128,10 @@ def build_tpm(addition_t, gamma, s_t, r):
     one = jnp.ones(batch)
 
     rows = [
-        jnp.stack([1 - a,    a,      zero,            zero,            zero], -1), # from pre-tag
-        jnp.stack([ zero,  s*g, s*(1 - g),       (1 - s)*g, (1 - s)*(1 - g)], -1), # from alive, working tag
-        jnp.stack([ zero,  a*s, (1 - a)*s,            zero,           1 - s], -1), # from  alive, tag failed
-        jnp.stack([ zero, zero,      zero,               r,           1 - r], -1), # from dead, working tag
-        jnp.stack([ zero, zero,      zero,            zero,             one], -1), # from dead, broken tag
+        jnp.stack([1 - a,    a,      zero,            zero,      zero], -1), # from pre-tag
+        jnp.stack([ zero,  s*g, (1 - s)*g, (1 - s)*(1 - g), s*(1 - g)], -1), # from alive, working tag
+        jnp.stack([ zero, zero,     1 - r,               r,      zero], -1), # from dead, working tag
+        jnp.stack([ zero, zero,      zero,             one,      zero], -1), # from dead, broken tag
+        jnp.stack([ zero,  a*s,      zero,           1 - s, (1 - a)*s], -1), # from  alive, tag failed
     ]
     return jnp.stack(rows, axis=-2)
