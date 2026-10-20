@@ -63,10 +63,8 @@ def sim_numpyro(scenario, replicate=0):
     # simulate the observed data and true states
     key = random.PRNGKey(RANDOM_SEED + replicate)
     predictions = Predictive(
-        model=model,
-        num_samples=1,
-        return_sites=["y", "x"]
-    )(key, data, predict=True, )
+        model=model, num_samples=1
+    )(key, data, predict=True)
     
     # extract the data and predicted states
     y = predictions["y"][0]
@@ -84,7 +82,14 @@ def sim_numpyro(scenario, replicate=0):
     addition[add_indices] = 1
 
     if scenario == 'sbc':
+        predictions['x'] = x
+        predictions['y'] = y
         predictions['addition'] = addition.T
+        predictions['effort'] = data['effort']
+        predictions['age'] = data['age']
+        predictions['year'] = data['year']
+        predictions['year_count'] = data['year_count']
+        predictions['fox_count'] = data['fox_count']
         return predictions
 
     # replace the data and update with true values
