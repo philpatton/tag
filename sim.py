@@ -39,8 +39,13 @@ def sim_numpyro(scenario, replicate=0):
     config = load_config(scenario)
 
     # # simulate annual monthly survival probabilities 
-    # rng = np.random.default_rng(RANDOM_SEED + replicate)
+    rng = np.random.default_rng(RANDOM_SEED + replicate)
     # config['raw_s'] = rng.normal(size=data['year_count'])
+
+    if scenario == 'sbc':
+        p = rng.beta(2, 2)
+    else:
+        p = config['p']
 
     # recapture probabilities 
     p = np.insert(np.zeros(MONTHS_PER_YEAR - 1), 0, config['p'])
