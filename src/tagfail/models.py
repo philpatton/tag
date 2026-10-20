@@ -88,9 +88,12 @@ def tag_hmm(data, predict=False, tag_model='exponential'):
         with fox_plate:
 
             # probability of transitioning depends on the previous state
-            eps = 1e-6
             mu_x_current = Vindex(tpm)[..., x_previous, :]
+
+            # manually clamp probabilities
+            eps = 1e-6
             mu_x_current = (mu_x_current + eps) / (1 + eps * mu_x_current.shape[-1])
+
             x_current = numpyro.sample(
                 "x",
                 dist.Categorical(probs=mu_x_current),
