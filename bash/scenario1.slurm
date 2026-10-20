@@ -7,7 +7,7 @@
 #SBATCH --cpus-per-task=4
 #SBATCH --mem=64G
 
-#SBATCH --gres=gpu:NV-RTX-A4000:4
+#SBATCH --gres=gpu:NV-V100-SXM2:2
 ##SBATCH --gres=gpu:4
 
 #SBATCH --error=logs/scenario1-%A.err
