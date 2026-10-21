@@ -100,7 +100,7 @@ def sim_numpyro(scenario, replicate=0):
     sim_data['y'] = y
     sim_data['x'] = x
     # sim_data['addition'] = data[]
-    # sim_data.update(config)
+    sim_data.update(config)
 
     return sim_data
 
