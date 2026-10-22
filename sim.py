@@ -64,7 +64,7 @@ def main(scenario, stage, start=None, end=None):
         print(f'\nReplicate: {replicate}\n')
 
         # make the directory for the replicate
-        rep_dir =f'{scenario_dir}/rep-{str(replicate).zfill(3)}/'
+        rep_dir =f'{scenario_dir}/rep-{str(replicate).zfill(4)}/'
         os.makedirs(rep_dir, exist_ok=True)
 
         # simulate data 
