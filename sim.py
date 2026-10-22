@@ -122,6 +122,7 @@ def default_dict():
         'sigma_s': 0.48,        # year-to-year variation in monthly survival
         # 'logit_theta':  2.0,  # probability of hearing a dead signal
         # 'stay_prob': 0.9,     # annual probability of staying 
+        'p': 0.4                # probability of recapture 
     }
 
     return d
@@ -182,7 +183,6 @@ def simulate_fixed_data(config, rep):
     config = deepcopy(config)
 
     # set the settings for the fixed data simulation
-    config['p'] = 0.4
     config['year_count'] = 16 
     config['super_size'] = 500
     config['T'] = config['year_count'] * MONTHS_PER_YEAR
