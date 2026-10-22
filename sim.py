@@ -22,15 +22,13 @@ from tagfail.mcmc import run_stage, MCMC_SETTINGS
 from tagfail.utils import first_nonzero
 
 RANDOM_SEED = 1871
-
 MONTHS_PER_YEAR = 12
 
 MCMC_SETTINGS = {
-    'num_warmup': 3,
-    'num_samples': 3,
+    'num_warmup': 500,
+    'num_samples': 1000,
     'batch_size': 1000,
 }
-
 
 def main(scenario, stage, start=None, end=None):
 
@@ -127,10 +125,28 @@ def default_dict():
 
     return d
 
+def load_config_sbc(replicate=0):
+
+    rng = np.random.default_rng(RANDOM_SEED + replicate)
+
+    config = dict(
+        logit_gamma = rng.normal(2, 1),
+        logit_rho = rng.normal(2, 1),
+        logit_r = rng.normal(0, 2),
+        mu_s = rng.normal(2, 1),
+        sigma_s = np.abs(rng.normal(0, 1)),
+        p = rng.beta(2, 2)
+    )
+
+    return config
+
 def sim_numpyro(scenario, replicate=0):
 
     # fix the parameters in the model to the true values
-    config = load_config(scenario)
+    if scenario == 'sbc':
+        config = load_config_sbc(replicate)
+    else:
+        config = load_config(scenario)
     fixed_model = substitute(tag_hmm, data=config)
 
     # simulate the fixed data for Predictive based on the config
