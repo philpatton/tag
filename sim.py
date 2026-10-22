@@ -93,6 +93,39 @@ def main(scenario, stage, start=None, end=None):
 
     print(f'\nSimulation complete.\n')
 
+def load_config(scenario):
+
+    defaults = default_dict()
+    config = deepcopy(defaults)
+
+    # high_capture_prob = 0.4
+    # low_capture_prob = 0.1
+
+    # # default to a high capture prob
+    # config['p'] = high_capture_prob
+
+    # # low p
+    # if scenario == 2:
+    #     config['p'] = low_capture_prob
+
+    return config
+
+def default_dict():
+
+    d = { 
+
+        # probabilities and parameters 
+        'logit_gamma': 3.4,     # monthly tag survival rate
+        'logit_rho': 2.8,       # probability of hearing an alive signal
+        'logit_r': -0.58,       # probability of recovering a tag 
+        'mu_s': 4.6,            # average monthly survival 
+        'sigma_s': 0.48,        # year-to-year variation in monthly survival
+        # 'logit_theta':  2.0,  # probability of hearing a dead signal
+        # 'stay_prob': 0.9,     # annual probability of staying 
+    }
+
+    return d
+
 def sim_numpyro(scenario, replicate=0):
 
     # fix the parameters in the model to the true values
@@ -186,7 +219,6 @@ def simulate_fixed_data(config, rep):
     )
 
     return data
-
 
 def sim_captures(cfg, rep):
     """Simulate captures according to a Jolly-Seber model."""
