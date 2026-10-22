@@ -26,7 +26,7 @@ def tag_hmm(data, predict=False, tag_model='exponential'):
     fox_plate = numpyro.plate('fox', fox_count)
 
     # hyper priors for survival
-    mu_s = numpyro.sample('mu_s', dist.Normal(0, 2))
+    mu_s = numpyro.sample('mu_s', dist.Normal(2, 1))
     sigma_s = numpyro.sample('sigma_s', dist.HalfNormal(1))
 
     # monthly survival for each year 
@@ -38,7 +38,7 @@ def tag_hmm(data, predict=False, tag_model='exponential'):
     s = numpyro.deterministic('s', s_month ** 12)
 
     # probability of hearing live transmission
-    logit_rho = numpyro.sample('logit_rho', dist.Normal(0, 2))
+    logit_rho = numpyro.sample('logit_rho', dist.Normal(2, 1))
     rho = numpyro.deterministic('rho', expit(logit_rho))
 
     # probability of hearing dead transmission
@@ -56,7 +56,7 @@ def tag_hmm(data, predict=False, tag_model='exponential'):
         b = numpyro.deterministic('b', jnp.exp(log_b))
 
     elif tag_model == 'exponential':
-        logit_gamma = numpyro.sample('logit_gamma', dist.Normal(0, 2))
+        logit_gamma = numpyro.sample('logit_gamma', dist.Normal(2, 1))
         gamma = numpyro.deterministic('gamma', expit(logit_gamma))
         tag_lifespan = numpyro.deterministic('tag_lifespan', 1 / (12 * (1 - gamma)))
 
