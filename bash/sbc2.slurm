@@ -1,6 +1,6 @@
 #!/bin/bash
 
-#SBATCH --job-name=sbc2
+#SBATCH --job-name=sbc-fixed
 #SBATCH --partition=gpu
 #SBATCH --time=48:00:00
 
@@ -10,8 +10,8 @@
 #SBATCH --gres=gpu:NV-V100-SXM2:4
 ##SBATCH --gres=gpu:4
 
-#SBATCH --error=logs/sbc2-%A.err
-#SBATCH --output=logs/sbc2-%A.log
+#SBATCH --error=logs/sbc-fixed-%A.err
+#SBATCH --output=logs/sbc-fixed-%A.log
 
 ## Useful for remote notification
 #SBATCH --mail-type=BEGIN,END,FAIL,REQUEUE,TIME_LIMIT_80
@@ -21,4 +21,4 @@ echo This is job $SLURM_JOB_ID running on $HOSTNAME
 
 source activate tag
 
-python sim.py sbc -s 0 --start 200 --end 400
+python sim.py sbc_fixed -s 0 --start 0 --end 400
