@@ -135,7 +135,7 @@ def load_config_sbc(replicate=0):
         logit_r = rng.normal(0, 2),
         mu_s = rng.normal(3, 1),
         sigma_s = rng.lognormal(-0.5, 0.5),
-        p = rng.beta(2, 2)
+        p = 0.4
     )
 
     return config
