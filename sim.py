@@ -49,7 +49,7 @@ def main(scenario, stage, start=None, end=None):
     scenario_dir = f'out_sim/scenario-{scenario}'
 
     # number of chains
-    chain_dict = {'0': 4, '1': 2, '2': 2}
+    chain_dict = {'0': 4, '1': 2, '2': 2, '3': 3}
     MCMC_SETTINGS['num_chains'] = chain_dict[stage]
 
     if start is None:
@@ -385,7 +385,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description='Run MCMC for simulated data')
     parser.add_argument('scenario',
                         help='Which scenario are we running?') 
-    parser.add_argument("--stage", '-s', type=str, required=True, choices=['w', '1', '2', '0'], 
+    parser.add_argument("--stage", '-s', type=str, required=True, choices=['w', '1', '2', '3', '0'], 
                         help='Stage w runs just the warmup.')    
     parser.add_argument('--start', type=int)
     parser.add_argument('--end', type=int)
