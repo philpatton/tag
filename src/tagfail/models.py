@@ -26,7 +26,7 @@ def tag_hmm(data, predict=False, tag_model='exponential'):
     fox_plate = numpyro.plate('fox', fox_count)
 
     # hyper priors for survival
-    mu_s = numpyro.sample('mu_s', dist.Normal(2, 1))
+    mu_s = numpyro.sample('mu_s', dist.Normal(3, 1))
     sigma_s = numpyro.sample('sigma_s', dist.LogNormal(-0.5, 0.5))
 
     # monthly survival for each year 
