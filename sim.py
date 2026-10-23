@@ -85,9 +85,9 @@ def main(scenario, stage, start=None, end=None):
             print(f'\t{par.ljust(11)}: {est:>5.2f} ({low:>5.2f}, {high:>5.2f}) [{true:>5.2f}]')
 
         print('Sampling complete.')
-        print('\tparameter  :  est. (low  ,  high)  [truth]')
-        for p in ['mu_s', 'sigma_s', 'logit_rho', 'logit_gamma', 'logit_r']:
-            print_par(p)
+        # print('\tparameter  :  est. (low  ,  high)  [truth]')
+        # for p in ['mu_s', 'sigma_s', 'logit_rho', 'logit_gamma', 'logit_r']:
+        #     print_par(p)
 
     print(f'\nSimulation complete.\n')
 

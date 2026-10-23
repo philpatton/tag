@@ -121,21 +121,22 @@ def run_stage(stage, kernel, data, outdir, debug, **kwargs):
     print(f"\nTotal divergent transitions: {divergence_count}")
 
     # try to derive quantities 
-    samples = mcmc.get_samples()
-    quantities = derive_quantities(current_model_pred, samples, data, kwargs['batch_size'],)
+    # samples = mcmc.get_samples()
+    # quantities = derive_quantities(current_model_pred, samples, data, kwargs['batch_size'],)
+    quantities = None
 
-    # save the output
-    trace = az.from_numpyro(mcmc, posterior_predictive=quantities, log_likelihood=False)
-    trace.to_netcdf(path)
+    # # save the output
+    # trace = az.from_numpyro(mcmc, posterior_predictive=quantities, log_likelihood=False)
+    # trace.to_netcdf(path)
 
     # # report ppc for the log
     # _ = ppc(data, quantities)
 
-    other_path = stage2_path if stage == '1' else stage1_path
-    if os.path.exists(other_path):
-        merge(outdir)
+    # other_path = stage2_path if stage == '1' else stage1_path
+    # if os.path.exists(other_path):
+    #     merge(outdir)
 
-    return samples
+    return None
 
 def run_warmup(kernel, data, outdir, num_warmup):
 
