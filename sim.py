@@ -23,6 +23,7 @@ from tagfail.utils import first_nonzero
 
 RANDOM_SEED = 1871
 MONTHS_PER_YEAR = 12
+SBC = True
 
 MCMC_SETTINGS = {
     'num_warmup': 500,
@@ -34,7 +35,7 @@ def main(scenario, stage, start=None, end=None):
 
     print('=' * 60)
     print('Simulation study:')
-    lab = 'Simulation based calibration' if scenario == 'sbc' else f'Scenario: {scenario}'
+    lab = 'Simulation based calibration' if SBC else f'Scenario: {scenario}'
     print(f'\t{lab}')
     print('=' * 60)
 
@@ -143,7 +144,7 @@ def load_config_sbc(replicate=0):
 def sim_numpyro(scenario, replicate=0):
 
     # fix the parameters in the model to the true values
-    if scenario == 'sbc':
+    if SBC:
         config = load_config_sbc(replicate)
     else:
         config = load_config(scenario)
