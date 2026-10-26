@@ -38,7 +38,7 @@ def tag_hmm(data, predict=False, tag_model='exponential'):
     s = numpyro.deterministic('s', s_month ** 12)
 
     # probability of hearing live transmission
-    logit_rho = numpyro.sample('logit_rho', dist.Normal(2, 1))
+    logit_rho = numpyro.sample('logit_rho', dist.Normal(1, 1))
     rho = numpyro.deterministic('rho', expit(logit_rho))
 
     # probability of hearing dead transmission
@@ -46,7 +46,7 @@ def tag_hmm(data, predict=False, tag_model='exponential'):
     theta = numpyro.deterministic('theta', expit(logit_theta))
 
     # probability of tag going silent
-    logit_r = numpyro.sample('logit_r', dist.Normal(0, 2))
+    logit_r = numpyro.sample('logit_r', dist.Normal(0, 1.5))
     r = numpyro.deterministic('r', expit(logit_r))
 
     if tag_model == 'gompertz':
@@ -56,7 +56,7 @@ def tag_hmm(data, predict=False, tag_model='exponential'):
         b = numpyro.deterministic('b', jnp.exp(log_b))
 
     elif tag_model == 'exponential':
-        logit_gamma = numpyro.sample('logit_gamma', dist.Normal(2, 1))
+        logit_gamma = numpyro.sample('logit_gamma', dist.Normal(3, 1))
         gamma = numpyro.deterministic('gamma', expit(logit_gamma))
         tag_lifespan = numpyro.deterministic('tag_lifespan', 1 / (12 * (1 - gamma)))
 
