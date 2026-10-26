@@ -1,11 +1,8 @@
 
-# multiple processes on the same GPU
-import os
-os.environ["NCCL_MULTI_RANK_GPU_ENABLE"] = "1"
-
 from copy import deepcopy
 import argparse
 import pickle
+import os
 
 from jax import devices
 from jax import random
@@ -31,7 +28,7 @@ MCMC_SETTINGS = {
     'batch_size': 1000,
 }
 
-def main(scenario, stage, start=None, end=None):
+def main(scenario, stage, start=None, reps=None):
 
     print('=' * 60)
     print('Simulation study:')
@@ -55,15 +52,15 @@ def main(scenario, stage, start=None, end=None):
 
     if start is None:
         start = 0
-        end = 100
+        reps = 2
 
-    print(f'\nStarting first of {end - start} replicates...\n')
+    print(f'\nStarting first of {reps} replicates...\n')
 
-    absurd_upper_bound = 2000
-    i = 0
+    upper_bound = start + reps * 2
+    rep = 0
 
     # iterate over the replicates
-    for trial in range(absurd_upper_bound):
+    for trial in range(start, upper_bound):
 
         print(f'\nTrial: {trial}\n')
  
@@ -83,7 +80,7 @@ def main(scenario, stage, start=None, end=None):
 
         else:
             # rep
-            rep_dir =f'{scenario_dir}/rep-{str(i).zfill(4)}/'
+            rep_dir =f'{scenario_dir}/rep-{str(rep).zfill(4)}/'
             os.makedirs(rep_dir, exist_ok=True)
 
             # save 
@@ -94,7 +91,10 @@ def main(scenario, stage, start=None, end=None):
             trace_path = f'{rep_dir}/trace.nc'
             trace.to_netcdf(trace_path)    
 
-            i += 1
+            rep += 1
+
+        if rep == reps:
+            break
 
         print('Sampling complete.')
 
@@ -397,7 +397,7 @@ if __name__ == '__main__':
     parser.add_argument("--stage", '-s', type=str, required=True, choices=['w', '1', '2', '3', '0'], 
                         help='Stage w runs just the warmup.')    
     parser.add_argument('--start', type=int)
-    parser.add_argument('--end', type=int)
+    parser.add_argument('--reps', type=int)
     args = parser.parse_args()
 
-    main(args.scenario, args.stage, args.start, args.end)
+    main(args.scenario, args.stage, args.start, args.reps)
