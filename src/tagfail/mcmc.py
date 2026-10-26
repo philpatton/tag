@@ -92,18 +92,18 @@ def fit(island, stage, debug):
 
     return None
 
-def run_stage(stage, kernel, data, outdir, debug, **kwargs):
+def run_stage(stage, kernel, data, debug, **kwargs):
 
     if debug:
         kwargs['num_warmup'] = 4
         kwargs['num_samples'] = 3
 
-    stage0_path = f'{outdir}/trace.nc'
-    stage1_path = f'{outdir}/chains_01.nc'
-    stage2_path = f'{outdir}/chains_23.nc'
+    # stage0_path = f'{outdir}/trace.nc'
+    # stage1_path = f'{outdir}/chains_01.nc'
+    # stage2_path = f'{outdir}/chains_23.nc'
 
-    path_dict = {'0': stage0_path, '1': stage1_path, '2': stage2_path, '3': stage0_path}
-    path = path_dict[stage]
+    # path_dict = {'0': stage0_path, '1': stage1_path, '2': stage2_path, '3': stage0_path}
+    # path = path_dict[stage]
     
     mcmc = MCMC(kernel, num_warmup=kwargs['num_warmup'], 
                 num_samples=kwargs['num_samples'], num_chains=kwargs['num_chains'])
@@ -113,17 +113,17 @@ def run_stage(stage, kernel, data, outdir, debug, **kwargs):
 
     # immediately save in case of memory failure later
     trace = az.from_numpyro(mcmc, log_likelihood=False)
-    trace.to_netcdf(path)    
+    # trace.to_netcdf(path)    
 
     # total number of divergences across all chains
-    divergence_count = trace.sample_stats.diverging.values.sum()
+    # divergence_count = trace.sample_stats.diverging.values.sum()
 
-    print(f"\nTotal divergent transitions: {divergence_count}")
+    # print(f"\nTotal divergent transitions: {divergence_count}")
 
     # try to derive quantities 
     # samples = mcmc.get_samples()
     # quantities = derive_quantities(current_model_pred, samples, data, kwargs['batch_size'],)
-    quantities = None
+    # quantities = None
 
     # # save the output
     # trace = az.from_numpyro(mcmc, posterior_predictive=quantities, log_likelihood=False)
@@ -136,7 +136,7 @@ def run_stage(stage, kernel, data, outdir, debug, **kwargs):
     # if os.path.exists(other_path):
     #     merge(outdir)
 
-    return None
+    return trace
 
 def run_warmup(kernel, data, outdir, num_warmup):
 

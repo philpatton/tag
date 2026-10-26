@@ -59,36 +59,44 @@ def main(scenario, stage, start=None, end=None):
 
     print(f'\nStarting first of {end - start} replicates...\n')
 
+    absurd_upper_bound = 2000
+    i = 0
+
     # iterate over the replicates
-    for replicate in range(start, end):
+    for trial in range(absurd_upper_bound):
 
-        print(f'\nReplicate: {replicate}\n')
-
-        # make the directory for the replicate
-        rep_dir =f'{scenario_dir}/rep-{str(replicate).zfill(4)}/'
-        os.makedirs(rep_dir, exist_ok=True)
-
+        print(f'\nTrial: {trial}\n')
+ 
         # simulate data 
-        data = sim_numpyro(scenario, replicate)
-
-        # save 
-        data_path = f'{rep_dir}/data.pkl'
-        with open(data_path, 'wb') as f:
-            pickle.dump(data, f)
+        data = sim_numpyro(scenario, trial)
 
         # run mcmc and save
-        samples = run_stage(stage, nuts_kernel, data, rep_dir, debug=False, 
-                            **MCMC_SETTINGS)
+        trace = run_stage(stage, nuts_kernel, data, debug=False, 
+                          **MCMC_SETTINGS)
 
-        def print_par(par):
-            low, est, high = np.quantile(samples[par], [0.05, 0.5, 0.95])
-            true = data[par]
-            print(f'\t{par.ljust(11)}: {est:>5.2f} ({low:>5.2f}, {high:>5.2f}) [{true:>5.2f}]')
+        divergence_count = trace.sample_stats.diverging.values.sum()
+        print(f"\nTotal divergent transitions: {divergence_count}")
+
+        if divergence_count > 0:
+            print(f'Trial had divergences, discarding.')
+            continue
+
+        else:
+            # rep
+            rep_dir =f'{scenario_dir}/rep-{str(i).zfill(4)}/'
+            os.makedirs(rep_dir, exist_ok=True)
+
+            # save 
+            data_path = f'{rep_dir}/data.pkl'
+            with open(data_path, 'wb') as f:
+                pickle.dump(data, f)
+
+            trace_path = f'{rep_dir}/trace.nc'
+            trace.to_netcdf(trace_path)    
+
+            i += 1
 
         print('Sampling complete.')
-        # print('\tparameter  :  est. (low  ,  high)  [truth]')
-        # for p in ['mu_s', 'sigma_s', 'logit_rho', 'logit_gamma', 'logit_r']:
-        #     print_par(p)
 
     print(f'\nSimulation complete.\n')
 
@@ -132,7 +140,7 @@ def load_config_sbc(replicate=0):
 
     config = dict(
         logit_gamma = rng.normal(2, 1),
-        logit_rho = rng.normal(2, 1),
+        logit_rho = rng.normal(0, 2),
         logit_r = rng.normal(0, 2),
         mu_s = rng.normal(3, 1),
         sigma_s = rng.lognormal(-0.5, 0.5),
