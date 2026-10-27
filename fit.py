@@ -3,11 +3,78 @@ import numpyro
 numpyro.set_host_device_count(4)
 
 import argparse
+import os
+import pickle
 
-from tagfail.mcmc import fit
+from numpyro.infer import NUTS, init_to_median
+import jax
+
+from tagfail.data_prep import numpyro_data
+from tagfail.mcmc import run_stage, run_warmup
+from tagfail.models import tag_hmm
+
+RUN_NAME = 'BINOMIAL'
+
+MCMC_SETTINGS = {
+    'num_warmup': 500,
+    'num_samples': 1000,
+    'batch_size': 1000,
+}
+
+WARMUP_STAGE_SAMPLES = 120
 
 def main(island, stage, debug):
-    fit(island, stage, debug)
+
+    print('=' * 60)
+    lab_dict = {'sri': 'Santa Rosa', 'smi': 'San Miguel', 'sci': 'Santa Cruz'}
+    print(f'Estimating parameters for {lab_dict[island]}')
+    print('=' * 60)
+
+    # name this run 
+    d_flag = '_d_' if debug else ''
+    run = f'{d_flag}{island.upper()}_{RUN_NAME}'
+
+    print(f'Run: {run}')
+    print(f'Stage: {stage}')
+
+    for device in jax.devices():
+        print(f"Device: {device.device_kind}")
+    
+    # create the output dir
+    output_dir = f'out_mcmc/{run}'
+    os.makedirs(output_dir, exist_ok=True)
+
+    # load in the data 
+    data_dict = numpyro_data(island=island.upper())
+
+    # save the data dictionary
+    data_dict_path = f'{output_dir}/data.pkl'
+    with open(data_dict_path, 'wb') as f:
+        pickle.dump(data_dict, f)
+
+    # init_to_median seems to be the most effective and sensible
+    nuts_kernel = NUTS(tag_hmm, init_strategy=init_to_median)
+
+    # just run a few warmup samples and save. helpful for adjusting hyper params 
+    if stage == 'w':
+        run_warmup(nuts_kernel, data_dict, output_dir, 
+                   num_warmup=WARMUP_STAGE_SAMPLES)
+        return None
+
+    # set the number of chains depending on the stage
+    chain_dict = {'0': 4, '1': 2, '2': 2, '3': 3}
+    MCMC_SETTINGS['num_chains'] = chain_dict[stage]
+         
+    # split RNG key so the two runs are independent
+    print('\nSampling the posterior...\n')
+
+    trace = run_stage(stage=stage, kernel=nuts_kernel, data=data_dict, 
+                      outdir=output_dir, debug=debug, **MCMC_SETTINGS)
+
+    trace.to_netcdf(f'{output_dir}/trace.nc')
+
+    print('Done!')
+
     return None
 
 if __name__ == '__main__':
