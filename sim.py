@@ -143,7 +143,7 @@ def load_config_sbc(replicate=0):
         logit_rho = rng.normal(0, 1.5),
         logit_r = rng.normal(0, 1.5),
         mu_s = rng.normal(0, 1.5),
-        sigma_s = rng.lognormal(-1/2, 3/4),
+        sigma_s = rng.gamma(2, 0.5),
         p = 0.4
     )
 
