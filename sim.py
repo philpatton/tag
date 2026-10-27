@@ -80,15 +80,15 @@ def main(scenario, stage, start=None, reps=None):
 
         else:
             # rep
-            rep_dir =f'{scenario_dir}/rep-{str(rep).zfill(4)}/'
-            os.makedirs(rep_dir, exist_ok=True)
+            trial_dir =f'{scenario_dir}/rep-{str(trial).zfill(4)}/'
+            os.makedirs(trial_dir, exist_ok=True)
 
             # save 
-            data_path = f'{rep_dir}/data.pkl'
+            data_path = f'{trial_dir}/data.pkl'
             with open(data_path, 'wb') as f:
                 pickle.dump(data, f)
 
-            trace_path = f'{rep_dir}/trace.nc'
+            trace_path = f'{trial_dir}/trace.nc'
             trace.to_netcdf(trace_path)    
 
             rep += 1
