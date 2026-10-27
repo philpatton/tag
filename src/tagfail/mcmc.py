@@ -75,7 +75,8 @@ def fit(island, stage, debug):
 
     # just run a few warmup samples and save. helpful for adjusting hyper params 
     if stage == 'w':
-        run_warmup(nuts_kernel, data_dict, output_dir, num_warmup=WARMUP_STAGE_SAMPLES)
+        run_warmup(nuts_kernel, data_dict, output_dir, 
+                   num_warmup=WARMUP_STAGE_SAMPLES)
         return None
 
     # set the number of chains depending on the stage
@@ -85,8 +86,10 @@ def fit(island, stage, debug):
     # split RNG key so the two runs are independent
     print('\nSampling the posterior...\n')
 
-    run_stage(stage=stage, kernel=nuts_kernel, data=data_dict, outdir=output_dir, 
-              debug=debug, **MCMC_SETTINGS)
+    trace = run_stage(stage=stage, kernel=nuts_kernel, data=data_dict, 
+                      outdir=output_dir, debug=debug, **MCMC_SETTINGS)
+
+    trace.to_netcdf(f'{output_dir}/trace.nc')
 
     print('Done!')
 
