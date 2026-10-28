@@ -139,10 +139,10 @@ def load_config_sbc(replicate=0):
     rng = np.random.default_rng(RANDOM_SEED + replicate)
 
     config = dict(
-        logit_gamma = rng.normal(0, 1.5),
-        logit_rho = rng.normal(0, 1.5),
+        logit_gamma = rng.normal(2, 1.5),
+        logit_rho = rng.normal(2, 1.5),
         logit_r = rng.normal(0, 1.5),
-        mu_s = rng.normal(0, 1.5),
+        mu_s = rng.normal(2, 1.5),
         sigma_s = np.abs(rng.normal(0, 1)),
         p = 0.4
     )
