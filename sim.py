@@ -156,6 +156,7 @@ def sim_numpyro(scenario, replicate=0):
         config = load_config_sbc(replicate)
     else:
         config = load_config(scenario)
+        
     fixed_model = substitute(tag_hmm, data=config)
 
     # simulate the fixed data for Predictive based on the config
@@ -281,54 +282,49 @@ def sim_js(cfg, rep=0):
     initial_pi = cfg['initial_pi']
     year_count = cfg['year_count']
 
-    # increment T to get a dummy occasion
-    # T = T + 1
-    interval_count = T - 1
-
     # set up the random number generator
     rng = np.random.default_rng(seed)
 
     # simulate entry into the population
-    pi_rest = (1 - initial_pi) / interval_count
-    pi = np.concatenate([[initial_pi], np.full(interval_count, pi_rest)])
+    pi_rest = (1 - initial_pi) / (T - 1)
+    pi = np.concatenate([[initial_pi], np.full(T - 1, pi_rest)])
 
     # which occasion did the animal enter in?
     entry_matrix = rng.multinomial(n=1, pvals=pi, size=N)
-    entry_occasion = entry_matrix.nonzero()[1]
 
-    # zero if the animal has not yet entered and one after it enters
-    entry_trajectory = np.maximum.accumulate(entry_matrix, axis=1)
-
-    # simulate monthly survival probability
+    # simulate monthly survival probability for each year
     raw_s = rng.normal(size=year_count)
     s_month = expit(mu_s + sigma_s*raw_s)
 
-    # align it with the interval 
-    interval_idx = np.repeat(range(year_count), MONTHS_PER_YEAR)[1:]
+    # allocated to each year's estimate to the month 
+    interval_idx = np.repeat(range(year_count), MONTHS_PER_YEAR)
     phi = s_month[interval_idx]
 
-    # flip coins for survival between occasions
-    survival_draws = rng.binomial(
-        1, phi, (N, interval_count)
-    )
+    possible_states = ['yet to enter', 'alive', 'dead']
+    state_count = len(possible_states)
 
-    # add column such that survival between t and t+1 implies alive at t+1
-    survival_draws = np.column_stack([np.ones(N), survival_draws])
+    # start everyone in not yet entered
+    z = np.zeros((N, T + 1), int)
 
-    # ensure that the animal survives until it enters
-    is_yet_to_enter = np.arange(T) <= entry_occasion[:, None]
-    survival_draws[is_yet_to_enter] = 1
+    for i in range(N):
+        for t in range(T):
 
-    # once the survival_draws flips to zero the remaining row stays 0
-    survival_trajectory = np.cumprod(survival_draws, axis=1)
+            tpm = np.array([
+                [1 - entry_matrix[i, t], entry_matrix[i, t],          0],
+                [                     0,             phi[t], 1 - phi[t]],
+                [                     0,                  0,          1]
+            ])
 
-    # animal has entered AND is still alive
-    z = entry_trajectory * survival_trajectory
+            tp = tpm[z[i, t]]
+            z[i, t + 1] = rng.choice(range(state_count), p=tp)
 
-    # save the raw_s
-    # cfg['raw_s'] = raw_s
+    # drop the dummy occasion
+    z = z[:, 1:]
 
-    return z.astype(int)#, cfg
+    # convert to binary
+    z = np.where(z == 1, 1, 0)
+
+    return z
 
 def sim_tag_state(adds, captures, gamma, rep):
     """Simulate tag additions, failures, and replacements."""
