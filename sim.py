@@ -11,6 +11,7 @@ from numpyro.infer import NUTS, init_to_median, Predictive
 from scipy.special import expit
 import arviz as az
 import numpy as np
+import yaml
 
 from tagfail.data_prep import numpyro_data
 from tagfail.sim_data import load_config, simulate
@@ -20,11 +21,10 @@ from tagfail.utils import first_nonzero
 
 RANDOM_SEED = 1871
 MONTHS_PER_YEAR = 12
-SBC = True
 
 MCMC_SETTINGS = {
-    'num_warmup': 500,
-    'num_samples': 1000,
+    'num_warmup': 4,
+    'num_samples': 3,
     'batch_size': 1000,
 }
 
@@ -32,7 +32,7 @@ def main(scenario, stage, start=None, reps=None):
 
     print('=' * 60)
     print('Simulation study:')
-    lab = 'Simulation based calibration' if SBC else f'Scenario: {scenario}'
+    lab = 'Simulation based calibration'
     print(f'\t{lab}')
     print('=' * 60)
 
@@ -45,6 +45,11 @@ def main(scenario, stage, start=None, reps=None):
 
     # load the scenario directory
     scenario_dir = f'out_sim/scenario-{scenario}'
+
+    # load the prior configuration
+    config_path = f'configs/sbc.yml'
+    with open(config_path, "r") as f:
+        prior_config = yaml.load(f, Loader=yaml.FullLoader)
 
     # number of chains
     chain_dict = {'0': 4, '1': 2, '2': 2, '3': 3}
@@ -65,10 +70,10 @@ def main(scenario, stage, start=None, reps=None):
         print(f'\nTrial: {trial}\n')
  
         # simulate data 
-        data = sim_numpyro(scenario, trial)
+        data = sim_numpyro(prior_config, trial)
 
         # run mcmc and save
-        trace = run_stage(stage, nuts_kernel, data, debug=False, 
+        trace = run_stage(stage, nuts_kernel, data, prior_config, debug=False, 
                           **MCMC_SETTINGS)
 
         divergence_count = trace.sample_stats.diverging.values.sum()
@@ -134,30 +139,44 @@ def default_dict():
 
     return d
 
-def load_config_sbc(replicate=0):
+def load_config_sbc(prior_cfg: dict, replicate: int = 0) -> dict:
 
     rng = np.random.default_rng(RANDOM_SEED + replicate)
 
+    mu_logit_gamma = prior_cfg['mu_logit_gamma']
+    sigma_logit_gamma = prior_cfg['sigma_logit_gamma']
+
+    mu_logit_rho = prior_cfg['mu_logit_rho']
+    sigma_logit_rho = prior_cfg['sigma_logit_rho']
+
+    mu_logit_theta = prior_cfg['mu_logit_theta']
+    sigma_logit_theta = prior_cfg['sigma_logit_theta']
+
+    mu_logit_r = prior_cfg['mu_logit_r']
+    sigma_logit_r = prior_cfg['sigma_logit_r']
+
+    mu_mu_s = prior_cfg['mu_mu_s']
+    sigma_mu_s = prior_cfg['sigma_mu_s']
+
+    sigma_sigma_s = prior_cfg['sigma_sigma_s']
+
     config = dict(
-        logit_gamma = rng.normal(2, 1.5),
-        logit_rho = rng.normal(2, 1.5),
-        logit_theta = rng.normal(2, 1.5),
-        logit_r = rng.normal(0, 1.5),
-        mu_s = rng.normal(2, 1.5),
-        sigma_s = np.abs(rng.normal(0, 1)),
+        logit_gamma = rng.normal(mu_logit_gamma, sigma_logit_gamma),
+        logit_rho = rng.normal(mu_logit_rho, sigma_logit_rho),
+        logit_theta = rng.normal(mu_logit_theta, sigma_logit_theta),
+        logit_r = rng.normal(mu_logit_r, sigma_logit_r),
+        mu_s = rng.normal(mu_mu_s, sigma_mu_s),
+        sigma_s = np.abs(rng.normal(0, sigma_sigma_s)),
         p = 0.4
     )
 
     return config
 
-def sim_numpyro(scenario, replicate=0):
+def sim_numpyro(prior_config, replicate=0):
 
     # fix the parameters in the model to the true values
-    if SBC:
-        config = load_config_sbc(replicate)
-    else:
-        config = load_config(scenario)
-        
+    config = load_config_sbc(prior_config, replicate)
+
     fixed_model = substitute(tag_hmm, data=config)
 
     # simulate the fixed data for Predictive based on the config
@@ -167,7 +186,7 @@ def sim_numpyro(scenario, replicate=0):
     key = random.PRNGKey(RANDOM_SEED + replicate)
     predictions = Predictive(
         model=fixed_model, num_samples=1
-    )(key, fixed_data, predict=True)
+    )(key, fixed_data, prior_config, predict=True)
     
     # extract the predicted states
     y = predictions["y"][0]

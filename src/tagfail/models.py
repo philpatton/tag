@@ -7,12 +7,12 @@ import jax.numpy as jnp
 import numpyro
 import numpyro.distributions as dist
 
-def tag_hmm(data, predict=False, tag_model='exponential'):
+def tag_hmm(data, prior_cfg, predict=False, tag_model='exponential'):
 
     if tag_model not in ['gompertz', 'exponential']:
         raise ValueError("'battery_model must be 'gompertz' or 'exponential'")
 
-    # unpack dict
+    # unpack data dict
     y = jnp.array(data['y'])
     effort = jnp.array(data['effort'])
     addition = jnp.array(data['addition'])
@@ -21,13 +21,31 @@ def tag_hmm(data, predict=False, tag_model='exponential'):
     year_count = data['year_count']
     fox_count = data['fox_count']
 
+    # unpack prior dict
+    mu_logit_gamma = prior_cfg['mu_logit_gamma']
+    sigma_logit_gamma = prior_cfg['sigma_logit_gamma']
+
+    mu_logit_rho = prior_cfg['mu_logit_rho']
+    sigma_logit_rho = prior_cfg['sigma_logit_rho']
+
+    mu_logit_theta = prior_cfg['mu_logit_theta']
+    sigma_logit_theta = prior_cfg['sigma_logit_theta']
+
+    mu_logit_r = prior_cfg['mu_logit_r']
+    sigma_logit_r = prior_cfg['sigma_logit_r']
+
+    mu_mu_s = prior_cfg['mu_mu_s']
+    sigma_mu_s = prior_cfg['sigma_mu_s']
+
+    sigma_sigma_s = prior_cfg['sigma_sigma_s']
+
     # plates
     year_plate = numpyro.plate('year', year_count)
     fox_plate = numpyro.plate('fox', fox_count)
 
     # hyper priors for survival
-    mu_s = numpyro.sample('mu_s', dist.Normal(2, 1.5))
-    sigma_s = numpyro.sample('sigma_s', dist.HalfNormal(1))
+    mu_s = numpyro.sample('mu_s', dist.Normal(mu_mu_s, sigma_mu_s))
+    sigma_s = numpyro.sample('sigma_s', dist.HalfNormal(sigma_sigma_s))
 
     # monthly survival for each year 
     with year_plate:
@@ -38,15 +56,15 @@ def tag_hmm(data, predict=False, tag_model='exponential'):
     s = numpyro.deterministic('s', s_month ** 12)
 
     # probability of hearing live transmission
-    logit_rho = numpyro.sample('logit_rho', dist.Normal(2, 1.5))
+    logit_rho = numpyro.sample('logit_rho', dist.Normal(mu_logit_rho, sigma_logit_rho))
     rho = numpyro.deterministic('rho', expit(logit_rho))
 
     # probability of hearing dead transmission
-    logit_theta = numpyro.sample('logit_theta', dist.Normal(2, 1.5))
+    logit_theta = numpyro.sample('logit_theta', dist.Normal(mu_logit_theta, sigma_logit_theta))
     theta = numpyro.deterministic('theta', expit(logit_theta))
 
     # probability of tag going silent
-    logit_r = numpyro.sample('logit_r', dist.Normal(0, 1.5))
+    logit_r = numpyro.sample('logit_r', dist.Normal(mu_logit_r, sigma_logit_r))
     r = numpyro.deterministic('r', expit(logit_r))
 
     if tag_model == 'gompertz':
@@ -56,7 +74,7 @@ def tag_hmm(data, predict=False, tag_model='exponential'):
         b = numpyro.deterministic('b', jnp.exp(log_b))
 
     elif tag_model == 'exponential':
-        logit_gamma = numpyro.sample('logit_gamma', dist.Normal(2, 1.5))
+        logit_gamma = numpyro.sample('logit_gamma', dist.Normal(mu_logit_gamma, sigma_logit_gamma))
         gamma = numpyro.deterministic('gamma', expit(logit_gamma))
         tag_lifespan = numpyro.deterministic('tag_lifespan', 1 / (12 * (1 - gamma)))
 

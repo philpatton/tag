@@ -41,7 +41,7 @@ def current_model(data, predict=False):
 def current_model_pred(data, predict=True):
     return tag_hmm(data, predict)
 
-def run_stage(stage, kernel, data, debug, **kwargs):
+def run_stage(stage, kernel, data, prior_cfg, debug, **kwargs):
 
     if debug:
         kwargs['num_warmup'] = 4
@@ -58,7 +58,7 @@ def run_stage(stage, kernel, data, debug, **kwargs):
                 num_samples=kwargs['num_samples'], num_chains=kwargs['num_chains'])
 
     key = random.PRNGKey(RANDOM_SEED + int(stage))
-    mcmc.run(key, data)
+    mcmc.run(key, data, prior_cfg)
 
     # immediately save in case of memory failure later
     trace = az.from_numpyro(mcmc, log_likelihood=False)
@@ -87,11 +87,11 @@ def run_stage(stage, kernel, data, debug, **kwargs):
 
     return trace
 
-def run_warmup(kernel, data, outdir, num_warmup):
+def run_warmup(kernel, data, prior_cfg, outdir, num_warmup):
 
     key = random.PRNGKey(RANDOM_SEED + 1789)
     mcmc = MCMC(kernel, num_warmup=num_warmup, num_samples=1, num_chains=1)
-    mcmc.warmup(key, data, collect_warmup=True)
+    mcmc.warmup(key, data, prior_cfg, collect_warmup=True)
 
     samples = mcmc.get_samples()
     quantities = derive_quantities(current_model_pred, samples, data, WARMUP_STAGE_SAMPLES,)
