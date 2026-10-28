@@ -65,7 +65,7 @@ def tag_hmm(data, predict=False, tag_model='exponential'):
         [      1,   0,   0],  # 0 pre-tag
         [1 - rho, rho,   0],  # 1 alive, tag
         [      1,   0,   0],  # 4 alive, tag failed
-        [1 - rho,   0, rho],  # 2 dead, transmitting
+        [1 - theta,   0, theta],  # 2 dead, transmitting
         [      1,   0,   0],  # 3 dead, silent
     ])
 

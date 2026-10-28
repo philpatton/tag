@@ -141,6 +141,7 @@ def load_config_sbc(replicate=0):
     config = dict(
         logit_gamma = rng.normal(2, 1.5),
         logit_rho = rng.normal(2, 1.5),
+        logit_theta = rng.normal(2, 1.5),
         logit_r = rng.normal(0, 1.5),
         mu_s = rng.normal(2, 1.5),
         sigma_s = np.abs(rng.normal(0, 1)),
