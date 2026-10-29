@@ -34,26 +34,16 @@ def tag_hmm(data, prior_cfg, predict=False, tag_model='exponential'):
     mu_logit_r = prior_cfg['mu_logit_r']
     sigma_logit_r = prior_cfg['sigma_logit_r']
 
-    mu_mu_s = prior_cfg['mu_mu_s']
-    sigma_mu_s = prior_cfg['sigma_mu_s']
-
-    sigma_sigma_s = prior_cfg['sigma_sigma_s']
+    mu_logit_s = prior_cfg['mu_logit_s']
+    sigma_logit_s = prior_cfg['sigma_logit_s']
 
     # plates
     year_plate = numpyro.plate('year', year_count)
     fox_plate = numpyro.plate('fox', fox_count)
 
-    # hyper priors for survival
-    mu_s = numpyro.sample('mu_s', dist.Normal(mu_mu_s, sigma_mu_s))
-    sigma_s = numpyro.sample('sigma_s', dist.HalfNormal(sigma_sigma_s))
-
-    # monthly survival for each year 
-    with year_plate:
-        raw_s = numpyro.sample('raw_s', dist.Normal(0, 1))
-        s_month = numpyro.deterministic('s_month', expit(mu_s + sigma_s*raw_s))
-
     # annual survival probability 
-    s = numpyro.deterministic('s', s_month ** 12)
+    logit_s = numpyro.sample('logit_s', dist.Normal(mu_logit_s, sigma_logit_s))
+    s = numpyro.deterministic('s', expit(logit_s))
 
     # probability of hearing live transmission
     logit_rho = numpyro.sample('logit_rho', dist.Normal(mu_logit_rho, sigma_logit_rho))
@@ -90,8 +80,7 @@ def tag_hmm(data, prior_cfg, predict=False, tag_model='exponential'):
     def transition_and_capture(carry, y_current):
 
         x_previous, t = carry
-        year_t = year_idx[t]
-        s_t = s_month[year_t]
+        s_t = s
         addition_t = addition[t]
 
         if tag_model == 'gompertz':

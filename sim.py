@@ -155,18 +155,15 @@ def load_config_sbc(prior_cfg: dict, replicate: int = 0) -> dict:
     mu_logit_r = prior_cfg['mu_logit_r']
     sigma_logit_r = prior_cfg['sigma_logit_r']
 
-    mu_mu_s = prior_cfg['mu_mu_s']
-    sigma_mu_s = prior_cfg['sigma_mu_s']
-
-    sigma_sigma_s = prior_cfg['sigma_sigma_s']
+    mu_logit_s = prior_cfg['mu_logit_s']
+    sigma_logit_s = prior_cfg['sigma_logit_s']
 
     config = dict(
         logit_gamma = rng.normal(mu_logit_gamma, sigma_logit_gamma),
         logit_rho = rng.normal(mu_logit_rho, sigma_logit_rho),
         logit_theta = rng.normal(mu_logit_theta, sigma_logit_theta),
         logit_r = rng.normal(mu_logit_r, sigma_logit_r),
-        mu_s = rng.normal(mu_mu_s, sigma_mu_s),
-        sigma_s = np.abs(rng.normal(0, sigma_sigma_s)),
+        logit_s = rng.normal(mu_logit_s, sigma_logit_s),
         p = 0.4
     )
 
