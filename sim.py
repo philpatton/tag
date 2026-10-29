@@ -23,8 +23,8 @@ RANDOM_SEED = 1871
 MONTHS_PER_YEAR = 12
 
 MCMC_SETTINGS = {
-    'num_warmup': 4,
-    'num_samples': 3,
+    'num_warmup': 500,
+    'num_samples': 1000,
     'batch_size': 1000,
 }
 
