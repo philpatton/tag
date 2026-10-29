@@ -294,10 +294,13 @@ def sim_js(cfg, rep=0):
     seed = RANDOM_SEED + rep
     T = cfg['T']
     N = cfg['super_size']
-    mu_s = cfg['mu_s']
-    sigma_s = cfg['sigma_s']
+    # mu_s = cfg['mu_s']
+    # sigma_s = cfg['sigma_s']
     initial_pi = cfg['initial_pi']
     year_count = cfg['year_count']
+
+    logit_s = cfg['logit_s']
+    phi = expit(logit_s)
 
     # set up the random number generator
     rng = np.random.default_rng(seed)
@@ -310,12 +313,12 @@ def sim_js(cfg, rep=0):
     entry_matrix = rng.multinomial(n=1, pvals=pi, size=N)
 
     # simulate monthly survival probability for each year
-    raw_s = rng.normal(size=year_count)
-    s_month = expit(mu_s + sigma_s*raw_s)
+    # raw_s = rng.normal(size=year_count)
+    # s_month = expit(mu_s + sigma_s*raw_s)
 
-    # allocated to each year's estimate to the month 
-    interval_idx = np.repeat(range(year_count), MONTHS_PER_YEAR)
-    phi = s_month[interval_idx]
+    # # allocated to each year's estimate to the month 
+    # interval_idx = np.repeat(range(year_count), MONTHS_PER_YEAR)
+    # phi = s_month[interval_idx]
 
     possible_states = ['yet to enter', 'alive', 'dead']
     state_count = len(possible_states)
@@ -328,7 +331,7 @@ def sim_js(cfg, rep=0):
 
             tpm = np.array([
                 [1 - entry_matrix[i, t], entry_matrix[i, t],          0],
-                [                     0,             phi[t], 1 - phi[t]],
+                [                     0,             phi, 1 - phi],
                 [                     0,                  0,          1]
             ])
 
