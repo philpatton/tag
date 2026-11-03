@@ -164,7 +164,7 @@ def load_config_sbc(prior_cfg: dict, replicate: int = 0) -> dict:
         logit_theta = rng.normal(mu_logit_theta, sigma_logit_theta),
         logit_r = rng.normal(mu_logit_r, sigma_logit_r),
         logit_s = rng.normal(mu_logit_s, sigma_logit_s),
-        p = 0.4
+        p = prior_cfg['p']
     )
 
     return config
