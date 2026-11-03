@@ -2,12 +2,12 @@
 # ----------------Parameters---------------------- #
 #$ -S /bin/sh
 #$ -pe mthread 2
-#$ -q sTgpu.q
+#$ -q mTgpu.q
 #$ -l mres=64G,h_data=64G,h_vmem=256G
 #$ -cwd
 #$ -j y
 #$ -N sbc1
-#$ -o logs/sbc1$JOB_ID.log
+#$ -o logs/sbc1_$JOB_ID.log
 #$ -m bea
 #$ -M pattonp@si.edu
 #$ -l gpu,ngpus=2
@@ -23,6 +23,6 @@ echo + NSLOTS = $NSLOTS
 #
 start-conda
 conda activate tag
-python sim.py sbc -s 1 --start 0 --end 10
+python sim.py sbc_zero -s 1 --start 0 --reps 600
 #
 echo = `date` job $JOB_NAME done
