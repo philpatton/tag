@@ -23,6 +23,6 @@ echo + NSLOTS = $NSLOTS
 #
 start-conda
 conda activate tag
-python sim.py sbc_weak -s 3 --start 0 --reps 1000
+python sim.py sbc_zero -s 3 --start 0 --reps 1000
 #
 echo = `date` job $JOB_NAME done
