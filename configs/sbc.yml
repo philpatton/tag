@@ -18,3 +18,5 @@ sigma_sigma_s: 1
 
 mu_logit_s: 3
 sigma_logit_s: 1.5
+
+p: 0.0
