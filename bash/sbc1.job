@@ -1,0 +1,28 @@
+# /bin/sh 
+# ----------------Parameters---------------------- #
+#$ -S /bin/sh
+#$ -pe mthread 2
+#$ -q sTgpu.q
+#$ -l mres=64G,h_data=64G,h_vmem=256G
+#$ -cwd
+#$ -j y
+#$ -N sbc1
+#$ -o logs/sbc1_$JOB_ID.log
+#$ -m bea
+#$ -M pattonp@si.edu
+#$ -l gpu,ngpus=2
+#
+# ----------------Modules------------------------- #
+module load tools/conda
+#
+# ----------------Your Commands------------------- #
+#
+echo + `date` job $JOB_NAME started in $QUEUE with jobID=$JOB_ID on $HOSTNAME
+echo + NSLOTS = $NSLOTS
+
+#
+start-conda
+conda activate tag
+python sim.py sbc_zero -s 1 --start 1000 --reps 600
+#
+echo = `date` job $JOB_NAME done
