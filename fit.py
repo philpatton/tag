@@ -7,7 +7,8 @@ import os
 import pickle
 
 from numpyro.infer import NUTS, init_to_median
-import jax
+from jax import devices
+import yaml
 
 from tagfail.data_prep import numpyro_data
 from tagfail.mcmc import run_stage, run_warmup
@@ -37,12 +38,17 @@ def main(island, stage, debug):
     print(f'Run: {run}')
     print(f'Stage: {stage}')
 
-    for device in jax.devices():
+    for device in devices():
         print(f"Device: {device.device_kind}")
     
     # create the output dir
     output_dir = f'out_mcmc/{run}'
     os.makedirs(output_dir, exist_ok=True)
+
+    # load the prior configuration
+    config_path = f'configs/{island}.yml'
+    with open(config_path, "r") as f:
+        prior_config = yaml.load(f, Loader=yaml.FullLoader)
 
     # load in the data 
     data_dict = numpyro_data(island=island.upper())
@@ -68,8 +74,9 @@ def main(island, stage, debug):
     # split RNG key so the two runs are independent
     print('\nSampling the posterior...\n')
 
-    trace = run_stage(stage=stage, kernel=nuts_kernel, data=data_dict, 
-                      outdir=output_dir, debug=debug, **MCMC_SETTINGS)
+    # run mcmc and save
+    trace = run_stage(stage, nuts_kernel, data_dict, prior_config, debug=False, 
+                      **MCMC_SETTINGS)
 
     trace.to_netcdf(f'{output_dir}/trace.nc')
 
