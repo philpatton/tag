@@ -56,7 +56,7 @@ def tag_hmm(data, prior_cfg, predict=False, tag_model='exponential'):
         beta = numpyro.deterministic('beta', sigma_beta * beta_raw)
 
     sigma_delta = numpyro.sample('sigma_delta', dist.Normal(sigma_sigma_delta))
-    with year_plate:
+    with month_plate:
         delta_raw = numpyro.sample('delta_raw', dist.Normal(0, 1))
         delta = numpyro.deterministic('delta', sigma_delta * delta_raw)
 
