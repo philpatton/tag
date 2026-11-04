@@ -45,12 +45,17 @@ def numpyro_data(island: str, annual: bool = False) -> dict:
     years = fate.index.get_level_values('year').to_numpy()
     year_idx, year_key = pd.factorize(years)
 
+    months = fate.index.get_level_values('month').to_numpy()
+    month_idx, month_key = pd.factorize(months)
+
     year_count = len(year_key)
+    month_count = len(month_key)
     _, fox_count = fate.shape
 
     # put everything into a dict
     data_dict = dict(y=fate.values, effort=effort, year=year_idx, 
                     addition=addition.values, year_count=year_count, 
+                    month=month_idx, month_count=month_count,
                     fox_count=fox_count, age=age)
 
     return data_dict
