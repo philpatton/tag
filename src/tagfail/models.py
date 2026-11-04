@@ -18,8 +18,10 @@ def tag_hmm(data, prior_cfg, predict=False, tag_model='exponential'):
     addition = jnp.array(data['addition'])
     age = jnp.array(data['age'])
     year_idx = jnp.array(data['year'])
+    month_idx = jnp.array(data['month'])
     year_count = data['year_count']
     fox_count = data['fox_count']
+    month_count = data['month_count']
 
     # unpack prior dict
     mu_logit_gamma = prior_cfg['mu_logit_gamma']
@@ -34,16 +36,29 @@ def tag_hmm(data, prior_cfg, predict=False, tag_model='exponential'):
     mu_logit_r = prior_cfg['mu_logit_r']
     sigma_logit_r = prior_cfg['sigma_logit_r']
 
-    mu_logit_s = prior_cfg['mu_logit_s']
-    sigma_logit_s = prior_cfg['sigma_logit_s']
+    mu_alpha = prior_cfg['mu_alpha']
+    sigma_alpha = prior_cfg['sigma_alpha']
+
+    sigma_sigma_beta = prior_cfg['sigma_sigma_beta']
+    sigma_sigma_delta = prior_cfg['sigma_sigma_delta']
 
     # plates
     year_plate = numpyro.plate('year', year_count)
+    month_plate = numpyro.plate('month', month_count)
     fox_plate = numpyro.plate('fox', fox_count)
 
     # annual survival probability 
-    logit_s = numpyro.sample('logit_s', dist.Normal(mu_logit_s, sigma_logit_s))
-    s = numpyro.deterministic('s', expit(logit_s))
+    alpha = numpyro.sample('alpha', dist.Normal(mu_alpha, sigma_alpha))
+
+    sigma_beta = numpyro.sample('sigma_beta', dist.HalfNormal(sigma_sigma_beta))
+    with year_plate:
+        beta_raw = numpyro.sample('beta_raw', dist.Normal(0, 1))
+        beta = numpyro.deterministic('beta', sigma_beta * beta_raw)
+
+    sigma_delta = numpyro.sample('sigma_delta', dist.Normal(sigma_sigma_delta))
+    with year_plate:
+        delta_raw = numpyro.sample('delta_raw', dist.Normal(0, 1))
+        delta = numpyro.deterministic('delta', sigma_delta * delta_raw)
 
     # probability of hearing live transmission
     logit_rho = numpyro.sample('logit_rho', dist.Normal(mu_logit_rho, sigma_logit_rho))
@@ -80,8 +95,9 @@ def tag_hmm(data, prior_cfg, predict=False, tag_model='exponential'):
     def transition_and_capture(carry, y_current):
 
         x_previous, t = carry
-        s_t = s
         addition_t = addition[t]
+
+        s_t = expit(alpha + beta[year_idx[t]] + delta[month_idx[t]])
 
         if tag_model == 'gompertz':
             age_t = age[t]
