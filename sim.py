@@ -9,12 +9,9 @@ from jax import random
 from numpyro.handlers import substitute
 from numpyro.infer import NUTS, init_to_median, Predictive
 from scipy.special import expit
-import arviz as az
 import numpy as np
 import yaml
 
-from tagfail.data_prep import numpyro_data
-from tagfail.sim_data import load_config, simulate
 from tagfail.models import tag_hmm
 from tagfail.mcmc import run_stage, MCMC_SETTINGS
 from tagfail.utils import first_nonzero
