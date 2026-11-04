@@ -1,1 +1,25 @@
+
 island: 'SRI'
+
+mu_logit_gamma: 0
+sigma_logit_gamma: 2
+
+mu_logit_rho: 0
+sigma_logit_rho: 2
+
+mu_logit_theta: 0
+sigma_logit_theta: 2
+
+mu_logit_r: 0
+sigma_logit_r: 2
+
+mu_mu_s: 2
+sigma_mu_s: 1.5
+
+sigma_sigma_s: 1
+
+mu_alpha: 0
+sigma_alpha: 2
+
+sigma_sigma_beta: 1
+sigma_sigma_delta: 1
