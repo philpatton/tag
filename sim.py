@@ -239,6 +239,10 @@ def simulate_fixed_data(config, rep):
     captures = sim_captures(config, rep)
     adds = infer_adds(captures)
 
+    # zero-ing out captures has the effect that there are no replaced tags
+    if not config['tags_replaced']:
+        captures = np.zeros_like(captures)
+
     # simulate replacements
     replace = np.zeros_like(adds)
     tag_state = sim_tag_state(adds, captures, gamma, rep)
@@ -246,10 +250,7 @@ def simulate_fixed_data(config, rep):
     replace[replace_idx] = 1
 
     # full matrix
-    if config['tags_replaced']:
-        addition = adds + replace
-    else:
-        addition = adds
+    addition = adds + replace
     addition = addition.T
 
     # simulate effort 
@@ -335,7 +336,7 @@ def sim_js(cfg, rep=0):
 
             tpm = np.array([
                 [1 - entry_matrix[i, t], entry_matrix[i, t],          0],
-                [                     0,             phi, 1 - phi],
+                [                     0,                phi,    1 - phi],
                 [                     0,                  0,          1]
             ])
 
