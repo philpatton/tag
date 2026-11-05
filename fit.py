@@ -14,7 +14,7 @@ from tagfail.data_prep import numpyro_data
 from tagfail.mcmc import run_stage, run_warmup
 from tagfail.models import tag_hmm
 
-RUN_NAME = 'MONTH_YEAR'
+RUN_NAME = 'INDIVIDUAL'
 
 MCMC_SETTINGS = {
     'num_warmup': 500,

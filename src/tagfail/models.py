@@ -56,7 +56,7 @@ def tag_hmm(data, prior_cfg, predict=False, tag_model='exponential'):
         beta = numpyro.deterministic('beta', sigma_beta * beta_raw)
 
     sigma_delta = numpyro.sample('sigma_delta', dist.HalfNormal(sigma_sigma_delta))
-    with month_plate:
+    with fox_plate:
         delta_raw = numpyro.sample('delta_raw', dist.Normal(0, 1))
         delta = numpyro.deterministic('delta', sigma_delta * delta_raw)
 
@@ -97,7 +97,7 @@ def tag_hmm(data, prior_cfg, predict=False, tag_model='exponential'):
         x_previous, t = carry
         addition_t = addition[t]
 
-        s_t = expit(alpha + beta[year_idx[t]] + delta[month_idx[t]])
+        s_t = expit(alpha + beta[year_idx[t]] + delta)
 
         if tag_model == 'gompertz':
             age_t = age[t]
