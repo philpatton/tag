@@ -4,6 +4,7 @@ from numpyro.contrib.control_flow import scan
 from numpyro.ops.indexing import Vindex
 from jax.scipy.special import expit
 import jax.numpy as jnp
+import numpy as np
 import numpyro
 import numpyro.distributions as dist
 
@@ -142,3 +143,31 @@ def build_tpm(addition_t, gamma, s_t, r):
         jnp.stack([ zero, zero,      zero,      zero,             one], -1), # from dead, broken tag
     ]
     return jnp.stack(rows, axis=-2)
+
+def tag_binomial(data, prior_cfg):
+
+    years = data['year'].values
+    year_count = len(np.unique(years))
+    year_idx = years - np.min(years)
+    months = data['month']
+    total = data['total'].values
+    y = data['total_survived'].values
+
+    year_plate = numpyro.plate('year', year_count)
+
+    mu_mu_phi = prior_cfg['mu_mu_phi']
+    sigma_mu_phi = prior_cfg['sigma_mu_phi']
+
+    sigma_sigma_phi = prior_cfg['sigma_sigma_phi']
+
+    mu_phi = numpyro.sample('mu_phi', dist.Normal(mu_mu_phi, sigma_mu_phi))
+    sigma_phi = numpyro.sample('sigma_phi', dist.HalfNormal(sigma_sigma_phi))
+
+    with year_plate:
+        phi_raw = numpyro.sample('phi_raw', dist.Normal(0, 1))
+        phi_month = numpyro.deterministic(
+            'phi_month', expit(mu_phi + sigma_phi * phi_raw)
+        )
+
+    numpyro.sample('y', dist.Binomial(total, phi_month[year_idx]), obs=y)
+    numpyro.deterministic('phi', phi_month ** 12)
