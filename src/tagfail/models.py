@@ -35,25 +35,25 @@ def tag_hmm(data, prior_cfg, predict=False, tag_model='exponential'):
     mu_logit_r = prior_cfg['mu_logit_r']
     sigma_logit_r = prior_cfg['sigma_logit_r']
 
-    mu_mu_s = prior_cfg['mu_mu_s']
-    sigma_mu_s = prior_cfg['sigma_mu_s']
-    sigma_sigma_s = prior_cfg['sigma_sigma_s']
+    mu_mu_phi = prior_cfg['mu_mu_phi']
+    sigma_mu_phi = prior_cfg['sigma_mu_phi']
+    sigma_sigma_phi = prior_cfg['sigma_sigma_phi']
 
     # plates
     year_plate = numpyro.plate('year', year_count)
     fox_plate = numpyro.plate('fox', fox_count)
 
     # hyper priors for survival
-    mu_s = numpyro.sample('mu_s', dist.Normal(mu_mu_s, sigma_mu_s))
-    sigma_s = numpyro.sample('sigma_s', dist.HalfNormal(sigma_sigma_s))
+    mu_phi = numpyro.sample('mu_phi', dist.Normal(mu_mu_phi, sigma_mu_phi))
+    sigma_phi = numpyro.sample('sigma_phi', dist.HalfNormal(sigma_sigma_phi))
 
     # monthly survival for each year 
     with year_plate:
-        raw_s = numpyro.sample('raw_s', dist.Normal(0, 1))
-        s_month = numpyro.deterministic('s_month', expit(mu_s + sigma_s*raw_s))
+        raw_phi = numpyro.sample('raw_phi', dist.Normal(0, 1))
+        phi_month = numpyro.deterministic('phi_month', expit(mu_phi + sigma_phi*raw_phi))
 
     # annual survival probability 
-    s = numpyro.deterministic('s', s_month ** 12)
+    phi = numpyro.deterministic('s', phi_month ** 12)
 
     # probability of hearing live transmission
     logit_rho = numpyro.sample('logit_rho', dist.Normal(mu_logit_rho, sigma_logit_rho))
@@ -91,7 +91,7 @@ def tag_hmm(data, prior_cfg, predict=False, tag_model='exponential'):
 
         x_previous, t = carry
         year_t = year_idx[t]
-        s_t = s_month[year_t]
+        s_t = phi_month[year_t]
         addition_t = addition[t]
 
         if tag_model == 'gompertz':
