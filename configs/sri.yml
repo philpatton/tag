@@ -13,4 +13,4 @@ sigma_logit_r: 5
 
 mu_mu_phi: 0
 sigma_mu_phi: 5
-sigma_sigma_phi: 1
+sigma_sigma_phi: 2
