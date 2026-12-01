@@ -4,6 +4,7 @@ from numpyro.contrib.control_flow import scan
 from numpyro.ops.indexing import Vindex
 from jax.scipy.special import expit
 import jax.numpy as jnp
+import numpy as np
 import numpyro
 import numpyro.distributions as dist
 
@@ -34,16 +35,25 @@ def tag_hmm(data, prior_cfg, predict=False, tag_model='exponential'):
     mu_logit_r = prior_cfg['mu_logit_r']
     sigma_logit_r = prior_cfg['sigma_logit_r']
 
-    mu_logit_s = prior_cfg['mu_logit_s']
-    sigma_logit_s = prior_cfg['sigma_logit_s']
+    mu_mu_phi = prior_cfg['mu_mu_phi']
+    sigma_mu_phi = prior_cfg['sigma_mu_phi']
+    sigma_sigma_phi = prior_cfg['sigma_sigma_phi']
 
     # plates
     year_plate = numpyro.plate('year', year_count)
     fox_plate = numpyro.plate('fox', fox_count)
 
+    # hyper priors for survival
+    mu_phi = numpyro.sample('mu_phi', dist.Normal(mu_mu_phi, sigma_mu_phi))
+    sigma_phi = numpyro.sample('sigma_phi', dist.HalfNormal(sigma_sigma_phi))
+
+    # monthly survival for each year 
+    with year_plate:
+        raw_phi = numpyro.sample('raw_phi', dist.Normal(0, 1))
+        phi_month = numpyro.deterministic('phi_month', expit(mu_phi + sigma_phi*raw_phi))
+
     # annual survival probability 
-    logit_s = numpyro.sample('logit_s', dist.Normal(mu_logit_s, sigma_logit_s))
-    s = numpyro.deterministic('s', expit(logit_s))
+    phi = numpyro.deterministic('s', phi_month ** 12)
 
     # probability of hearing live transmission
     logit_rho = numpyro.sample('logit_rho', dist.Normal(mu_logit_rho, sigma_logit_rho))
@@ -80,7 +90,8 @@ def tag_hmm(data, prior_cfg, predict=False, tag_model='exponential'):
     def transition_and_capture(carry, y_current):
 
         x_previous, t = carry
-        s_t = s
+        year_t = year_idx[t]
+        s_t = phi_month[year_t]
         addition_t = addition[t]
 
         if tag_model == 'gompertz':
@@ -142,3 +153,31 @@ def build_tpm(addition_t, gamma, s_t, r):
         jnp.stack([ zero, zero,      zero,      zero,             one], -1), # from dead, broken tag
     ]
     return jnp.stack(rows, axis=-2)
+
+def tag_binomial(data, prior_cfg):
+
+    years = data['year'].values
+    year_count = len(np.unique(years))
+    year_idx = years - np.min(years)
+    months = data['month']
+    total = data['total'].values
+    y = data['total_survived'].values
+
+    year_plate = numpyro.plate('year', year_count)
+
+    mu_mu_phi = prior_cfg['mu_mu_phi']
+    sigma_mu_phi = prior_cfg['sigma_mu_phi']
+
+    sigma_sigma_phi = prior_cfg['sigma_sigma_phi']
+
+    mu_phi = numpyro.sample('mu_phi', dist.Normal(mu_mu_phi, sigma_mu_phi))
+    sigma_phi = numpyro.sample('sigma_phi', dist.HalfNormal(sigma_sigma_phi))
+
+    with year_plate:
+        phi_raw = numpyro.sample('phi_raw', dist.Normal(0, 1))
+        phi_month = numpyro.deterministic(
+            'phi_month', expit(mu_phi + sigma_phi * phi_raw)
+        )
+
+    numpyro.sample('y', dist.Binomial(total, phi_month[year_idx]), obs=y)
+    numpyro.deterministic('phi', phi_month ** 12)

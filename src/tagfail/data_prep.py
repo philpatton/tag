@@ -6,11 +6,15 @@ INPUT_DIR = 'data/telemetry/nps/'
 START_YEAR = 2009
 END_YEAR = 2025
 
-def numpyro_data(island: str, annual: bool = False) -> dict:
+def numpyro_data(island: str, binomial: bool = False, 
+                 annual: bool = False) -> dict:
     """Load data for NumPyro"""
 
-    collar_data = get_collar_data(island)
+    collar_data = get_collar_data(island, binomial)
 
+    if binomial:
+        return collar_data
+    
     # transpose into more useful format for numpyro 
     fate = collar_data['fate'].T
     addition = collar_data['addition'].T
@@ -55,7 +59,7 @@ def numpyro_data(island: str, annual: bool = False) -> dict:
 
     return data_dict
 
-def get_collar_data(island: str, summarized: bool = False) -> dict:
+def get_collar_data(island: str, binomial: bool = False) -> dict:
     """Load collar data for a given island."""
 
     # load the known fate data
@@ -69,7 +73,7 @@ def get_collar_data(island: str, summarized: bool = False) -> dict:
     fate = fate.loc[(fate == 1).max(axis=1)]
 
     # summarize for the binomial model
-    if summarized:
+    if binomial:
         return summarize_fate_data(fate)
 
     # load collar addition data
