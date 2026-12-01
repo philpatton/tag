@@ -13,10 +13,8 @@ import arviz as az
 import numpy as np
 import yaml
 
-from tagfail.data_prep import numpyro_data
-from tagfail.sim_data import load_config, simulate
 from tagfail.models import tag_hmm
-from tagfail.mcmc import run_stage, MCMC_SETTINGS
+from tagfail.mcmc import run_stage
 from tagfail.utils import first_nonzero
 
 RANDOM_SEED = 1871
@@ -104,40 +102,6 @@ def main(scenario, stage, start=None, reps=None):
         print('Sampling complete.')
 
     print(f'\nSimulation complete.\n')
-
-def load_config(scenario):
-
-    defaults = default_dict()
-    config = deepcopy(defaults)
-
-    # high_capture_prob = 0.4
-    # low_capture_prob = 0.1
-
-    # # default to a high capture prob
-    # config['p'] = high_capture_prob
-
-    # # low p
-    # if scenario == 2:
-    #     config['p'] = low_capture_prob
-
-    return config
-
-def default_dict():
-
-    d = { 
-
-        # probabilities and parameters 
-        'logit_gamma': 3.4,     # monthly tag survival rate
-        'logit_rho': 2.8,       # probability of hearing an alive signal
-        'logit_r': -0.58,       # probability of recovering a tag 
-        'mu_s': 4.6,            # average monthly survival 
-        'sigma_s': 0.48,        # year-to-year variation in monthly survival
-        # 'logit_theta':  2.0,  # probability of hearing a dead signal
-        # 'stay_prob': 0.9,     # annual probability of staying 
-        'p': 0.4                # probability of recapture 
-    }
-
-    return d
 
 def load_config_sbc(prior_cfg: dict, replicate: int = 0) -> dict:
 
