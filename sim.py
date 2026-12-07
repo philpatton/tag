@@ -1,4 +1,3 @@
-
 from copy import deepcopy
 import argparse
 import pickle
@@ -21,43 +20,44 @@ RANDOM_SEED = 1871
 MONTHS_PER_YEAR = 12
 
 MCMC_SETTINGS = {
-    'num_warmup': 500,
-    'num_samples': 1000,
-    'batch_size': 1000,
+    "num_warmup": 500,
+    "num_samples": 1000,
+    "batch_size": 1000,
 }
+
 
 def main(scenario, stage, start=None, reps=None):
 
-    print('=' * 60)
-    print('Simulation study:')
-    lab = 'Simulation based calibration'
-    print(f'\t{lab}')
-    print('=' * 60)
+    print("=" * 60)
+    print("Simulation study:")
+    lab = "Simulation based calibration"
+    print(f"\t{lab}")
+    print("=" * 60)
 
-    print(f'Stage: {stage}')
+    print(f"Stage: {stage}")
     for device in devices():
         print(f"Device: {device.device_kind}")
-        
-    # create the kernel 
+
+    # create the kernel
     nuts_kernel = NUTS(tag_hmm, init_strategy=init_to_median)
 
     # load the scenario directory
-    scenario_dir = f'out_sim/scenario-{scenario}'
+    scenario_dir = f"out_sim/scenario-{scenario}"
 
     # load the prior configuration
-    config_path = f'configs/sbc.yml'
+    config_path = f"configs/sbc.yml"
     with open(config_path, "r") as f:
         prior_config = yaml.load(f, Loader=yaml.FullLoader)
 
     # number of chains
-    chain_dict = {'0': 4, '1': 2, '2': 2, '3': 3}
-    MCMC_SETTINGS['num_chains'] = chain_dict[stage]
+    chain_dict = {"0": 4, "1": 2, "2": 2, "3": 3}
+    MCMC_SETTINGS["num_chains"] = chain_dict[stage]
 
     if start is None:
         start = 0
         reps = 2
 
-    print(f'\nStarting first of {reps} replicates...\n')
+    print(f"\nStarting first of {reps} replicates...\n")
 
     upper_bound = start + reps * 2
     rep = 0
@@ -65,74 +65,77 @@ def main(scenario, stage, start=None, reps=None):
     # iterate over the replicates
     for trial in range(start, upper_bound):
 
-        print(f'\nTrial: {trial}\n')
- 
-        # simulate data 
+        print(f"\nTrial: {trial}\n")
+
+        # simulate data
         data = sim_numpyro(prior_config, trial)
 
         # run mcmc and save
-        trace = run_stage(stage, nuts_kernel, data, prior_config, debug=False, 
-                          **MCMC_SETTINGS)
+        trace = run_stage(
+            stage, nuts_kernel, data, prior_config, debug=False, **MCMC_SETTINGS
+        )
 
         divergence_count = trace.sample_stats.diverging.values.sum()
         print(f"\nTotal divergent transitions: {divergence_count}")
 
         if divergence_count > 0:
-            print(f'Trial had divergences, discarding.')
+            print(f"Trial had divergences, discarding.")
             continue
 
         else:
             # rep
-            trial_dir =f'{scenario_dir}/rep-{str(trial).zfill(4)}/'
+            trial_dir = f"{scenario_dir}/rep-{str(trial).zfill(4)}/"
             os.makedirs(trial_dir, exist_ok=True)
 
-            # save 
-            data_path = f'{trial_dir}/data.pkl'
-            with open(data_path, 'wb') as f:
+            # save
+            data_path = f"{trial_dir}/data.pkl"
+            with open(data_path, "wb") as f:
                 pickle.dump(data, f)
 
-            trace_path = f'{trial_dir}/trace.nc'
-            trace.to_netcdf(trace_path)    
+            trace_path = f"{trial_dir}/trace.nc"
+            trace.to_netcdf(trace_path)
 
             rep += 1
 
         if rep == reps:
             break
 
-        print('Sampling complete.')
+        print("Sampling complete.")
 
-    print(f'\nSimulation complete.\n')
+    print(f"\nSimulation complete.\n")
+
 
 def load_config_sbc(prior_cfg: dict, replicate: int = 0) -> dict:
 
     rng = np.random.default_rng(RANDOM_SEED + replicate)
 
-    mu_logit_gamma = prior_cfg['mu_logit_gamma']
-    sigma_logit_gamma = prior_cfg['sigma_logit_gamma']
+    mu_logit_gamma = prior_cfg["mu_logit_gamma"]
+    sigma_logit_gamma = prior_cfg["sigma_logit_gamma"]
 
-    mu_logit_rho = prior_cfg['mu_logit_rho']
-    sigma_logit_rho = prior_cfg['sigma_logit_rho']
+    mu_logit_rho = prior_cfg["mu_logit_rho"]
+    sigma_logit_rho = prior_cfg["sigma_logit_rho"]
 
-    mu_logit_theta = prior_cfg['mu_logit_theta']
-    sigma_logit_theta = prior_cfg['sigma_logit_theta']
+    mu_logit_theta = prior_cfg["mu_logit_theta"]
+    sigma_logit_theta = prior_cfg["sigma_logit_theta"]
 
-    mu_logit_r = prior_cfg['mu_logit_r']
-    sigma_logit_r = prior_cfg['sigma_logit_r']
+    mu_logit_r = prior_cfg["mu_logit_r"]
+    sigma_logit_r = prior_cfg["sigma_logit_r"]
 
-    mu_logit_s = prior_cfg['mu_logit_s']
-    sigma_logit_s = prior_cfg['sigma_logit_s']
+    mu_logit_s = prior_cfg["mu_logit_s"]
+    sigma_logit_s = prior_cfg["sigma_logit_s"]
 
     config = dict(
-        logit_gamma = rng.normal(mu_logit_gamma, sigma_logit_gamma),
-        logit_rho = rng.normal(mu_logit_rho, sigma_logit_rho),
-        logit_theta = rng.normal(mu_logit_theta, sigma_logit_theta),
-        logit_r = rng.normal(mu_logit_r, sigma_logit_r),
-        logit_s = rng.normal(mu_logit_s, sigma_logit_s),
-        p = prior_cfg['p'],
-        tags_replaced = prior_cfg['tags_replaced']
+        logit_gamma=rng.normal(mu_logit_gamma, sigma_logit_gamma),
+        logit_rho=rng.normal(mu_logit_rho, sigma_logit_rho),
+        logit_theta=rng.normal(mu_logit_theta, sigma_logit_theta),
+        logit_r=rng.normal(mu_logit_r, sigma_logit_r),
+        logit_s=rng.normal(mu_logit_s, sigma_logit_s),
+        p=prior_cfg["p"],
+        tags_replaced=prior_cfg["tags_replaced"],
     )
 
     return config
+
 
 def sim_numpyro(prior_config, replicate=0):
 
@@ -146,27 +149,28 @@ def sim_numpyro(prior_config, replicate=0):
 
     # simulate the observed data and true states
     key = random.PRNGKey(RANDOM_SEED + replicate)
-    predictions = Predictive(
-        model=fixed_model, num_samples=1
-    )(key, fixed_data, prior_config, predict=True)
-    
+    predictions = Predictive(model=fixed_model, num_samples=1)(
+        key, fixed_data, prior_config, predict=True
+    )
+
     # extract the predicted states
     y = predictions["y"][0]
     x = predictions["x"][0]
 
     # replace the data and update with true values
     sim_data = deepcopy(fixed_data)
-    sim_data['y'] = y
-    sim_data['x'] = x
+    sim_data["y"] = y
+    sim_data["x"] = x
     sim_data.update(config)
 
     return sim_data
 
+
 def simulate_fixed_data(config, rep):
     """Simulated the fixed data for the tag model.
-    
-    The tag model includes several "fixed" pieces of data: the number of 
-    occasions (T), the number animals tagged (N), and the occasions of tag 
+
+    The tag model includes several "fixed" pieces of data: the number of
+    occasions (T), the number animals tagged (N), and the occasions of tag
     replacement or addition (addition). It makes sense to simulate both N and
     addition, for realism. As such, we need to simulate a capture process and
     a birth/death process for the animals.
@@ -181,9 +185,9 @@ def simulate_fixed_data(config, rep):
 
     Returns
     -------
-    dict 
-        Dictionary of arrays and ints containing the fixed data. 
-    
+    dict
+        Dictionary of arrays and ints containing the fixed data.
+
     """
 
     # shouldn't alter the config within sim_numpyro
@@ -191,20 +195,20 @@ def simulate_fixed_data(config, rep):
     config = deepcopy(config)
 
     # set the settings for the fixed data simulation
-    config['year_count'] = 16 
-    config['super_size'] = 500
-    config['T'] = config['year_count'] * MONTHS_PER_YEAR
-    config['initial_pi'] = (1 / (config['T'] - 1)) * 10
-    gamma = expit(config['logit_gamma'])
-    config['effort_prob'] = 0.9
-    config['year'] = np.repeat(range(config['year_count']), MONTHS_PER_YEAR)
+    config["year_count"] = 16
+    config["super_size"] = 500
+    config["T"] = config["year_count"] * MONTHS_PER_YEAR
+    config["initial_pi"] = (1 / (config["T"] - 1)) * 10
+    gamma = expit(config["logit_gamma"])
+    config["effort_prob"] = 0.9
+    config["year"] = np.repeat(range(config["year_count"]), MONTHS_PER_YEAR)
 
     # simulate additions
     captures = sim_captures(config, rep)
     adds = infer_adds(captures)
 
     # zero-ing out captures has the effect that there are no replaced tags
-    if not config['tags_replaced']:
+    if not config["tags_replaced"]:
         captures = np.zeros_like(captures)
 
     # simulate replacements
@@ -217,7 +221,7 @@ def simulate_fixed_data(config, rep):
     addition = adds + replace
     addition = addition.T
 
-    # simulate effort 
+    # simulate effort
     effort = sim_effort(config, rep)
 
     data = dict(
@@ -225,12 +229,13 @@ def simulate_fixed_data(config, rep):
         effort=effort,
         addition=addition,
         age=np.zeros_like(addition),
-        year=config['year'],
-        year_count=config['year_count'],
-        fox_count=addition.shape[1]
+        year=config["year"],
+        year_count=config["year_count"],
+        fox_count=addition.shape[1],
     )
 
     return data
+
 
 def sim_captures(cfg, rep):
     """Simulate captures according to a Jolly-Seber model."""
@@ -239,12 +244,12 @@ def sim_captures(cfg, rep):
     z = sim_js(cfg, rep)
 
     # animals can only be captured during the trapping month (once a year)
-    p = np.insert(np.zeros(MONTHS_PER_YEAR - 1), 0, cfg['p'])
-    p = np.tile(p, cfg['year_count'])
+    p = np.insert(np.zeros(MONTHS_PER_YEAR - 1), 0, cfg["p"])
+    p = np.tile(p, cfg["year_count"])
 
     # simulate potential captures, i.e., a bunch of coin flips
     rng = np.random.default_rng(RANDOM_SEED + rep)
-    potential_captures = rng.binomial(1, p, size=(cfg['super_size'], cfg['T']))
+    potential_captures = rng.binomial(1, p, size=(cfg["super_size"], cfg["T"]))
 
     # only alive animals can actually be captured
     captures = potential_captures * z
@@ -256,19 +261,20 @@ def sim_captures(cfg, rep):
 
     return captures
 
+
 def sim_js(cfg, rep=0):
     """Simulation code ported from Kery and Schaub (2012), Chapter 10"""
 
     # unpack the simulation settings
     seed = RANDOM_SEED + rep
-    T = cfg['T']
-    N = cfg['super_size']
+    T = cfg["T"]
+    N = cfg["super_size"]
     # mu_s = cfg['mu_s']
     # sigma_s = cfg['sigma_s']
-    initial_pi = cfg['initial_pi']
-    year_count = cfg['year_count']
+    initial_pi = cfg["initial_pi"]
+    year_count = cfg["year_count"]
 
-    logit_s = cfg['logit_s']
+    logit_s = cfg["logit_s"]
     phi = expit(logit_s)
 
     # set up the random number generator
@@ -285,11 +291,11 @@ def sim_js(cfg, rep=0):
     # raw_s = rng.normal(size=year_count)
     # s_month = expit(mu_s + sigma_s*raw_s)
 
-    # # allocated to each year's estimate to the month 
+    # # allocated to each year's estimate to the month
     # interval_idx = np.repeat(range(year_count), MONTHS_PER_YEAR)
     # phi = s_month[interval_idx]
 
-    possible_states = ['yet to enter', 'alive', 'dead']
+    possible_states = ["yet to enter", "alive", "dead"]
     state_count = len(possible_states)
 
     # start everyone in not yet entered
@@ -298,11 +304,13 @@ def sim_js(cfg, rep=0):
     for i in range(N):
         for t in range(T):
 
-            tpm = np.array([
-                [1 - entry_matrix[i, t], entry_matrix[i, t],          0],
-                [                     0,                phi,    1 - phi],
-                [                     0,                  0,          1]
-            ])
+            tpm = np.array(
+                [
+                    [1 - entry_matrix[i, t], entry_matrix[i, t], 0],
+                    [0, phi, 1 - phi],
+                    [0, 0, 1],
+                ]
+            )
 
             tp = tpm[z[i, t]]
             z[i, t + 1] = rng.choice(range(state_count), p=tp)
@@ -315,6 +323,7 @@ def sim_js(cfg, rep=0):
 
     return z
 
+
 def sim_tag_state(adds, captures, gamma, rep):
     """Simulate tag additions, failures, and replacements."""
 
@@ -324,26 +333,29 @@ def sim_tag_state(adds, captures, gamma, rep):
     N, T = captures.shape
     tag_state = np.zeros((N, T + 1), int)
 
-    # markov chain for the tags w/ 3 states: pre-tag, tag working, tag broken 
+    # markov chain for the tags w/ 3 states: pre-tag, tag working, tag broken
     for i in range(N):
         for t in range(T):
 
             # transition probability matrix for the tags
-            tpm = np.array([
-                [1 - adds[i, t],     adds[i, t],                  0], # pre-tag
-                [             0,          gamma,          1 - gamma], # tag working
-                [             0, captures[i, t], 1 - captures[i, t]], # tag broken
-            ])
+            tpm = np.array(
+                [
+                    [1 - adds[i, t], adds[i, t], 0],  # pre-tag
+                    [0, gamma, 1 - gamma],  # tag working
+                    [0, captures[i, t], 1 - captures[i, t]],  # tag broken
+                ]
+            )
 
             # mini check
             row_sums = tpm.sum(axis=1)
             assert np.all(np.isclose(row_sums, 1))
 
-            # transition to the next state 
-            tag_state[i, t + 1] = rng.choice(range(3), p=tpm[tag_state[i, t]]) 
+            # transition to the next state
+            tag_state[i, t + 1] = rng.choice(range(3), p=tpm[tag_state[i, t]])
 
     # drop the dummy occasion
     return tag_state[:, 1:]
+
 
 def infer_replacements(x):
     """Infer replacements by seeing when the tag state switched from 2 to 1."""
@@ -354,9 +366,10 @@ def infer_replacements(x):
 
     return rows, cols
 
+
 def infer_adds(captures):
     """Infer additions by getting each animal's first capture occasion."""
-    
+
     N, T = captures.shape
     first_tag = first_nonzero(captures, axis=1)
 
@@ -367,22 +380,29 @@ def infer_adds(captures):
 
     return add
 
+
 def sim_effort(cfg, rep):
     """Simulate coin flips indicating whether there was effort."""
 
     rng = np.random.default_rng(RANDOM_SEED + rep)
-    return rng.binomial(1, cfg['effort_prob'], size=cfg['T'])
+    return rng.binomial(1, cfg["effort_prob"], size=cfg["T"])
 
-if __name__ == '__main__':
-    
+
+if __name__ == "__main__":
+
     # grab the stage from the command line
-    parser = argparse.ArgumentParser(description='Run MCMC for simulated data')
-    parser.add_argument('scenario',
-                        help='Which scenario are we running?') 
-    parser.add_argument("--stage", '-s', type=str, required=True, choices=['w', '1', '2', '3', '0'], 
-                        help='Stage w runs just the warmup.')    
-    parser.add_argument('--start', type=int)
-    parser.add_argument('--reps', type=int)
+    parser = argparse.ArgumentParser(description="Run MCMC for simulated data")
+    parser.add_argument("scenario", help="Which scenario are we running?")
+    parser.add_argument(
+        "--stage",
+        "-s",
+        type=str,
+        required=True,
+        choices=["w", "1", "2", "3", "0"],
+        help="Stage w runs just the warmup.",
+    )
+    parser.add_argument("--start", type=int)
+    parser.add_argument("--reps", type=int)
     args = parser.parse_args()
 
     main(args.scenario, args.stage, args.start, args.reps)
