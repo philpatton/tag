@@ -28,6 +28,7 @@ jupyter = ">=1.1.1,<2"
 netcdf4 = ">=1.7.4,<2"
 seaborn = ">=0.13.2,<0.14"
 pyyaml = ">=6.0.3,<7"
+black = ">=26.10.1,<27"
 
 [pypi-dependencies]
 simuk = ">=0.3.0, <0.4"
