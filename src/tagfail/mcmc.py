@@ -1,22 +1,14 @@
 ## Imports
 
 
-import argparse
-import os
-import pickle
 
 from jax import random
-from numpyro.infer import NUTS, MCMC, Predictive, init_to_median
+from numpyro.infer import MCMC, Predictive
 
 import arviz as az
-import jax
-import jax.numpy as jnp
 import numpy as np
-import pandas as pd
 import xarray as xr
-import yaml
 
-from tagfail.data_prep import numpyro_data
 from tagfail.models import tag_hmm
 
 ## Constants
@@ -83,8 +75,6 @@ def run_warmup(kernel, data, prior_cfg, outdir, num_warmup):
 
 
 def derive_quantities(model, samples, data, batch_size):
-
-    occasion_count, _ = data["y"].shape
 
     # unpack values
     # need to batch sampling for memory constraints
