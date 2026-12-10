@@ -21,8 +21,6 @@ from tagfail.models import tag_hmm
 
 ## Constants
 
-RUN_NAME = "TEST"
-
 RANDOM_SEED = 1792
 WARMUP_STAGE_SAMPLES = 120
 MCMC_SETTINGS = {
@@ -48,13 +46,6 @@ def run_stage(stage, kernel, data, prior_cfg, debug, **kwargs):
         kwargs["num_warmup"] = 4
         kwargs["num_samples"] = 3
 
-    # stage0_path = f'{outdir}/trace.nc'
-    # stage1_path = f'{outdir}/chains_01.nc'
-    # stage2_path = f'{outdir}/chains_23.nc'
-
-    # path_dict = {'0': stage0_path, '1': stage1_path, '2': stage2_path, '3': stage0_path}
-    # path = path_dict[stage]
-
     mcmc = MCMC(
         kernel,
         num_warmup=kwargs["num_warmup"],
@@ -67,28 +58,6 @@ def run_stage(stage, kernel, data, prior_cfg, debug, **kwargs):
 
     # immediately save in case of memory failure later
     trace = az.from_numpyro(mcmc, log_likelihood=False)
-    # trace.to_netcdf(path)
-
-    # total number of divergences across all chains
-    # divergence_count = trace.sample_stats.diverging.values.sum()
-
-    # print(f"\nTotal divergent transitions: {divergence_count}")
-
-    # try to derive quantities
-    # samples = mcmc.get_samples()
-    # quantities = derive_quantities(current_model_pred, samples, data, kwargs['batch_size'],)
-    # quantities = None
-
-    # # save the output
-    # trace = az.from_numpyro(mcmc, posterior_predictive=quantities, log_likelihood=False)
-    # trace.to_netcdf(path)
-
-    # # report ppc for the log
-    # _ = ppc(data, quantities)
-
-    # other_path = stage2_path if stage == '1' else stage1_path
-    # if os.path.exists(other_path):
-    #     merge(outdir)
 
     return trace
 
