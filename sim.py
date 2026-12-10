@@ -130,8 +130,7 @@ def load_config_sbc(prior_cfg: dict, replicate: int = 0) -> dict:
         logit_theta=rng.normal(mu_logit_theta, sigma_logit_theta),
         logit_r=rng.normal(mu_logit_r, sigma_logit_r),
         logit_s=rng.normal(mu_logit_s, sigma_logit_s),
-        p=prior_cfg["p"],
-        tags_replaced=prior_cfg["tags_replaced"],
+        p=prior_cfg["p"]
     )
 
     return config
@@ -206,10 +205,6 @@ def simulate_fixed_data(config, rep):
     # simulate additions
     captures = sim_captures(config, rep)
     adds = infer_adds(captures)
-
-    # zero-ing out captures has the effect that there are no replaced tags
-    if not config["tags_replaced"]:
-        captures = np.zeros_like(captures)
 
     # simulate replacements
     replace = np.zeros_like(adds)

@@ -20,6 +20,3 @@ mu_logit_s: 3
 sigma_logit_s: 1.5
 
 p: 0.4
-
-# TODO: reconsider this
-tags_replaced: false
