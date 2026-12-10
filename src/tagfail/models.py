@@ -147,7 +147,7 @@ def tag_hmm(data, prior_cfg, predict=False, tag_model="exponential"):
 
 
 def build_tpm(addition_t, gamma, s_t, r):
-    """Return a (..., 5, 5) TPM, indexed [..., from_state, to_state]."""
+    """Return a transition prob. matrix indexed [..., from_state, to_state]."""
     args = (addition_t, gamma, s_t, r)
     batch = jnp.broadcast_shapes(*(jnp.shape(x) for x in args))
     a, g, s, r = (jnp.broadcast_to(x, batch) for x in args)
