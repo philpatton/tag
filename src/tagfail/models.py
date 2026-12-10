@@ -9,10 +9,7 @@ import numpyro
 import numpyro.distributions as dist
 
 
-def tag_hmm(data, prior_cfg, predict=False, tag_model="exponential"):
-
-    if tag_model not in ["gompertz", "exponential"]:
-        raise ValueError("'battery_model must be 'gompertz' or 'exponential'")
+def tag_hmm(data, prior_cfg, predict=False):
 
     # unpack data dict
     y = jnp.array(data["y"])
@@ -72,18 +69,12 @@ def tag_hmm(data, prior_cfg, predict=False, tag_model="exponential"):
     logit_r = numpyro.sample("logit_r", dist.Normal(mu_logit_r, sigma_logit_r))
     r = numpyro.deterministic("r", expit(logit_r))
 
-    if tag_model == "gompertz":
-        log_eta = numpyro.sample("log_eta", dist.Normal(0, 1))
-        eta = numpyro.deterministic("eta", jnp.exp(log_eta))
-        log_b = numpyro.sample("log_b", dist.Normal(0, 1))
-        b = numpyro.deterministic("b", jnp.exp(log_b))
-
-    elif tag_model == "exponential":
-        logit_gamma = numpyro.sample(
-            "logit_gamma", dist.Normal(mu_logit_gamma, sigma_logit_gamma)
-        )
-        gamma = numpyro.deterministic("gamma", expit(logit_gamma))
-        tag_lifespan = numpyro.deterministic("tag_lifespan", 1 / (12 * (1 - gamma)))
+    # probability that a tag persists
+    logit_gamma = numpyro.sample(
+        "logit_gamma", dist.Normal(mu_logit_gamma, sigma_logit_gamma)
+    )
+    gamma = numpyro.deterministic("gamma", expit(logit_gamma))
+    tag_lifespan = numpyro.deterministic("tag_lifespan", 1 / (12 * (1 - gamma)))
 
     # observation probability matrix
     rho_mat = jnp.array(
@@ -102,13 +93,7 @@ def tag_hmm(data, prior_cfg, predict=False, tag_model="exponential"):
         year_t = year_idx[t]
         s_t = phi_month[year_t]
         addition_t = addition[t]
-
-        if tag_model == "gompertz":
-            age_t = age[t]
-            gamma_t = jnp.exp(-eta * jnp.exp(b * age_t) * jnp.expm1(b))
-
-        elif tag_model == "exponential":
-            gamma_t = gamma
+        gamma_t = gamma
 
         tpm = build_tpm(addition_t=addition_t, gamma=gamma_t, s_t=s_t, r=r)
 
